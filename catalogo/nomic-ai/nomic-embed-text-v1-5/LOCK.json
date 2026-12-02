@@ -1,0 +1,83 @@
+{
+  "id": "AI-nomic-ai-nomic-embed-text-v1-5",
+  "name": "Nomic Embed Text v1.5",
+  "vendor": "nomic-ai",
+  "slug": "nomic-embed-text-v1-5",
+  "category": "Embeddings e RAG",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-nomic-ai-nomic-embed-text-v1-5",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-nomic-ai-nomic-embed-text-v1-5-1",
+      "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-nomic-ai-nomic-embed-text-v1-5-2",
+      "url": "https://arxiv.org/abs/2402.01613",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-nomic-ai-nomic-embed-text-v1-5",
+    "lock": "NAO_TESTADO",
+    "steps": "Revisar código e prefixos de tarefa exigidos; medir recall@5 em 20 documentos; português não homologado.",
+    "source_ids": [
+      "SRC-AI-nomic-ai-nomic-embed-text-v1-5-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-nomic-ai-nomic-embed-text-v1-5",
+    "lock": "NAO_MEDIDO",
+    "description": "136,7M; ONNX/Sentence Transformers; código customizado; inglês listado; RAM, VRAM e espaço dependem do formato, contexto e backend.",
+    "source_ids": [
+      "SRC-AI-nomic-ai-nomic-embed-text-v1-5-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-nomic-ai-nomic-embed-text-v1-5",
+    "lock": "DOCUMENTADO",
+    "description": "Busca semântica em documentos",
+    "source_ids": [
+      "SRC-AI-nomic-ai-nomic-embed-text-v1-5-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-nomic-ai-nomic-embed-text-v1-5",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-nomic-ai-nomic-embed-text-v1-5-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-nomic-ai-nomic-embed-text-v1-5",
+    "lock": "NOT_RUN",
+    "planned": "Revisar código e prefixos de tarefa exigidos; medir recall@5 em 20 documentos; português não homologado."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-nomic-ai-nomic-embed-text-v1-5",
+    "lock": "REV_1",
+    "limitation": "Metadados conferidos no publicador; licença integral, pin, checksum e instalação não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-nomic-ai-nomic-embed-text-v1-5",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

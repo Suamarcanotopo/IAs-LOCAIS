@@ -21,7 +21,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 [Como escolher e instalar com segurança](guias/PRIMEIROS-PASSOS.md) · [Últimas adições e metodologia](CHANGELOG.md)
 
 <!-- INDEX:BEGIN -->
-**Estado:** 39 fichas documentais; nenhuma instalação homologada nesta revisão.
+**Estado:** 49 fichas documentais; nenhuma instalação homologada nesta revisão.
 
 ## Encontre por finalidade
 
@@ -47,9 +47,11 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
+| [Qwen3 Embedding 0.6B](catalogo/alibaba/qwen3-embedding-0-6b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) |
 | [BGE-M3](catalogo/baai/bge-m3/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/BAAI/bge-m3) |
 | [BGE Reranker v2 M3](catalogo/baai/bge-reranker-v2-m3/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/BAAI/bge-reranker-v2-m3) |
 | [Mistral Multimodal Embed 1B](catalogo/mistral/multimodal-embed-1b/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) |
+| [Nomic Embed Text v1.5](catalogo/nomic-ai/nomic-embed-text-v1-5/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) |
 
 ### Ferramentas
 
@@ -98,10 +100,17 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
 | [Qwen3 8B](catalogo/alibaba/qwen3-8b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3-8B) |
+| [Qwen3 Coder 30B A3B](catalogo/alibaba/qwen3-coder-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) |
 | [Amazon Ergo](catalogo/amazon/ergo/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/Amazon-FMR/Ergo) |
 | [Claude](catalogo/anthropic/claude/README.md) | Referência — sem pesos confirmados | [Referência](https://platform.claude.com/docs/en/intro) |
 | [DeepSeek R1 Distill Qwen 7B](catalogo/deepseek/r1-distill-qwen-7b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) |
+| [SmolLM3 3B](catalogo/huggingface/smollm3-3b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) |
+| [LFM2 1.2B](catalogo/liquidai/lfm2-1-2b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/LiquidAI/LFM2-1.2B) |
+| [Llama 3.2 3B Instruct](catalogo/meta/llama-3-2-3b-instruct/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) |
 | [Phi-4](catalogo/microsoft/phi-4/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/microsoft/phi-4) |
+| [Phi-4 Mini Instruct](catalogo/microsoft/phi-4-mini-instruct/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/microsoft/Phi-4-mini-instruct) |
+| [Ministral 3 3B Instruct](catalogo/mistral/ministral-3-3b-instruct/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512) |
+| [GPT-OSS 120B](catalogo/openai/gpt-oss-120b/README.md) | Servidor / estação avançada — candidato | [Fonte oficial](https://huggingface.co/openai/gpt-oss-120b) |
 | [GPT-OSS 20B](catalogo/openai/gpt-oss-20b/README.md) | PC avançado | [Fonte oficial](https://huggingface.co/openai/gpt-oss-20b) |
 | [Ternary Bonsai 2.5 27B GGUF](catalogo/prism-ml/ternary-bonsai-2-5-27b-gguf/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) |
 
@@ -111,6 +120,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 |---|---|---|
 | [Qwen3.8 27B](catalogo/alibaba/qwen3-8-27b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3.8-27B) |
 | [Gemma 3 4B IT](catalogo/google/gemma-3-4b-it/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/google/gemma-3-4b-it) |
+| [Gemma 4 E4B IT](catalogo/google/gemma-4-e4b-it/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/google/gemma-4-E4B-it) |
 | [Muse Spark Open 816B](catalogo/meta/muse-spark-open/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4) |
 | [Kimi K3](catalogo/moonshotai/kimi-k3/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/moonshotai/Kimi-K3) |
 | [Kimi K3.1 Pro](catalogo/moonshotai/kimi-k3-1-pro/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |

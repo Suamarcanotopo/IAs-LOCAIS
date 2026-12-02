@@ -1,0 +1,83 @@
+{
+  "id": "AI-openai-gpt-oss-120b",
+  "name": "GPT-OSS 120B",
+  "vendor": "openai",
+  "slug": "gpt-oss-120b",
+  "category": "Texto e código",
+  "tier": "Servidor / estação avançada — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-openai-gpt-oss-120b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/openai/gpt-oss-120b",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-openai-gpt-oss-120b-1",
+      "url": "https://huggingface.co/openai/gpt-oss-120b",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-openai-gpt-oss-120b-2",
+      "url": "https://arxiv.org/abs/2508.10925",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-openai-gpt-oss-120b",
+    "lock": "NAO_TESTADO",
+    "steps": "Verificar suporte MXFP4, tamanho de arquivo e memória antes de baixar; comparar com GPT-OSS 20B.",
+    "source_ids": [
+      "SRC-AI-openai-gpt-oss-120b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-openai-gpt-oss-120b",
+    "lock": "NAO_MEDIDO",
+    "description": "116,8B nos metadados; MXFP4, Transformers/vLLM; memória real não medida; RAM, VRAM e espaço dependem do formato, contexto e backend.",
+    "source_ids": [
+      "SRC-AI-openai-gpt-oss-120b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-openai-gpt-oss-120b",
+    "lock": "DOCUMENTADO",
+    "description": "Raciocínio e desenvolvimento",
+    "source_ids": [
+      "SRC-AI-openai-gpt-oss-120b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-openai-gpt-oss-120b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-openai-gpt-oss-120b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-openai-gpt-oss-120b",
+    "lock": "NOT_RUN",
+    "planned": "Verificar suporte MXFP4, tamanho de arquivo e memória antes de baixar; comparar com GPT-OSS 20B."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-openai-gpt-oss-120b",
+    "lock": "REV_1",
+    "limitation": "Metadados conferidos no publicador; licença integral, pin, checksum e instalação não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-openai-gpt-oss-120b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

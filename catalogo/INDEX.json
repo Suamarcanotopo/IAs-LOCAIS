@@ -20,6 +20,24 @@
       "url": "https://huggingface.co/Qwen/Qwen3-8B"
     },
     {
+      "id": "AI-alibaba-qwen3-coder-30b-a3b",
+      "path": "catalogo/alibaba/qwen3-coder-30b-a3b",
+      "name": "Qwen3 Coder 30B A3B",
+      "category": "Texto e código",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
+    },
+    {
+      "id": "AI-alibaba-qwen3-embedding-0-6b",
+      "path": "catalogo/alibaba/qwen3-embedding-0-6b",
+      "name": "Qwen3 Embedding 0.6B",
+      "category": "Embeddings e RAG",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B"
+    },
+    {
       "id": "AI-alibaba-qwen3-tts",
       "path": "catalogo/alibaba/qwen3-tts",
       "name": "Qwen3-TTS",
@@ -146,6 +164,15 @@
       "url": "https://huggingface.co/google/gemma-3-4b-it"
     },
     {
+      "id": "AI-google-gemma-4-e4b-it",
+      "path": "catalogo/google/gemma-4-e4b-it",
+      "name": "Gemma 4 E4B IT",
+      "category": "Texto e visão",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/google/gemma-4-E4B-it"
+    },
+    {
       "id": "AI-higurashi-ai-haru-4b",
       "path": "catalogo/higurashi-ai/haru-4b",
       "name": "Haru 4B",
@@ -153,6 +180,15 @@
       "tier": "PC avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/higurashi-ai/Haru-4B"
+    },
+    {
+      "id": "AI-huggingface-smollm3-3b",
+      "path": "catalogo/huggingface/smollm3-3b",
+      "name": "SmolLM3 3B",
+      "category": "Texto e código",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
     },
     {
       "id": "AI-ibm-granite-docling-v2-2b",
@@ -209,6 +245,15 @@
       "url": "https://github.com/Lightricks/ComfyUI-LTXVideo"
     },
     {
+      "id": "AI-liquidai-lfm2-1-2b",
+      "path": "catalogo/liquidai/lfm2-1-2b",
+      "name": "LFM2 1.2B",
+      "category": "Texto e código",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/LiquidAI/LFM2-1.2B"
+    },
+    {
       "id": "AI-llamaindex-ocria-nano-1",
       "path": "catalogo/llamaindex/ocria-nano-1",
       "name": "OCRia Nano 1",
@@ -216,6 +261,15 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+    },
+    {
+      "id": "AI-meta-llama-3-2-3b-instruct",
+      "path": "catalogo/meta/llama-3-2-3b-instruct",
+      "name": "Llama 3.2 3B Instruct",
+      "category": "Texto e código",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct"
     },
     {
       "id": "AI-meta-muse-spark-open",
@@ -254,6 +308,24 @@
       "url": "https://huggingface.co/microsoft/phi-4"
     },
     {
+      "id": "AI-microsoft-phi-4-mini-instruct",
+      "path": "catalogo/microsoft/phi-4-mini-instruct",
+      "name": "Phi-4 Mini Instruct",
+      "category": "Texto e código",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
+    },
+    {
+      "id": "AI-mistral-ministral-3-3b-instruct",
+      "path": "catalogo/mistral/ministral-3-3b-instruct",
+      "name": "Ministral 3 3B Instruct",
+      "category": "Texto e código",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512"
+    },
+    {
       "id": "AI-mistral-multimodal-embed-1b",
       "path": "catalogo/mistral/multimodal-embed-1b",
       "name": "Mistral Multimodal Embed 1B",
@@ -281,6 +353,15 @@
       "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
     },
     {
+      "id": "AI-nomic-ai-nomic-embed-text-v1-5",
+      "path": "catalogo/nomic-ai/nomic-embed-text-v1-5",
+      "name": "Nomic Embed Text v1.5",
+      "category": "Embeddings e RAG",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5"
+    },
+    {
       "id": "AI-nvidia-nemotron-labs-image-30b-a3b",
       "path": "catalogo/nvidia/nemotron-labs-image-30b-a3b",
       "name": "Nemotron Labs Image 30B A3B",
@@ -297,6 +378,15 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "id": "AI-openai-gpt-oss-120b",
+      "path": "catalogo/openai/gpt-oss-120b",
+      "name": "GPT-OSS 120B",
+      "category": "Texto e código",
+      "tier": "Servidor / estação avançada — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/openai/gpt-oss-120b"
     },
     {
       "id": "AI-openai-gpt-oss-20b",

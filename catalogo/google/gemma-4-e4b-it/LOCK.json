@@ -1,0 +1,83 @@
+{
+  "id": "AI-google-gemma-4-e4b-it",
+  "name": "Gemma 4 E4B IT",
+  "vendor": "google",
+  "slug": "gemma-4-e4b-it",
+  "category": "Texto e visão",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-google-gemma-4-e4b-it",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/google/gemma-4-E4B-it",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-google-gemma-4-e4b-it-1",
+      "url": "https://huggingface.co/google/gemma-4-E4B-it",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-google-gemma-4-e4b-it-2",
+      "url": "https://arxiv.org/abs/2607.02770",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-google-gemma-4-e4b-it",
+    "lock": "NAO_TESTADO",
+    "steps": "Verificar runtime gemma4 e formatos de entrada suportados; testar texto e imagem própria.",
+    "source_ids": [
+      "SRC-AI-google-gemma-4-e4b-it-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-google-gemma-4-e4b-it",
+    "lock": "NAO_MEDIDO",
+    "description": "8,0B totais nos metadados; arquitetura gemma4; Transformers; RAM, VRAM e espaço dependem do formato, contexto e backend.",
+    "source_ids": [
+      "SRC-AI-google-gemma-4-e4b-it-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-google-gemma-4-e4b-it",
+    "lock": "DOCUMENTADO",
+    "description": "Assistente multimodal",
+    "source_ids": [
+      "SRC-AI-google-gemma-4-e4b-it-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-google-gemma-4-e4b-it",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-google-gemma-4-e4b-it-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-google-gemma-4-e4b-it",
+    "lock": "NOT_RUN",
+    "planned": "Verificar runtime gemma4 e formatos de entrada suportados; testar texto e imagem própria."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-google-gemma-4-e4b-it",
+    "lock": "REV_1",
+    "limitation": "Metadados conferidos no publicador; licença integral, pin, checksum e instalação não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-google-gemma-4-e4b-it",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

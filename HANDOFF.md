@@ -10,3 +10,6 @@ Commit 60dfc42df998c3654501cbc7623957544cc141aa: gerador determinístico, workfl
 
 ### Evidência R2
 Commit 9570489e10af7eb4275c31fd850ae3b363bb80d8 publicado. Gate JS pré-publicação: 39 IDs/path únicos; 20 fichas novas, 208 IDs internos distintos no lote; vínculos de fonte e NOT_RUN conferidos; contraprovas de duplicação e path inválido rejeitadas. Releitura remota pós-publicação: 39/39 IDs e links no README, 16 categorias, 46 arquivos modificados/adicionados. 19 fichas anteriores preservadas. GitHub Actions sem execução retornada; Python e modelos NOT_RUN. Métricas de tráfego ainda não observadas. Revisão interna aplicou contrato Coliseum; sem atestação independente.
+
+## R3.1 — modelos leves e desenvolvimento
+10 novas fichas com metadados de publicadores no Hub, total 49; links, testes previstos e licenças preliminares. Sem instalação, pin ou licença integral homologados. Curadoria de prompts e fontes de aprendizado pertence a biblioteca separada; não replicar em catálogo local nem expor conteúdo privado. ECP/Coliseum aplicados metodologicamente; revisão independente NOT_RUN.

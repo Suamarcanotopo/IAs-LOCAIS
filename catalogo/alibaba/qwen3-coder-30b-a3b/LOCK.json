@@ -1,0 +1,83 @@
+{
+  "id": "AI-alibaba-qwen3-coder-30b-a3b",
+  "name": "Qwen3 Coder 30B A3B",
+  "vendor": "alibaba",
+  "slug": "qwen3-coder-30b-a3b",
+  "category": "Texto e código",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-alibaba-qwen3-coder-30b-a3b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-alibaba-qwen3-coder-30b-a3b-1",
+      "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-alibaba-qwen3-coder-30b-a3b-2",
+      "url": "https://arxiv.org/abs/2505.09388",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-alibaba-qwen3-coder-30b-a3b",
+    "lock": "NAO_TESTADO",
+    "steps": "Validar suporte MoE e memória total; testar correção de função com testes unitários, sem acesso ao host.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-coder-30b-a3b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-alibaba-qwen3-coder-30b-a3b",
+    "lock": "NAO_MEDIDO",
+    "description": "30,53B totais; arquitetura MoE qwen3_moe; 3B ativos nominalmente; RAM, VRAM e espaço dependem do formato, contexto e backend.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-coder-30b-a3b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-alibaba-qwen3-coder-30b-a3b",
+    "lock": "DOCUMENTADO",
+    "description": "Programação, compreensão e edição de código",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-coder-30b-a3b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-alibaba-qwen3-coder-30b-a3b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-coder-30b-a3b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-alibaba-qwen3-coder-30b-a3b",
+    "lock": "NOT_RUN",
+    "planned": "Validar suporte MoE e memória total; testar correção de função com testes unitários, sem acesso ao host."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-alibaba-qwen3-coder-30b-a3b",
+    "lock": "REV_1",
+    "limitation": "Metadados conferidos no publicador; licença integral, pin, checksum e instalação não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-alibaba-qwen3-coder-30b-a3b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

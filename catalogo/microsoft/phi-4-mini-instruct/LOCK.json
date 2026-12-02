@@ -1,0 +1,83 @@
+{
+  "id": "AI-microsoft-phi-4-mini-instruct",
+  "name": "Phi-4 Mini Instruct",
+  "vendor": "microsoft",
+  "slug": "phi-4-mini-instruct",
+  "category": "Texto e código",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-microsoft-phi-4-mini-instruct",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-microsoft-phi-4-mini-instruct-1",
+      "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-microsoft-phi-4-mini-instruct-2",
+      "url": "https://arxiv.org/abs/2503.01743",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-microsoft-phi-4-mini-instruct",
+    "lock": "NAO_TESTADO",
+    "steps": "Revisar código customizado antes de executar; testar tarefas pequenas e medir memória.",
+    "source_ids": [
+      "SRC-AI-microsoft-phi-4-mini-instruct-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-microsoft-phi-4-mini-instruct",
+    "lock": "NAO_MEDIDO",
+    "description": "3,84B; Transformers; português listado; código customizado indicado; RAM, VRAM e espaço dependem do formato, contexto e backend.",
+    "source_ids": [
+      "SRC-AI-microsoft-phi-4-mini-instruct-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-microsoft-phi-4-mini-instruct",
+    "lock": "DOCUMENTADO",
+    "description": "Texto, código e raciocínio",
+    "source_ids": [
+      "SRC-AI-microsoft-phi-4-mini-instruct-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-microsoft-phi-4-mini-instruct",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT",
+    "source_ids": [
+      "SRC-AI-microsoft-phi-4-mini-instruct-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-microsoft-phi-4-mini-instruct",
+    "lock": "NOT_RUN",
+    "planned": "Revisar código customizado antes de executar; testar tarefas pequenas e medir memória."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-microsoft-phi-4-mini-instruct",
+    "lock": "REV_1",
+    "limitation": "Metadados conferidos no publicador; licença integral, pin, checksum e instalação não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-microsoft-phi-4-mini-instruct",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

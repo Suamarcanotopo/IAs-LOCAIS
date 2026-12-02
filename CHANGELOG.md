@@ -13,3 +13,7 @@
 - 20 novas fichas documentais (39 no total), com 8 novas categorias e critérios de teste individuais.
 - Navegação rápida, links oficiais, sinais de licença/acesso condicionado e proposta de medição de tráfego.
 - Metadados confirmados; downloads, runtime e licença integral não homologados.
+
+## R3.1 — 2026-12-02
+- 10 novas fichas: modelos compactos, programação, GPT-OSS 120B e embeddings; total 49.
+- Separação explícita entre aprendizado de prompts e instalação local. Nenhuma instalação homologada.

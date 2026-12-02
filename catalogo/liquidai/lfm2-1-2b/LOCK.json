@@ -1,0 +1,83 @@
+{
+  "id": "AI-liquidai-lfm2-1-2b",
+  "name": "LFM2 1.2B",
+  "vendor": "liquidai",
+  "slug": "lfm2-1-2b",
+  "category": "Texto e código",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-liquidai-lfm2-1-2b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/LiquidAI/LFM2-1.2B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-liquidai-lfm2-1-2b-1",
+      "url": "https://huggingface.co/LiquidAI/LFM2-1.2B",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-liquidai-lfm2-1-2b-2",
+      "url": "https://arxiv.org/abs/2511.23404",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-liquidai-lfm2-1-2b",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir licença e backend; avaliar em inglês e português separadamente, sem prometer suporte.",
+    "source_ids": [
+      "SRC-AI-liquidai-lfm2-1-2b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-liquidai-lfm2-1-2b",
+    "lock": "NAO_MEDIDO",
+    "description": "1,17B; arquitetura lfm2; português não listado nos metadados consultados; RAM, VRAM e espaço dependem do formato, contexto e backend.",
+    "source_ids": [
+      "SRC-AI-liquidai-lfm2-1-2b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-liquidai-lfm2-1-2b",
+    "lock": "DOCUMENTADO",
+    "description": "Assistente de pequeno porte e edge",
+    "source_ids": [
+      "SRC-AI-liquidai-lfm2-1-2b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-liquidai-lfm2-1-2b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria; revisar termos",
+    "source_ids": [
+      "SRC-AI-liquidai-lfm2-1-2b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-liquidai-lfm2-1-2b",
+    "lock": "NOT_RUN",
+    "planned": "Conferir licença e backend; avaliar em inglês e português separadamente, sem prometer suporte."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-liquidai-lfm2-1-2b",
+    "lock": "REV_1",
+    "limitation": "Metadados conferidos no publicador; licença integral, pin, checksum e instalação não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-liquidai-lfm2-1-2b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}
