@@ -1,0 +1,3 @@
+# AGENTS — leitura obrigatória
+
+Leia INDEX, GOVERNANCA, MISSION_LOCK, HANDOFF e governanca/LOCKS. Resolva HEAD e branch antes de alterar. CLAIM com paths e SHA; não edite paths de outro agente. IDs estáveis; revisão por registro; atualize índice, prova e handoff na mesma alteração. Execute `python tools/validate.py` e `python tools/validate.py --self-test`. NOT_RUN != PASS. Não promover download, executar modelos, aceitar termos em nome de terceiros ou transferir dados privados sem autorização. DONE/BLOCKED com commit, comandos, resultados, limitações. Não sobrescrever histórico, nem force push. Revisão independente proporcional ao risco.

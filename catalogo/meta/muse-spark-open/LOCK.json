@@ -1,0 +1,88 @@
+{
+  "id": "AI-meta-muse-spark-open",
+  "name": "Muse Spark Open 816B",
+  "vendor": "meta",
+  "slug": "muse-spark-open",
+  "category": "Texto e visão",
+  "tier": "Servidor / cluster",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-meta-muse-spark-open",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-meta-muse-spark-open-1",
+      "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-meta-muse-spark-open-2",
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-msl/",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-meta-muse-spark-open-3",
+      "url": "https://huggingface.co/collections/meta-models/muse-spark-open",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-meta-muse-spark-open",
+    "lock": "NAO_TESTADO",
+    "steps": "Usar instruções do model card aberto; anúncio original de abril não comprova pesos locais.",
+    "source_ids": [
+      "SRC-AI-meta-muse-spark-open-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-meta-muse-spark-open",
+    "lock": "NAO_MEDIDO",
+    "description": "816B nominal; VRAM e armazenamento exatos pendentes de inventário",
+    "source_ids": [
+      "SRC-AI-meta-muse-spark-open-1",
+      "SRC-AI-meta-muse-spark-open-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-meta-muse-spark-open",
+    "lock": "DOCUMENTADO",
+    "description": "Raciocínio multimodal",
+    "source_ids": [
+      "SRC-AI-meta-muse-spark-open-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-meta-muse-spark-open",
+    "lock": "REVISAR_VERSAO",
+    "description": "Ver licença da variante aberta"
+  },
+  "evals": {
+    "id": "EVAL-AI-meta-muse-spark-open",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-meta-muse-spark-open",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-meta-muse-spark-open",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

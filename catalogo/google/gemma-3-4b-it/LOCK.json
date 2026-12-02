@@ -1,0 +1,80 @@
+{
+  "id": "AI-google-gemma-3-4b-it",
+  "name": "Gemma 3 4B IT",
+  "vendor": "google",
+  "slug": "gemma-3-4b-it",
+  "category": "Texto e visão",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-google-gemma-3-4b-it",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/google/gemma-3-4b-it",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-google-gemma-3-4b-it-1",
+      "url": "https://huggingface.co/google/gemma-3-4b-it",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-google-gemma-3-4b-it-2",
+      "url": "https://ai.google.dev/gemma/docs",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-google-gemma-3-4b-it",
+    "lock": "NAO_TESTADO",
+    "steps": "Seguir Quickstart Gemma; aceitar termos quando exigido e selecionar variante 4B.",
+    "source_ids": [
+      "SRC-AI-google-gemma-3-4b-it-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-google-gemma-3-4b-it",
+    "lock": "NAO_MEDIDO",
+    "description": "4B parâmetros; RAM/VRAM dependem da quantização; não medido",
+    "source_ids": [
+      "SRC-AI-google-gemma-3-4b-it-1",
+      "SRC-AI-google-gemma-3-4b-it-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-google-gemma-3-4b-it",
+    "lock": "DOCUMENTADO",
+    "description": "Assistente e análise de imagens",
+    "source_ids": [
+      "SRC-AI-google-gemma-3-4b-it-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-google-gemma-3-4b-it",
+    "lock": "REVISAR_VERSAO",
+    "description": "Termos Gemma; verificar uso pretendido"
+  },
+  "evals": {
+    "id": "EVAL-AI-google-gemma-3-4b-it",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-google-gemma-3-4b-it",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-google-gemma-3-4b-it",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

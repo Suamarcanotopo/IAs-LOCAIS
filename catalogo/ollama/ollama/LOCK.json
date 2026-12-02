@@ -1,0 +1,71 @@
+{
+  "id": "AI-ollama-ollama",
+  "name": "Ollama",
+  "vendor": "ollama",
+  "slug": "ollama",
+  "category": "Ferramentas",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-ollama-ollama",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/ollama/ollama",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-ollama-ollama-1",
+      "url": "https://github.com/ollama/ollama",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-ollama-ollama",
+    "lock": "NAO_TESTADO",
+    "steps": "Seguir instruções do sistema operacional; escolher modelo compatível, não expor serviço à internet.",
+    "source_ids": [
+      "SRC-AI-ollama-ollama-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-ollama-ollama",
+    "lock": "NAO_MEDIDO",
+    "description": "RAM/VRAM depende do modelo",
+    "source_ids": [
+      "SRC-AI-ollama-ollama-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-ollama-ollama",
+    "lock": "DOCUMENTADO",
+    "description": "Execução local de modelos de linguagem",
+    "source_ids": [
+      "SRC-AI-ollama-ollama-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-ollama-ollama",
+    "lock": "REVISAR_VERSAO",
+    "description": "Consultar licença do runtime e modelo"
+  },
+  "evals": {
+    "id": "EVAL-AI-ollama-ollama",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-ollama-ollama",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-ollama-ollama",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "AI-ggml-org-llama-cpp",
+  "name": "llama.cpp",
+  "vendor": "ggml-org",
+  "slug": "llama-cpp",
+  "category": "Ferramentas",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-ggml-org-llama-cpp",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/ggml-org/llama.cpp",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-ggml-org-llama-cpp-1",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-ggml-org-llama-cpp",
+    "lock": "NAO_TESTADO",
+    "steps": "Selecionar release/build oficial conforme sistema e backend; usar GGUF de origem verificável.",
+    "source_ids": [
+      "SRC-AI-ggml-org-llama-cpp-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-ggml-org-llama-cpp",
+    "lock": "NAO_MEDIDO",
+    "description": "CPU/GPU conforme build e modelo; RAM variável",
+    "source_ids": [
+      "SRC-AI-ggml-org-llama-cpp-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-ggml-org-llama-cpp",
+    "lock": "DOCUMENTADO",
+    "description": "Inferência local em GGUF",
+    "source_ids": [
+      "SRC-AI-ggml-org-llama-cpp-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-ggml-org-llama-cpp",
+    "lock": "REVISAR_VERSAO",
+    "description": "Consultar licença do motor e pesos"
+  },
+  "evals": {
+    "id": "EVAL-AI-ggml-org-llama-cpp",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-ggml-org-llama-cpp",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-ggml-org-llama-cpp",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

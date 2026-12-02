@@ -1,0 +1,96 @@
+{
+  "id": "AI-amazon-ergo",
+  "name": "Amazon Ergo",
+  "vendor": "amazon",
+  "slug": "ergo",
+  "category": "Texto e código",
+  "tier": "Servidor / cluster",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-amazon-ergo",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Amazon-FMR/Ergo",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-amazon-ergo-1",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-amazon-ergo-2",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-amazon-ergo-3",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "licenca"
+    },
+    {
+      "id": "SRC-AI-amazon-ergo-4",
+      "url": "https://aws.amazon.com/pt/products/ergo/",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "ACESSO_BLOQUEADO",
+      "kind": "produto"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-amazon-ergo",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar Get started do model card; SGLang/vLLM; não baixar antes de dimensionar hardware.",
+    "source_ids": [
+      "SRC-AI-amazon-ergo-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-amazon-ergo",
+    "lock": "NAO_MEDIDO",
+    "description": "1,1T total, 55B ativos; MXFP4 626 GB, MXFP8 1,17 TB, BF16 2,22 TB de download; VRAM não medida",
+    "source_ids": [
+      "SRC-AI-amazon-ergo-1",
+      "SRC-AI-amazon-ergo-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-amazon-ergo",
+    "lock": "DOCUMENTADO",
+    "description": "Agentes e engenharia de software",
+    "source_ids": [
+      "SRC-AI-amazon-ergo-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-amazon-ergo",
+    "lock": "REVISAR_VERSAO",
+    "description": "Amazon Ergo Open Weight License; revisão comercial necessária"
+  },
+  "evals": {
+    "id": "EVAL-AI-amazon-ergo",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-amazon-ergo",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-amazon-ergo",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

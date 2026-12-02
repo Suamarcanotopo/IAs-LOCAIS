@@ -1,0 +1,71 @@
+{
+  "id": "AI-lightricks-ltx-video",
+  "name": "LTX-Video",
+  "vendor": "lightricks",
+  "slug": "ltx-video",
+  "category": "Vídeo",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-lightricks-ltx-video",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/Lightricks/ComfyUI-LTXVideo",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-lightricks-ltx-video-1",
+      "url": "https://github.com/Lightricks/ComfyUI-LTXVideo",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-lightricks-ltx-video",
+    "lock": "NAO_TESTADO",
+    "steps": "Instalar ComfyUI primeiro; consultar instruções do nó oficial e selecionar checkpoint.",
+    "source_ids": [
+      "SRC-AI-lightricks-ltx-video-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-lightricks-ltx-video",
+    "lock": "NAO_MEDIDO",
+    "description": "Varia por checkpoint; não medido",
+    "source_ids": [
+      "SRC-AI-lightricks-ltx-video-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-lightricks-ltx-video",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de vídeo via workflows",
+    "source_ids": [
+      "SRC-AI-lightricks-ltx-video-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-lightricks-ltx-video",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença de cada checkpoint separada do nó"
+  },
+  "evals": {
+    "id": "EVAL-AI-lightricks-ltx-video",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-lightricks-ltx-video",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-lightricks-ltx-video",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

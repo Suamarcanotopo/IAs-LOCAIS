@@ -1,0 +1,3 @@
+# Handoff — checkpoint inicial
+
+02/12/2026: repositório inicialmente vazio, bootstrap 882b8240c66671b178a7820eb3f95069c83ad052. R1: 19 fichas, 18 candidatos/ferramentas e 1 referência sem pesos confirmados. Fontes primárias consultadas, revisões imutáveis e hashes pendentes; nenhum modelo baixado/testado. AWS PT indisponível. Próximos passos: pin de revisões/licenças, teste de hardware por variante, ampliar categorias, verificar derivados comunitários e ativar monitoramento read-only mediante revisão. CI remoto e revisão independente NOT_RUN. Validador escrito; resultado de execução deve ser registrado separadamente. Não inferir acesso público pelo nome.

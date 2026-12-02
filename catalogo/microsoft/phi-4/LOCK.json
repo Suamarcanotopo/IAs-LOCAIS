@@ -1,0 +1,71 @@
+{
+  "id": "AI-microsoft-phi-4",
+  "name": "Phi-4",
+  "vendor": "microsoft",
+  "slug": "phi-4",
+  "category": "Texto e código",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-microsoft-phi-4",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/microsoft/phi-4",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-microsoft-phi-4-1",
+      "url": "https://huggingface.co/microsoft/phi-4",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-microsoft-phi-4",
+    "lock": "NAO_TESTADO",
+    "steps": "Escolher runtime compatível com Phi-4 e seguir model card.",
+    "source_ids": [
+      "SRC-AI-microsoft-phi-4-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-microsoft-phi-4",
+    "lock": "NAO_MEDIDO",
+    "description": "14B; memória depende de formato, backend e contexto",
+    "source_ids": [
+      "SRC-AI-microsoft-phi-4-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-microsoft-phi-4",
+    "lock": "DOCUMENTADO",
+    "description": "Raciocínio e assistência textual",
+    "source_ids": [
+      "SRC-AI-microsoft-phi-4-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-microsoft-phi-4",
+    "lock": "REVISAR_VERSAO",
+    "description": "Ver licença na ficha oficial"
+  },
+  "evals": {
+    "id": "EVAL-AI-microsoft-phi-4",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-microsoft-phi-4",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-microsoft-phi-4",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

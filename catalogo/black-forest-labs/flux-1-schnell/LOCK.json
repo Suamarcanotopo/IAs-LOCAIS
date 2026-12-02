@@ -1,0 +1,80 @@
+{
+  "id": "AI-black-forest-labs-flux-1-schnell",
+  "name": "FLUX.1 schnell",
+  "vendor": "black-forest-labs",
+  "slug": "flux-1-schnell",
+  "category": "Imagem",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-black-forest-labs-flux-1-schnell",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-black-forest-labs-flux-1-schnell-1",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-black-forest-labs-flux-1-schnell-2",
+      "url": "https://github.com/black-forest-labs/flux",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-black-forest-labs-flux-1-schnell",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar guia oficial de inferência e selecionar workflow compatível.",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-1-schnell-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-black-forest-labs-flux-1-schnell",
+    "lock": "NAO_MEDIDO",
+    "description": "VRAM varia por precisão e offload; não medida",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-1-schnell-1",
+      "SRC-AI-black-forest-labs-flux-1-schnell-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-black-forest-labs-flux-1-schnell",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de imagens",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-1-schnell-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-black-forest-labs-flux-1-schnell",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 segundo repositório oficial"
+  },
+  "evals": {
+    "id": "EVAL-AI-black-forest-labs-flux-1-schnell",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-black-forest-labs-flux-1-schnell",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-black-forest-labs-flux-1-schnell",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "AI-anthropic-claude",
+  "name": "Claude",
+  "vendor": "anthropic",
+  "slug": "claude",
+  "category": "Texto e código",
+  "tier": "Referência — sem pesos confirmados",
+  "status": "REFERENCIA_SEM_PESOS",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-anthropic-claude",
+    "lock": "CANDIDATO",
+    "upstream": "https://platform.claude.com/docs/en/intro",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-anthropic-claude-1",
+      "url": "https://platform.claude.com/docs/en/intro",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-anthropic-claude-2",
+      "url": "https://www.anthropic.com/news/position-open-weights-models",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-anthropic-claude",
+    "lock": "NAO_TESTADO",
+    "steps": "Sem instalação local dos pesos confirmada; cliente/API não equivale ao modelo local.",
+    "source_ids": [
+      "SRC-AI-anthropic-claude-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-anthropic-claude",
+    "lock": "NAO_MEDIDO",
+    "description": "Não se aplica a execução local de pesos",
+    "source_ids": [
+      "SRC-AI-anthropic-claude-1",
+      "SRC-AI-anthropic-claude-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-anthropic-claude",
+    "lock": "DOCUMENTADO",
+    "description": "Programação e agentes via serviço",
+    "source_ids": [
+      "SRC-AI-anthropic-claude-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-anthropic-claude",
+    "lock": "REVISAR_VERSAO",
+    "description": "Termos do serviço; não é licença de pesos"
+  },
+  "evals": {
+    "id": "EVAL-AI-anthropic-claude",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-anthropic-claude",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-anthropic-claude",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

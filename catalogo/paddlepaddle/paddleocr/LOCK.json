@@ -1,0 +1,71 @@
+{
+  "id": "AI-paddlepaddle-paddleocr",
+  "name": "PaddleOCR",
+  "vendor": "paddlepaddle",
+  "slug": "paddleocr",
+  "category": "OCR e documentos",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-paddlepaddle-paddleocr",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-paddlepaddle-paddleocr-1",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-paddlepaddle-paddleocr",
+    "lock": "NAO_TESTADO",
+    "steps": "Seguir documentação oficial de instalação; testar em documento sintético.",
+    "source_ids": [
+      "SRC-AI-paddlepaddle-paddleocr-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-paddlepaddle-paddleocr",
+    "lock": "NAO_MEDIDO",
+    "description": "Depende do modelo e backend CPU/GPU",
+    "source_ids": [
+      "SRC-AI-paddlepaddle-paddleocr-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-paddlepaddle-paddleocr",
+    "lock": "DOCUMENTADO",
+    "description": "Reconhecimento de texto em documentos",
+    "source_ids": [
+      "SRC-AI-paddlepaddle-paddleocr-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-paddlepaddle-paddleocr",
+    "lock": "REVISAR_VERSAO",
+    "description": "Consultar licença de código e pesos"
+  },
+  "evals": {
+    "id": "EVAL-AI-paddlepaddle-paddleocr",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-paddlepaddle-paddleocr",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-paddlepaddle-paddleocr",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,80 @@
+{
+  "id": "AI-openai-whisper",
+  "name": "Whisper",
+  "vendor": "openai",
+  "slug": "whisper",
+  "category": "Transcrição",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-openai-whisper",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/openai/whisper",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-openai-whisper-1",
+      "url": "https://github.com/openai/whisper",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-openai-whisper-2",
+      "url": "https://github.com/openai/whisper/blob/main/README.md",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-openai-whisper",
+    "lock": "NAO_TESTADO",
+    "steps": "Instalar FFmpeg e seguir Setup oficial; começar com modelo pequeno e áudio próprio.",
+    "source_ids": [
+      "SRC-AI-openai-whisper-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-openai-whisper",
+    "lock": "NAO_MEDIDO",
+    "description": "Varia por tamanho; FFmpeg e Python; conferir tabela oficial",
+    "source_ids": [
+      "SRC-AI-openai-whisper-1",
+      "SRC-AI-openai-whisper-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-openai-whisper",
+    "lock": "DOCUMENTADO",
+    "description": "Transcrição e tradução de fala",
+    "source_ids": [
+      "SRC-AI-openai-whisper-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-openai-whisper",
+    "lock": "REVISAR_VERSAO",
+    "description": "Consultar licença do repositório"
+  },
+  "evals": {
+    "id": "EVAL-AI-openai-whisper",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-openai-whisper",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-openai-whisper",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

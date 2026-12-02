@@ -1,0 +1,80 @@
+{
+  "id": "AI-moonshotai-kimi-k3",
+  "name": "Kimi K3",
+  "vendor": "moonshotai",
+  "slug": "kimi-k3",
+  "category": "Texto e visão",
+  "tier": "Servidor / cluster",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-moonshotai-kimi-k3",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/moonshotai/Kimi-K3",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-moonshotai-kimi-k3-1",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-moonshotai-kimi-k3-2",
+      "url": "https://arxiv.org/abs/2607.24653v2",
+      "checked_at": "2026-12-02",
+      "revision": "2607.24653v2",
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-moonshotai-kimi-k3",
+    "lock": "NAO_TESTADO",
+    "steps": "Usar guia de implantação do model card; paper v2 de 07/08/2026 é fonte de pesquisa, não instalador.",
+    "source_ids": [
+      "SRC-AI-moonshotai-kimi-k3-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-moonshotai-kimi-k3",
+    "lock": "NAO_MEDIDO",
+    "description": "Classe trilionária; requisitos exatos pendentes",
+    "source_ids": [
+      "SRC-AI-moonshotai-kimi-k3-1",
+      "SRC-AI-moonshotai-kimi-k3-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-moonshotai-kimi-k3",
+    "lock": "DOCUMENTADO",
+    "description": "Raciocínio e agentes multimodais",
+    "source_ids": [
+      "SRC-AI-moonshotai-kimi-k3-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-moonshotai-kimi-k3",
+    "lock": "REVISAR_VERSAO",
+    "description": "Consultar licença do model card"
+  },
+  "evals": {
+    "id": "EVAL-AI-moonshotai-kimi-k3",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-moonshotai-kimi-k3",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-moonshotai-kimi-k3",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

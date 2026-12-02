@@ -1,0 +1,80 @@
+{
+  "id": "AI-wan-wan-2-2",
+  "name": "Wan 2.2",
+  "vendor": "wan",
+  "slug": "wan-2-2",
+  "category": "Vídeo",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-wan-wan-2-2",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/Wan-Video/Wan2.2",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-wan-wan-2-2-1",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-wan-wan-2-2-2",
+      "url": "https://github.com/Wan-Video/Wan2.2/blob/main/README.md",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-wan-wan-2-2",
+    "lock": "NAO_TESTADO",
+    "steps": "Escolher variante e seguir instalação oficial; conferir modelo e workflow antes de baixar.",
+    "source_ids": [
+      "SRC-AI-wan-wan-2-2-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-wan-wan-2-2",
+    "lock": "NAO_MEDIDO",
+    "description": "Varia por variante 5B/14B, resolução e offload; não medido",
+    "source_ids": [
+      "SRC-AI-wan-wan-2-2-1",
+      "SRC-AI-wan-wan-2-2-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-wan-wan-2-2",
+    "lock": "DOCUMENTADO",
+    "description": "Texto para vídeo e imagem para vídeo conforme variante",
+    "source_ids": [
+      "SRC-AI-wan-wan-2-2-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-wan-wan-2-2",
+    "lock": "REVISAR_VERSAO",
+    "description": "Ver licença de cada checkpoint"
+  },
+  "evals": {
+    "id": "EVAL-AI-wan-wan-2-2",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-wan-wan-2-2",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-wan-wan-2-2",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

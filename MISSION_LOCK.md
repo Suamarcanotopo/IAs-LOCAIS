@@ -1,0 +1,3 @@
+# MISSION LOCK — AI-LOCAL-CURATION-R1
+
+Objetivo: curadoria pública didática, local-first, multimarcas e multimodal, com fontes, licença, instalação, hardware, features e identidade verificável. Escopo inicial: documentação, índices e validação estrutural. Não é autorização para executar binários, instalar modelos nos computadores de alunos, espelhar pesos, burlar licenças ou publicar dados privados. Promoção de DOCUMENTADO para TESTADO exige versão fixa, checksum, licença revisada, teste positivo/negativo, ambiente, prova e revisão humana. Referência sem pesos não recebe botão de download de modelo. Falha material bloqueia apenas a ficha afetada. Sem auto-merge.

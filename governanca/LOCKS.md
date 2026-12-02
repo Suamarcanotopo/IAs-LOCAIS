@@ -1,0 +1,3 @@
+# Contratos e identidade
+
+O LOCK.json por ficha é autoridade, não duplicar em planilhas. Asset, Source, Knowledge, Evals, Wiring são os cinco Locks transversais; Tutorial, Requirements, Features e License são extensões vinculadas. IDs estáveis, versão incremental, relação de dependências, upstream e checksum. `null` = desconhecido, nunca preencher artificialmente. Fonte em branch móvel deve permanecer pendente de pin; alteração requer revalidação de consumidores. Evals registram ambiente, esperado/observado, commit, comando e limites; teste de schema não é teste de IA. Wiring liga ficha a índice e guias; índice é projeção. Revisão incompatível exige plano de migração e rollback por revert.

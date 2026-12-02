@@ -1,0 +1,80 @@
+{
+  "id": "AI-moonshotai-kimi-k3-1-pro",
+  "name": "Kimi K3.1 Pro",
+  "vendor": "moonshotai",
+  "slug": "kimi-k3-1-pro",
+  "category": "Texto e visão",
+  "tier": "Servidor / cluster",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-moonshotai-kimi-k3-1-pro",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-moonshotai-kimi-k3-1-pro-1",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-moonshotai-kimi-k3-1-pro-2",
+      "url": "https://huggingface.co/moonshotai/models",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-moonshotai-kimi-k3-1-pro",
+    "lock": "NAO_TESTADO",
+    "steps": "Seguir guia de implantação da variante Pro; não confundir com K3.",
+    "source_ids": [
+      "SRC-AI-moonshotai-kimi-k3-1-pro-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-moonshotai-kimi-k3-1-pro",
+    "lock": "NAO_MEDIDO",
+    "description": "Classe 3T; não candidato a PC comum sem evidência",
+    "source_ids": [
+      "SRC-AI-moonshotai-kimi-k3-1-pro-1",
+      "SRC-AI-moonshotai-kimi-k3-1-pro-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-moonshotai-kimi-k3-1-pro",
+    "lock": "DOCUMENTADO",
+    "description": "Agentes e desenvolvimento",
+    "source_ids": [
+      "SRC-AI-moonshotai-kimi-k3-1-pro-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-moonshotai-kimi-k3-1-pro",
+    "lock": "REVISAR_VERSAO",
+    "description": "Consultar licença do model card"
+  },
+  "evals": {
+    "id": "EVAL-AI-moonshotai-kimi-k3-1-pro",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-moonshotai-kimi-k3-1-pro",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-moonshotai-kimi-k3-1-pro",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

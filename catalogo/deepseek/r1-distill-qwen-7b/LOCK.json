@@ -1,0 +1,71 @@
+{
+  "id": "AI-deepseek-r1-distill-qwen-7b",
+  "name": "DeepSeek R1 Distill Qwen 7B",
+  "vendor": "deepseek",
+  "slug": "r1-distill-qwen-7b",
+  "category": "Texto e código",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-deepseek-r1-distill-qwen-7b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-deepseek-r1-distill-qwen-7b-1",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-deepseek-r1-distill-qwen-7b",
+    "lock": "NAO_TESTADO",
+    "steps": "Usar runtime compatível e conferir template de chat no model card.",
+    "source_ids": [
+      "SRC-AI-deepseek-r1-distill-qwen-7b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-deepseek-r1-distill-qwen-7b",
+    "lock": "NAO_MEDIDO",
+    "description": "7B; memória não medida",
+    "source_ids": [
+      "SRC-AI-deepseek-r1-distill-qwen-7b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-deepseek-r1-distill-qwen-7b",
+    "lock": "DOCUMENTADO",
+    "description": "Raciocínio e código",
+    "source_ids": [
+      "SRC-AI-deepseek-r1-distill-qwen-7b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-deepseek-r1-distill-qwen-7b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Ver licença do derivado e modelo-base"
+  },
+  "evals": {
+    "id": "EVAL-AI-deepseek-r1-distill-qwen-7b",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-deepseek-r1-distill-qwen-7b",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-deepseek-r1-distill-qwen-7b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

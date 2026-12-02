@@ -1,0 +1,71 @@
+{
+  "id": "AI-comfy-org-comfyui",
+  "name": "ComfyUI",
+  "vendor": "comfy-org",
+  "slug": "comfyui",
+  "category": "Ferramentas",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-comfy-org-comfyui",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/Comfy-Org/ComfyUI",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-comfy-org-comfyui-1",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REVISAO_IMUTAVEL_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-comfy-org-comfyui",
+    "lock": "NAO_TESTADO",
+    "steps": "Escolher Desktop ou Portable no README oficial; não instalar nós desconhecidos.",
+    "source_ids": [
+      "SRC-AI-comfy-org-comfyui-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-comfy-org-comfyui",
+    "lock": "NAO_MEDIDO",
+    "description": "Depende dos modelos/nós; conferir sistema e GPU",
+    "source_ids": [
+      "SRC-AI-comfy-org-comfyui-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-comfy-org-comfyui",
+    "lock": "DOCUMENTADO",
+    "description": "Motor de workflows para imagem, vídeo e áudio",
+    "source_ids": [
+      "SRC-AI-comfy-org-comfyui-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-comfy-org-comfyui",
+    "lock": "REVISAR_VERSAO",
+    "description": "Consultar licença do motor e de cada nó/modelo"
+  },
+  "evals": {
+    "id": "EVAL-AI-comfy-org-comfyui",
+    "lock": "NOT_RUN"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-comfy-org-comfyui",
+    "lock": "REV_1",
+    "limitation": "Fonte documental não prova instalação, velocidade nem compatibilidade."
+  },
+  "wiring": {
+    "id": "WIRE-AI-comfy-org-comfyui",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

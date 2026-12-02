@@ -1,0 +1,3 @@
+# Cobertura e expansão
+
+Taxonomia de descoberta: [Hugging Face Tasks](https://huggingface.co/tasks). A R1 cobre texto/código, visão, transcrição, voz, imagem, vídeo, OCR e runtimes. Backlog explícito: embeddings/RAG, reranking, tradução, sumarização, classificação, visão computacional (detecção/segmentação/profundidade), áudio/música/separação, edição e restauração, 3D, multimodal, séries temporais, tabelas, grafos, robótica e aprendizado por reforço, biologia e outras tarefas científicas com avaliação de risco. Incluir famílias e variantes separadas; não alegar cobertura total nem ranking de melhores sem comparação. Cada categoria deve ter pelo menos um candidato e um teste pertinente antes de se dizer coberta.
