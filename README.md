@@ -6,21 +6,41 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 [Comece aqui](guias/PRIMEIROS-PASSOS.md) · [Como escolher pelo hardware](guias/HARDWARE.md) · [Variantes e segurança](guias/VARIANTES.md) · [Categorias e expansão](guias/COBERTURA.md) · [Histórico](CHANGELOG.md)
 
-**Estado:** 19 fichas documentais, zero instalações homologadas. Atualização por commits revisados; não é uma transmissão contínua em tempo real.
-
 <!-- INDEX:BEGIN -->
+**Estado:** 19 fichas documentais; nenhuma instalação homologada nesta revisão.
+
 ## Encontre por finalidade
+
+### Ferramentas
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/Comfy-Org/ComfyUI) |
+| [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ggml-org/llama.cpp) |
+| [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ollama/ollama) |
+
+### Imagem
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
+
+### OCR e documentos
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [PaddleOCR](catalogo/paddlepaddle/paddleocr/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md) |
 
 ### Texto e código
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [GPT-OSS 20B](catalogo/openai/gpt-oss-20b/README.md) | PC avançado | [Fonte oficial](https://huggingface.co/openai/gpt-oss-20b) |
-| [Claude](catalogo/anthropic/claude/README.md) | Referência — sem pesos confirmados | [Referência](https://platform.claude.com/docs/en/intro) |
-| [Amazon Ergo](catalogo/amazon/ergo/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/Amazon-FMR/Ergo) |
-| [Phi-4](catalogo/microsoft/phi-4/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/microsoft/phi-4) |
 | [Qwen3 8B](catalogo/alibaba/qwen3-8b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3-8B) |
+| [Amazon Ergo](catalogo/amazon/ergo/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/Amazon-FMR/Ergo) |
+| [Claude](catalogo/anthropic/claude/README.md) | Referência — sem pesos confirmados | [Referência](https://platform.claude.com/docs/en/intro) |
 | [DeepSeek R1 Distill Qwen 7B](catalogo/deepseek/r1-distill-qwen-7b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) |
+| [Phi-4](catalogo/microsoft/phi-4/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/microsoft/phi-4) |
+| [GPT-OSS 20B](catalogo/openai/gpt-oss-20b/README.md) | PC avançado | [Fonte oficial](https://huggingface.co/openai/gpt-oss-20b) |
 
 ### Texto e visão
 
@@ -43,32 +63,12 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 |---|---|---|
 | [Qwen3-TTS](catalogo/alibaba/qwen3-tts/README.md) | PC avançado — candidato | [Fonte oficial](https://github.com/QwenLM/Qwen3-TTS) |
 
-### Imagem
-
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
-
 ### Vídeo
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Wan 2.2](catalogo/wan/wan-2-2/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Wan-Video/Wan2.2) |
 | [LTX-Video](catalogo/lightricks/ltx-video/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Lightricks/ComfyUI-LTXVideo) |
-
-### OCR e documentos
-
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [PaddleOCR](catalogo/paddlepaddle/paddleocr/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md) |
-
-### Ferramentas
-
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/Comfy-Org/ComfyUI) |
-| [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ollama/ollama) |
-| [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ggml-org/llama.cpp) |
+| [Wan 2.2](catalogo/wan/wan-2-2/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Wan-Video/Wan2.2) |
 
 <!-- INDEX:END -->
 

@@ -2,31 +2,22 @@
   "schema": 1,
   "items": [
     {
-      "id": "AI-openai-gpt-oss-20b",
-      "path": "catalogo/openai/gpt-oss-20b",
-      "name": "GPT-OSS 20B",
+      "id": "AI-alibaba-qwen3-8b",
+      "path": "catalogo/alibaba/qwen3-8b",
+      "name": "Qwen3 8B",
       "category": "Texto e código",
-      "tier": "PC avançado",
-      "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://huggingface.co/openai/gpt-oss-20b"
-    },
-    {
-      "id": "AI-google-gemma-3-4b-it",
-      "path": "catalogo/google/gemma-3-4b-it",
-      "name": "Gemma 3 4B IT",
-      "category": "Texto e visão",
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://huggingface.co/google/gemma-3-4b-it"
+      "url": "https://huggingface.co/Qwen/Qwen3-8B"
     },
     {
-      "id": "AI-anthropic-claude",
-      "path": "catalogo/anthropic/claude",
-      "name": "Claude",
-      "category": "Texto e código",
-      "tier": "Referência — sem pesos confirmados",
-      "status": "REFERENCIA_SEM_PESOS",
-      "url": "https://platform.claude.com/docs/en/intro"
+      "id": "AI-alibaba-qwen3-tts",
+      "path": "catalogo/alibaba/qwen3-tts",
+      "name": "Qwen3-TTS",
+      "category": "Voz",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/QwenLM/Qwen3-TTS"
     },
     {
       "id": "AI-amazon-ergo",
@@ -38,6 +29,69 @@
       "url": "https://huggingface.co/Amazon-FMR/Ergo"
     },
     {
+      "id": "AI-anthropic-claude",
+      "path": "catalogo/anthropic/claude",
+      "name": "Claude",
+      "category": "Texto e código",
+      "tier": "Referência — sem pesos confirmados",
+      "status": "REFERENCIA_SEM_PESOS",
+      "url": "https://platform.claude.com/docs/en/intro"
+    },
+    {
+      "id": "AI-black-forest-labs-flux-1-schnell",
+      "path": "catalogo/black-forest-labs/flux-1-schnell",
+      "name": "FLUX.1 schnell",
+      "category": "Imagem",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
+    },
+    {
+      "id": "AI-comfy-org-comfyui",
+      "path": "catalogo/comfy-org/comfyui",
+      "name": "ComfyUI",
+      "category": "Ferramentas",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "id": "AI-deepseek-r1-distill-qwen-7b",
+      "path": "catalogo/deepseek/r1-distill-qwen-7b",
+      "name": "DeepSeek R1 Distill Qwen 7B",
+      "category": "Texto e código",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+    },
+    {
+      "id": "AI-ggml-org-llama-cpp",
+      "path": "catalogo/ggml-org/llama-cpp",
+      "name": "llama.cpp",
+      "category": "Ferramentas",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "id": "AI-google-gemma-3-4b-it",
+      "path": "catalogo/google/gemma-3-4b-it",
+      "name": "Gemma 3 4B IT",
+      "category": "Texto e visão",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/google/gemma-3-4b-it"
+    },
+    {
+      "id": "AI-lightricks-ltx-video",
+      "path": "catalogo/lightricks/ltx-video",
+      "name": "LTX-Video",
+      "category": "Vídeo",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/Lightricks/ComfyUI-LTXVideo"
+    },
+    {
       "id": "AI-meta-muse-spark-open",
       "path": "catalogo/meta/muse-spark-open",
       "name": "Muse Spark Open 816B",
@@ -45,6 +99,15 @@
       "tier": "Servidor / cluster",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4"
+    },
+    {
+      "id": "AI-microsoft-phi-4",
+      "path": "catalogo/microsoft/phi-4",
+      "name": "Phi-4",
+      "category": "Texto e código",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/microsoft/phi-4"
     },
     {
       "id": "AI-moonshotai-kimi-k3",
@@ -65,31 +128,22 @@
       "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
     },
     {
-      "id": "AI-microsoft-phi-4",
-      "path": "catalogo/microsoft/phi-4",
-      "name": "Phi-4",
-      "category": "Texto e código",
-      "tier": "PC avançado — candidato",
-      "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://huggingface.co/microsoft/phi-4"
-    },
-    {
-      "id": "AI-alibaba-qwen3-8b",
-      "path": "catalogo/alibaba/qwen3-8b",
-      "name": "Qwen3 8B",
-      "category": "Texto e código",
+      "id": "AI-ollama-ollama",
+      "path": "catalogo/ollama/ollama",
+      "name": "Ollama",
+      "category": "Ferramentas",
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://huggingface.co/Qwen/Qwen3-8B"
+      "url": "https://github.com/ollama/ollama"
     },
     {
-      "id": "AI-deepseek-r1-distill-qwen-7b",
-      "path": "catalogo/deepseek/r1-distill-qwen-7b",
-      "name": "DeepSeek R1 Distill Qwen 7B",
+      "id": "AI-openai-gpt-oss-20b",
+      "path": "catalogo/openai/gpt-oss-20b",
+      "name": "GPT-OSS 20B",
       "category": "Texto e código",
-      "tier": "PC pessoal — candidato",
+      "tier": "PC avançado",
       "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+      "url": "https://huggingface.co/openai/gpt-oss-20b"
     },
     {
       "id": "AI-openai-whisper",
@@ -101,42 +155,6 @@
       "url": "https://github.com/openai/whisper"
     },
     {
-      "id": "AI-alibaba-qwen3-tts",
-      "path": "catalogo/alibaba/qwen3-tts",
-      "name": "Qwen3-TTS",
-      "category": "Voz",
-      "tier": "PC avançado — candidato",
-      "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://github.com/QwenLM/Qwen3-TTS"
-    },
-    {
-      "id": "AI-black-forest-labs-flux-1-schnell",
-      "path": "catalogo/black-forest-labs/flux-1-schnell",
-      "name": "FLUX.1 schnell",
-      "category": "Imagem",
-      "tier": "PC avançado — candidato",
-      "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
-    },
-    {
-      "id": "AI-wan-wan-2-2",
-      "path": "catalogo/wan/wan-2-2",
-      "name": "Wan 2.2",
-      "category": "Vídeo",
-      "tier": "PC avançado / servidor — candidato",
-      "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://github.com/Wan-Video/Wan2.2"
-    },
-    {
-      "id": "AI-lightricks-ltx-video",
-      "path": "catalogo/lightricks/ltx-video",
-      "name": "LTX-Video",
-      "category": "Vídeo",
-      "tier": "PC avançado / servidor — candidato",
-      "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://github.com/Lightricks/ComfyUI-LTXVideo"
-    },
-    {
       "id": "AI-paddlepaddle-paddleocr",
       "path": "catalogo/paddlepaddle/paddleocr",
       "name": "PaddleOCR",
@@ -146,31 +164,13 @@
       "url": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md"
     },
     {
-      "id": "AI-comfy-org-comfyui",
-      "path": "catalogo/comfy-org/comfyui",
-      "name": "ComfyUI",
-      "category": "Ferramentas",
-      "tier": "PC pessoal — candidato",
+      "id": "AI-wan-wan-2-2",
+      "path": "catalogo/wan/wan-2-2",
+      "name": "Wan 2.2",
+      "category": "Vídeo",
+      "tier": "PC avançado / servidor — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://github.com/Comfy-Org/ComfyUI"
-    },
-    {
-      "id": "AI-ollama-ollama",
-      "path": "catalogo/ollama/ollama",
-      "name": "Ollama",
-      "category": "Ferramentas",
-      "tier": "PC pessoal — candidato",
-      "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://github.com/ollama/ollama"
-    },
-    {
-      "id": "AI-ggml-org-llama-cpp",
-      "path": "catalogo/ggml-org/llama-cpp",
-      "name": "llama.cpp",
-      "category": "Ferramentas",
-      "tier": "PC pessoal — candidato",
-      "status": "DOCUMENTADO_NAO_TESTADO",
-      "url": "https://github.com/ggml-org/llama.cpp"
+      "url": "https://github.com/Wan-Video/Wan2.2"
     }
   ]
 }
