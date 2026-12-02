@@ -1,0 +1,75 @@
+{
+  "id": "AI-alibaba-qwen-image-edit",
+  "name": "Qwen Image Edit",
+  "vendor": "alibaba",
+  "slug": "qwen-image-edit",
+  "category": "Edição de imagens",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-alibaba-qwen-image-edit",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Qwen/Qwen-Image-Edit",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-alibaba-qwen-image-edit-1",
+      "url": "https://huggingface.co/Qwen/Qwen-Image-Edit",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-alibaba-qwen-image-edit",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar cinco edições em fotos próprias; comparar preservação dos elementos não editados.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen-image-edit-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-alibaba-qwen-image-edit",
+    "lock": "NAO_MEDIDO",
+    "description": "20,43B; Diffusers; inglês/chinês listados; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen-image-edit-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-alibaba-qwen-image-edit",
+    "lock": "DOCUMENTADO",
+    "description": "Edição de imagens por instrução",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen-image-edit-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-alibaba-qwen-image-edit",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen-image-edit-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-alibaba-qwen-image-edit",
+    "lock": "NOT_RUN",
+    "planned": "Testar cinco edições em fotos próprias; comparar preservação dos elementos não editados."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-alibaba-qwen-image-edit",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-alibaba-qwen-image-edit",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

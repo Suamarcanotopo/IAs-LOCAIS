@@ -1,0 +1,75 @@
+{
+  "id": "AI-zai-cogvideox-5b",
+  "name": "CogVideoX 5B",
+  "vendor": "zai",
+  "slug": "cogvideox-5b",
+  "category": "Vídeo",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-zai-cogvideox-5b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/zai-org/CogVideoX-5b",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-zai-cogvideox-5b-1",
+      "url": "https://huggingface.co/zai-org/CogVideoX-5b",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-zai-cogvideox-5b",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar três clipes curtos e medir fidelidade ao prompt e VRAM.",
+    "source_ids": [
+      "SRC-AI-zai-cogvideox-5b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-zai-cogvideox-5b",
+    "lock": "NAO_MEDIDO",
+    "description": "5,57B; Diffusers; inglês listado; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-zai-cogvideox-5b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-zai-cogvideox-5b",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de vídeo por texto",
+    "source_ids": [
+      "SRC-AI-zai-cogvideox-5b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-zai-cogvideox-5b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria",
+    "source_ids": [
+      "SRC-AI-zai-cogvideox-5b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-zai-cogvideox-5b",
+    "lock": "NOT_RUN",
+    "planned": "Testar três clipes curtos e medir fidelidade ao prompt e VRAM."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-zai-cogvideox-5b",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-zai-cogvideox-5b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

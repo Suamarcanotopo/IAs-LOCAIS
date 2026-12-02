@@ -2,6 +2,24 @@
   "schema": 1,
   "items": [
     {
+      "id": "AI-ace-music-ace-step-v1-3-5b",
+      "path": "catalogo/ace-music/ace-step-v1-3-5b",
+      "name": "ACE-Step V1 3.5B",
+      "category": "Música e efeitos sonoros",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ACE-Music/ACE-Step-v1-3.5B"
+    },
+    {
+      "id": "AI-alibaba-qwen-image-edit",
+      "path": "catalogo/alibaba/qwen-image-edit",
+      "name": "Qwen Image Edit",
+      "category": "Edição de imagens",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen-Image-Edit"
+    },
+    {
       "id": "AI-alibaba-qwen3-8-27b",
       "path": "catalogo/alibaba/qwen3-8-27b",
       "name": "Qwen3.8 27B",
@@ -45,6 +63,15 @@
       "tier": "PC avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/QwenLM/Qwen3-TTS"
+    },
+    {
+      "id": "AI-alibaba-qwen3-tts-0-6b-base",
+      "path": "catalogo/alibaba/qwen3-tts-0-6b-base",
+      "name": "Qwen3 TTS 0.6B Base",
+      "category": "Voz",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
     },
     {
       "id": "AI-amazon-ergo",
@@ -119,6 +146,15 @@
       "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
     },
     {
+      "id": "AI-bria-rmbg-2-0",
+      "path": "catalogo/bria/rmbg-2-0",
+      "name": "BRIA RMBG 2.0",
+      "category": "Segmentação",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/briaai/RMBG-2.0"
+    },
+    {
       "id": "AI-comfy-org-comfyui",
       "path": "catalogo/comfy-org/comfyui",
       "name": "ComfyUI",
@@ -146,6 +182,15 @@
       "url": "https://huggingface.co/Ekam/Libra-TTS"
     },
     {
+      "id": "AI-funasr-paraformer-zh",
+      "path": "catalogo/funasr/paraformer-zh",
+      "name": "Paraformer ZH",
+      "category": "Transcrição",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/funasr/paraformer-zh"
+    },
+    {
       "id": "AI-ggml-org-llama-cpp",
       "path": "catalogo/ggml-org/llama-cpp",
       "name": "llama.cpp",
@@ -171,6 +216,15 @@
       "tier": "PC pessoal / avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/google/gemma-4-E4B-it"
+    },
+    {
+      "id": "AI-hexgrad-kokoro-82m",
+      "path": "catalogo/hexgrad/kokoro-82m",
+      "name": "Kokoro 82M",
+      "category": "Voz",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M"
     },
     {
       "id": "AI-higurashi-ai-haru-4b",
@@ -281,6 +335,15 @@
       "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4"
     },
     {
+      "id": "AI-meta-musicgen-small",
+      "path": "catalogo/meta/musicgen-small",
+      "name": "MusicGen Small",
+      "category": "Música e efeitos sonoros",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/facebook/musicgen-small"
+    },
+    {
       "id": "AI-meta-sam-3d-body-dinov3",
       "path": "catalogo/meta/sam-3d-body-dinov3",
       "name": "SAM 3D Body DINOv3",
@@ -299,6 +362,15 @@
       "url": "https://huggingface.co/facebook/sam3"
     },
     {
+      "id": "AI-microsoft-omniparser-v2",
+      "path": "catalogo/microsoft/omniparser-v2",
+      "name": "OmniParser V2",
+      "category": "Profundidade e visão",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/microsoft/OmniParser-v2.0"
+    },
+    {
       "id": "AI-microsoft-phi-4",
       "path": "catalogo/microsoft/phi-4",
       "name": "Phi-4",
@@ -315,6 +387,15 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
+    },
+    {
+      "id": "AI-microsoft-vibevoice-realtime-0-5b",
+      "path": "catalogo/microsoft/vibevoice-realtime-0-5b",
+      "name": "VibeVoice Realtime 0.5B",
+      "category": "Voz",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
     },
     {
       "id": "AI-mistral-ministral-3-3b-instruct",
@@ -351,6 +432,15 @@
       "tier": "Servidor / cluster",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+    },
+    {
+      "id": "AI-nari-labs-dia-1-6b",
+      "path": "catalogo/nari-labs/dia-1-6b",
+      "name": "Dia 1.6B",
+      "category": "Voz",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/nari-labs/Dia-1.6B"
     },
     {
       "id": "AI-nomic-ai-nomic-embed-text-v1-5",
@@ -407,6 +497,15 @@
       "url": "https://github.com/openai/whisper"
     },
     {
+      "id": "AI-openai-whisper-large-v3-turbo",
+      "path": "catalogo/openai/whisper-large-v3-turbo",
+      "name": "Whisper Large V3 Turbo",
+      "category": "Transcrição",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/openai/whisper-large-v3-turbo"
+    },
+    {
       "id": "AI-paddlepaddle-paddleocr",
       "path": "catalogo/paddlepaddle/paddleocr",
       "name": "PaddleOCR",
@@ -425,6 +524,69 @@
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
     },
     {
+      "id": "AI-pyannote-speaker-diarization-3-1",
+      "path": "catalogo/pyannote/speaker-diarization-3-1",
+      "name": "Pyannote Diarization 3.1",
+      "category": "Tratamento de áudio",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/pyannote/speaker-diarization-3.1"
+    },
+    {
+      "id": "AI-resembleai-chatterbox",
+      "path": "catalogo/resembleai/chatterbox",
+      "name": "Chatterbox",
+      "category": "Voz",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ResembleAI/chatterbox"
+    },
+    {
+      "id": "AI-stabilityai-sdxl-base-1-0",
+      "path": "catalogo/stabilityai/sdxl-base-1-0",
+      "name": "Stable Diffusion XL Base 1.0",
+      "category": "Imagem",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+    },
+    {
+      "id": "AI-stabilityai-stable-audio-open-1-0",
+      "path": "catalogo/stabilityai/stable-audio-open-1-0",
+      "name": "Stable Audio Open 1.0",
+      "category": "Música e efeitos sonoros",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0"
+    },
+    {
+      "id": "AI-systran-faster-whisper-large-v3",
+      "path": "catalogo/systran/faster-whisper-large-v3",
+      "name": "Faster Whisper Large V3",
+      "category": "Transcrição",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Systran/faster-whisper-large-v3"
+    },
+    {
+      "id": "AI-tencent-hunyuan3d-2-1",
+      "path": "catalogo/tencent/hunyuan3d-2-1",
+      "name": "Hunyuan3D 2.1",
+      "category": "3D e movimento",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/tencent/Hunyuan3D-2.1"
+    },
+    {
+      "id": "AI-tencent-hunyuanvideo-1-5",
+      "path": "catalogo/tencent/hunyuanvideo-1-5",
+      "name": "HunyuanVideo 1.5",
+      "category": "Vídeo",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/tencent/HunyuanVideo-1.5"
+    },
+    {
       "id": "AI-thinkingmachines-inkling-2-mini",
       "path": "catalogo/thinkingmachines/inkling-2-mini",
       "name": "Inkling-2 Mini",
@@ -441,6 +603,15 @@
       "tier": "PC avançado / servidor — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/Wan-Video/Wan2.2"
+    },
+    {
+      "id": "AI-zai-cogvideox-5b",
+      "path": "catalogo/zai/cogvideox-5b",
+      "name": "CogVideoX 5B",
+      "category": "Vídeo",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/zai-org/CogVideoX-5b"
     }
   ]
 }

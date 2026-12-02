@@ -1,0 +1,75 @@
+{
+  "id": "AI-microsoft-omniparser-v2",
+  "name": "OmniParser V2",
+  "vendor": "microsoft",
+  "slug": "omniparser-v2",
+  "category": "Profundidade e visão",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-microsoft-omniparser-v2",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/microsoft/OmniParser-v2.0",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-microsoft-omniparser-v2-1",
+      "url": "https://huggingface.co/microsoft/OmniParser-v2.0",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-microsoft-omniparser-v2",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar screenshots sintéticos e comparar caixas com gabarito; sem executar ações no sistema.",
+    "source_ids": [
+      "SRC-AI-microsoft-omniparser-v2-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-microsoft-omniparser-v2",
+    "lock": "NAO_MEDIDO",
+    "description": "Transformers; código personalizado indicado; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-microsoft-omniparser-v2-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-microsoft-omniparser-v2",
+    "lock": "DOCUMENTADO",
+    "description": "Análise de elementos de interface",
+    "source_ids": [
+      "SRC-AI-microsoft-omniparser-v2-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-microsoft-omniparser-v2",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT no Hub; revisar componentes",
+    "source_ids": [
+      "SRC-AI-microsoft-omniparser-v2-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-microsoft-omniparser-v2",
+    "lock": "NOT_RUN",
+    "planned": "Testar screenshots sintéticos e comparar caixas com gabarito; sem executar ações no sistema."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-microsoft-omniparser-v2",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-microsoft-omniparser-v2",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

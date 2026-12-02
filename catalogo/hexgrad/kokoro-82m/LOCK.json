@@ -1,0 +1,75 @@
+{
+  "id": "AI-hexgrad-kokoro-82m",
+  "name": "Kokoro 82M",
+  "vendor": "hexgrad",
+  "slug": "kokoro-82m",
+  "category": "Voz",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-hexgrad-kokoro-82m",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-hexgrad-kokoro-82m-1",
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-hexgrad-kokoro-82m",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar cinco frases; medir latência e pronúncia; português não comprovado.",
+    "source_ids": [
+      "SRC-AI-hexgrad-kokoro-82m-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-hexgrad-kokoro-82m",
+    "lock": "NAO_MEDIDO",
+    "description": "82M nominal; inglês indicado no Hub; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-hexgrad-kokoro-82m-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-hexgrad-kokoro-82m",
+    "lock": "DOCUMENTADO",
+    "description": "Narração leve",
+    "source_ids": [
+      "SRC-AI-hexgrad-kokoro-82m-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-hexgrad-kokoro-82m",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-hexgrad-kokoro-82m-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-hexgrad-kokoro-82m",
+    "lock": "NOT_RUN",
+    "planned": "Testar cinco frases; medir latência e pronúncia; português não comprovado."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-hexgrad-kokoro-82m",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-hexgrad-kokoro-82m",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

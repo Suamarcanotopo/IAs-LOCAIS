@@ -1,0 +1,75 @@
+{
+  "id": "AI-funasr-paraformer-zh",
+  "name": "Paraformer ZH",
+  "vendor": "funasr",
+  "slug": "paraformer-zh",
+  "category": "Transcrição",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-funasr-paraformer-zh",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/funasr/paraformer-zh",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-funasr-paraformer-zh-1",
+      "url": "https://huggingface.co/funasr/paraformer-zh",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-funasr-paraformer-zh",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar amostras autorizadas em idiomas suportados; não prometer português.",
+    "source_ids": [
+      "SRC-AI-funasr-paraformer-zh-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-funasr-paraformer-zh",
+    "lock": "NAO_MEDIDO",
+    "description": "FunASR; chinês e inglês listados; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-funasr-paraformer-zh-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-funasr-paraformer-zh",
+    "lock": "DOCUMENTADO",
+    "description": "Reconhecimento de fala",
+    "source_ids": [
+      "SRC-AI-funasr-paraformer-zh-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-funasr-paraformer-zh",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-funasr-paraformer-zh-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-funasr-paraformer-zh",
+    "lock": "NOT_RUN",
+    "planned": "Testar amostras autorizadas em idiomas suportados; não prometer português."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-funasr-paraformer-zh",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-funasr-paraformer-zh",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

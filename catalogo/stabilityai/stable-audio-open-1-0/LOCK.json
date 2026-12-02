@@ -1,0 +1,75 @@
+{
+  "id": "AI-stabilityai-stable-audio-open-1-0",
+  "name": "Stable Audio Open 1.0",
+  "vendor": "stabilityai",
+  "slug": "stable-audio-open-1-0",
+  "category": "Música e efeitos sonoros",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-stabilityai-stable-audio-open-1-0",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/stabilityai/stable-audio-open-1.0",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-stabilityai-stable-audio-open-1-0-1",
+      "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-stabilityai-stable-audio-open-1-0",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Conferir termos e pipeline; testar três efeitos curtos e medir duração, clipping e memória.",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-audio-open-1-0-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-stabilityai-stable-audio-open-1-0",
+    "lock": "NAO_MEDIDO",
+    "description": "1,21B; stable-audio-tools/Diffusers; acesso condicionado; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-audio-open-1-0-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-stabilityai-stable-audio-open-1-0",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de áudio e efeitos",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-audio-open-1-0-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-stabilityai-stable-audio-open-1-0",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria; revisar condições comerciais",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-audio-open-1-0-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-stabilityai-stable-audio-open-1-0",
+    "lock": "NOT_RUN",
+    "planned": "Conferir termos e pipeline; testar três efeitos curtos e medir duração, clipping e memória."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-stabilityai-stable-audio-open-1-0",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-stabilityai-stable-audio-open-1-0",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -21,7 +21,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 [Como escolher e instalar com segurança](guias/PRIMEIROS-PASSOS.md) · [Últimas adições e metodologia](CHANGELOG.md)
 
 <!-- INDEX:BEGIN -->
-**Estado:** 49 fichas documentais; nenhuma instalação homologada nesta revisão.
+**Estado:** 68 fichas documentais; nenhuma instalação homologada nesta revisão.
 
 ## Encontre por finalidade
 
@@ -30,6 +30,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
 | [SAM 3D Body DINOv3](catalogo/meta/sam-3d-body-dinov3/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/facebook/sam-3d-body-dinov3) |
+| [Hunyuan3D 2.1](catalogo/tencent/hunyuan3d-2-1/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/tencent/Hunyuan3D-2.1) |
 
 ### Design vetorial
 
@@ -41,6 +42,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
+| [Qwen Image Edit](catalogo/alibaba/qwen-image-edit/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen-Image-Edit) |
 | [FLUX.3 Image Klein Comfy](catalogo/black-forest-labs/flux-3-image-klein-comfy/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) |
 
 ### Embeddings e RAG
@@ -68,6 +70,15 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 | [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
 | [Ming Image 0.2 Design](catalogo/inclusionai/ming-image-0-2-design/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
 | [Nemotron Labs Image 30B A3B](catalogo/nvidia/nemotron-labs-image-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) |
+| [Stable Diffusion XL Base 1.0](catalogo/stabilityai/sdxl-base-1-0/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
+
+### Música e efeitos sonoros
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [ACE-Step V1 3.5B](catalogo/ace-music/ace-step-v1-3-5b/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/ACE-Music/ACE-Step-v1-3.5B) |
+| [MusicGen Small](catalogo/meta/musicgen-small/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/facebook/musicgen-small) |
+| [Stable Audio Open 1.0](catalogo/stabilityai/stable-audio-open-1-0/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/stabilityai/stable-audio-open-1.0) |
 
 ### OCR e documentos
 
@@ -82,6 +93,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
 | [DepthPro 2](catalogo/apple/depthpro2/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/apple/DepthPro2) |
+| [OmniParser V2](catalogo/microsoft/omniparser-v2/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/microsoft/OmniParser-v2.0) |
 
 ### Restauração de imagens
 
@@ -93,6 +105,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
+| [BRIA RMBG 2.0](catalogo/bria/rmbg-2-0/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/briaai/RMBG-2.0) |
 | [SAM 3](catalogo/meta/sam3/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/facebook/sam3) |
 
 ### Texto e código
@@ -130,21 +143,30 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
+| [Paraformer ZH](catalogo/funasr/paraformer-zh/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/funasr/paraformer-zh) |
 | [Whisper](catalogo/openai/whisper/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/openai/whisper) |
+| [Whisper Large V3 Turbo](catalogo/openai/whisper-large-v3-turbo/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/openai/whisper-large-v3-turbo) |
+| [Faster Whisper Large V3](catalogo/systran/faster-whisper-large-v3/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/Systran/faster-whisper-large-v3) |
 
 ### Tratamento de áudio
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
 | [Inworld Voice Isolator](catalogo/inworld/voice-isolator/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/inworld/voice-isolator) |
+| [Pyannote Diarization 3.1](catalogo/pyannote/speaker-diarization-3-1/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/pyannote/speaker-diarization-3.1) |
 
 ### Voz
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
 | [Qwen3-TTS](catalogo/alibaba/qwen3-tts/README.md) | PC avançado — candidato | [Fonte oficial](https://github.com/QwenLM/Qwen3-TTS) |
+| [Qwen3 TTS 0.6B Base](catalogo/alibaba/qwen3-tts-0-6b-base/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base) |
 | [Libra TTS](catalogo/ekam/libra-tts/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/Ekam/Libra-TTS) |
+| [Kokoro 82M](catalogo/hexgrad/kokoro-82m/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/hexgrad/Kokoro-82M) |
 | [Haru 4B](catalogo/higurashi-ai/haru-4b/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/higurashi-ai/Haru-4B) |
+| [VibeVoice Realtime 0.5B](catalogo/microsoft/vibevoice-realtime-0-5b/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B) |
+| [Dia 1.6B](catalogo/nari-labs/dia-1-6b/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/nari-labs/Dia-1.6B) |
+| [Chatterbox](catalogo/resembleai/chatterbox/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/ResembleAI/chatterbox) |
 
 ### Vídeo
 
@@ -152,7 +174,9 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 |---|---|---|
 | [LTX-2.5](catalogo/lightricks/ltx-2-5/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Lightricks/LTX-2.5) |
 | [LTX-Video](catalogo/lightricks/ltx-video/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Lightricks/ComfyUI-LTXVideo) |
+| [HunyuanVideo 1.5](catalogo/tencent/hunyuanvideo-1-5/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/tencent/HunyuanVideo-1.5) |
 | [Wan 2.2](catalogo/wan/wan-2-2/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Wan-Video/Wan2.2) |
+| [CogVideoX 5B](catalogo/zai/cogvideox-5b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/zai-org/CogVideoX-5b) |
 
 <!-- INDEX:END -->
 

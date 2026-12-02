@@ -1,0 +1,75 @@
+{
+  "id": "AI-ace-music-ace-step-v1-3-5b",
+  "name": "ACE-Step V1 3.5B",
+  "vendor": "ace-music",
+  "slug": "ace-step-v1-3-5b",
+  "category": "Música e efeitos sonoros",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-ace-music-ace-step-v1-3-5b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/ACE-Music/ACE-Step-v1-3.5B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-ace-music-ace-step-v1-3-5b-1",
+      "url": "https://huggingface.co/ACE-Music/ACE-Step-v1-3.5B",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-ace-music-ace-step-v1-3-5b",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar três descrições autorais; avaliar duração e artefatos; checar direitos das saídas.",
+    "source_ids": [
+      "SRC-AI-ace-music-ace-step-v1-3-5b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-ace-music-ace-step-v1-3-5b",
+    "lock": "NAO_MEDIDO",
+    "description": "3,5B nominal; Diffusers; português listado; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-ace-music-ace-step-v1-3-5b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-ace-music-ace-step-v1-3-5b",
+    "lock": "DOCUMENTADO",
+    "description": "Geração musical",
+    "source_ids": [
+      "SRC-AI-ace-music-ace-step-v1-3-5b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-ace-music-ace-step-v1-3-5b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-ace-music-ace-step-v1-3-5b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-ace-music-ace-step-v1-3-5b",
+    "lock": "NOT_RUN",
+    "planned": "Testar três descrições autorais; avaliar duração e artefatos; checar direitos das saídas."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-ace-music-ace-step-v1-3-5b",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-ace-music-ace-step-v1-3-5b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

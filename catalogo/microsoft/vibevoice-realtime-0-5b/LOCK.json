@@ -1,0 +1,75 @@
+{
+  "id": "AI-microsoft-vibevoice-realtime-0-5b",
+  "name": "VibeVoice Realtime 0.5B",
+  "vendor": "microsoft",
+  "slug": "vibevoice-realtime-0-5b",
+  "category": "Voz",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-microsoft-vibevoice-realtime-0-5b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-microsoft-vibevoice-realtime-0-5b-1",
+      "url": "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-microsoft-vibevoice-realtime-0-5b",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Medir tempo até primeiro áudio e qualidade em texto longo; português não comprovado.",
+    "source_ids": [
+      "SRC-AI-microsoft-vibevoice-realtime-0-5b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-microsoft-vibevoice-realtime-0-5b",
+    "lock": "NAO_MEDIDO",
+    "description": "1,02B nos metadados; Transformers streaming; inglês listado; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-microsoft-vibevoice-realtime-0-5b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-microsoft-vibevoice-realtime-0-5b",
+    "lock": "DOCUMENTADO",
+    "description": "Narração em fluxo",
+    "source_ids": [
+      "SRC-AI-microsoft-vibevoice-realtime-0-5b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-microsoft-vibevoice-realtime-0-5b",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT",
+    "source_ids": [
+      "SRC-AI-microsoft-vibevoice-realtime-0-5b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-microsoft-vibevoice-realtime-0-5b",
+    "lock": "NOT_RUN",
+    "planned": "Medir tempo até primeiro áudio e qualidade em texto longo; português não comprovado."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-microsoft-vibevoice-realtime-0-5b",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-microsoft-vibevoice-realtime-0-5b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "AI-nari-labs-dia-1-6b",
+  "name": "Dia 1.6B",
+  "vendor": "nari-labs",
+  "slug": "dia-1-6b",
+  "category": "Voz",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-nari-labs-dia-1-6b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/nari-labs/Dia-1.6B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-nari-labs-dia-1-6b-1",
+      "url": "https://huggingface.co/nari-labs/Dia-1.6B",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-nari-labs-dia-1-6b",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar diálogo curto com duas vozes sintéticas e medir inteligibilidade.",
+    "source_ids": [
+      "SRC-AI-nari-labs-dia-1-6b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-nari-labs-dia-1-6b",
+    "lock": "NAO_MEDIDO",
+    "description": "1,61B; safetensors; inglês listado; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-nari-labs-dia-1-6b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-nari-labs-dia-1-6b",
+    "lock": "DOCUMENTADO",
+    "description": "Síntese de diálogos",
+    "source_ids": [
+      "SRC-AI-nari-labs-dia-1-6b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-nari-labs-dia-1-6b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-nari-labs-dia-1-6b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-nari-labs-dia-1-6b",
+    "lock": "NOT_RUN",
+    "planned": "Testar diálogo curto com duas vozes sintéticas e medir inteligibilidade."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-nari-labs-dia-1-6b",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-nari-labs-dia-1-6b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

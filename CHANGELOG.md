@@ -17,3 +17,8 @@
 ## R3.1 — 2026-12-02
 - 10 novas fichas: modelos compactos, programação, GPT-OSS 120B e embeddings; total 49.
 - Separação explícita entre aprendizado de prompts e instalação local. Nenhuma instalação homologada.
+
+## R4.1 — 2026-12-02
+- 19 fichas adicionais de áudio, voz, transcrição, música, vídeo, imagem, 3D e visão; total 68.
+- Nova categoria música e efeitos; 17 categorias. Licença não comercial indicada explicitamente para MusicGen.
+- Testes de modelo, revisões imutáveis e CI não homologados.

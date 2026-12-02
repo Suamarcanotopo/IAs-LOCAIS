@@ -1,0 +1,75 @@
+{
+  "id": "AI-alibaba-qwen3-tts-0-6b-base",
+  "name": "Qwen3 TTS 0.6B Base",
+  "vendor": "alibaba",
+  "slug": "qwen3-tts-0-6b-base",
+  "category": "Voz",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-alibaba-qwen3-tts-0-6b-base",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-alibaba-qwen3-tts-0-6b-base-1",
+      "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-alibaba-qwen3-tts-0-6b-base",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar frases próprias; medir pronúncia e latência; preservar consentimento.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-tts-0-6b-base-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-alibaba-qwen3-tts-0-6b-base",
+    "lock": "NAO_MEDIDO",
+    "description": "915M nos metadados; safetensors; português listado; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-tts-0-6b-base-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-alibaba-qwen3-tts-0-6b-base",
+    "lock": "DOCUMENTADO",
+    "description": "Síntese e adaptação de voz autorizada",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-tts-0-6b-base-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-alibaba-qwen3-tts-0-6b-base",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-tts-0-6b-base-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-alibaba-qwen3-tts-0-6b-base",
+    "lock": "NOT_RUN",
+    "planned": "Testar frases próprias; medir pronúncia e latência; preservar consentimento."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-alibaba-qwen3-tts-0-6b-base",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-alibaba-qwen3-tts-0-6b-base",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

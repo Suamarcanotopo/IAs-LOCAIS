@@ -1,0 +1,75 @@
+{
+  "id": "AI-meta-musicgen-small",
+  "name": "MusicGen Small",
+  "vendor": "meta",
+  "slug": "musicgen-small",
+  "category": "Música e efeitos sonoros",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-meta-musicgen-small",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/facebook/musicgen-small",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-meta-musicgen-small-1",
+      "url": "https://huggingface.co/facebook/musicgen-small",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-meta-musicgen-small",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar três descrições de música para pesquisa não comercial; conferir licença antes de qualquer distribuição.",
+    "source_ids": [
+      "SRC-AI-meta-musicgen-small-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-meta-musicgen-small",
+    "lock": "NAO_MEDIDO",
+    "description": "591M nos metadados; Transformers; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-meta-musicgen-small-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-meta-musicgen-small",
+    "lock": "DOCUMENTADO",
+    "description": "Geração musical experimental não comercial",
+    "source_ids": [
+      "SRC-AI-meta-musicgen-small-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-meta-musicgen-small",
+    "lock": "REVISAR_VERSAO",
+    "description": "CC BY-NC 4.0 — pesos não comerciais",
+    "source_ids": [
+      "SRC-AI-meta-musicgen-small-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-meta-musicgen-small",
+    "lock": "NOT_RUN",
+    "planned": "Testar três descrições de música para pesquisa não comercial; conferir licença antes de qualquer distribuição."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-meta-musicgen-small",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-meta-musicgen-small",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "AI-pyannote-speaker-diarization-3-1",
+  "name": "Pyannote Diarization 3.1",
+  "vendor": "pyannote",
+  "slug": "speaker-diarization-3-1",
+  "category": "Tratamento de áudio",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-pyannote-speaker-diarization-3-1",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/pyannote/speaker-diarization-3.1",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-pyannote-speaker-diarization-3-1-1",
+      "url": "https://huggingface.co/pyannote/speaker-diarization-3.1",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-pyannote-speaker-diarization-3-1",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Usar diálogo consentido com marcação temporal; medir erro de diarização.",
+    "source_ids": [
+      "SRC-AI-pyannote-speaker-diarization-3-1-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-pyannote-speaker-diarization-3-1",
+    "lock": "NAO_MEDIDO",
+    "description": "pyannote-audio; acesso condicionado; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-pyannote-speaker-diarization-3-1-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-pyannote-speaker-diarization-3-1",
+    "lock": "DOCUMENTADO",
+    "description": "Separação temporal de falantes, sem identificação nominal",
+    "source_ids": [
+      "SRC-AI-pyannote-speaker-diarization-3-1-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-pyannote-speaker-diarization-3-1",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT no Hub; revisar dependências",
+    "source_ids": [
+      "SRC-AI-pyannote-speaker-diarization-3-1-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-pyannote-speaker-diarization-3-1",
+    "lock": "NOT_RUN",
+    "planned": "Usar diálogo consentido com marcação temporal; medir erro de diarização."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-pyannote-speaker-diarization-3-1",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-pyannote-speaker-diarization-3-1",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

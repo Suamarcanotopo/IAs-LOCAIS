@@ -1,0 +1,75 @@
+{
+  "id": "AI-systran-faster-whisper-large-v3",
+  "name": "Faster Whisper Large V3",
+  "vendor": "systran",
+  "slug": "faster-whisper-large-v3",
+  "category": "Transcrição",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-systran-faster-whisper-large-v3",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Systran/faster-whisper-large-v3",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-systran-faster-whisper-large-v3-1",
+      "url": "https://huggingface.co/Systran/faster-whisper-large-v3",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-systran-faster-whisper-large-v3",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Comparar WER e latência com Whisper em cinco áudios; validar CPU/GPU e precisão.",
+    "source_ids": [
+      "SRC-AI-systran-faster-whisper-large-v3-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-systran-faster-whisper-large-v3",
+    "lock": "NAO_MEDIDO",
+    "description": "CTranslate2; variante convertida; português listado; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-systran-faster-whisper-large-v3-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-systran-faster-whisper-large-v3",
+    "lock": "DOCUMENTADO",
+    "description": "Transcrição com runtime otimizado",
+    "source_ids": [
+      "SRC-AI-systran-faster-whisper-large-v3-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-systran-faster-whisper-large-v3",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT; revisar modelo-base",
+    "source_ids": [
+      "SRC-AI-systran-faster-whisper-large-v3-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-systran-faster-whisper-large-v3",
+    "lock": "NOT_RUN",
+    "planned": "Comparar WER e latência com Whisper em cinco áudios; validar CPU/GPU e precisão."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-systran-faster-whisper-large-v3",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-systran-faster-whisper-large-v3",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

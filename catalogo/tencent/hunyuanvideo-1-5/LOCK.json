@@ -1,0 +1,75 @@
+{
+  "id": "AI-tencent-hunyuanvideo-1-5",
+  "name": "HunyuanVideo 1.5",
+  "vendor": "tencent",
+  "slug": "hunyuanvideo-1-5",
+  "category": "Vídeo",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-tencent-hunyuanvideo-1-5",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/tencent/HunyuanVideo-1.5",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-tencent-hunyuanvideo-1-5-1",
+      "url": "https://huggingface.co/tencent/HunyuanVideo-1.5",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-tencent-hunyuanvideo-1-5",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler model card e licença; selecionar runtime compatível com o sistema e checkpoint; fixar revisão e verificar integridade; executar em ambiente isolado com entrada própria. Testar clipe curto com imagem própria; medir VRAM e coerência temporal.",
+    "source_ids": [
+      "SRC-AI-tencent-hunyuanvideo-1-5-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-tencent-hunyuanvideo-1-5",
+    "lock": "NAO_MEDIDO",
+    "description": "Runtime HunyuanVideo-1.5/Diffusers; safetensors; RAM/VRAM, disco e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-tencent-hunyuanvideo-1-5-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-tencent-hunyuanvideo-1-5",
+    "lock": "DOCUMENTADO",
+    "description": "Texto ou imagem para vídeo",
+    "source_ids": [
+      "SRC-AI-tencent-hunyuanvideo-1-5-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-tencent-hunyuanvideo-1-5",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria",
+    "source_ids": [
+      "SRC-AI-tencent-hunyuanvideo-1-5-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-tencent-hunyuanvideo-1-5",
+    "lock": "NOT_RUN",
+    "planned": "Testar clipe curto com imagem própria; medir VRAM e coerência temporal."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-tencent-hunyuanvideo-1-5",
+    "lock": "REV_1",
+    "limitation": "Metadados consultados no Hub; licença integral, revisão imutável, download e runtime não homologados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-tencent-hunyuanvideo-1-5",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}
