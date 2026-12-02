@@ -1,0 +1,76 @@
+{
+  "id": "AI-thinkingmachines-inkling-2-mini",
+  "name": "Inkling-2 Mini",
+  "vendor": "thinkingmachines",
+  "slug": "inkling-2-mini",
+  "category": "Texto e visão",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-thinkingmachines-inkling-2-mini",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-thinkingmachines-inkling-2-mini-1",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "30/11/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-thinkingmachines-inkling-2-mini",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir suporte à arquitetura inkling2_loop no runtime; usar revisão oficial e amostra de imagem própria.",
+    "source_ids": [
+      "SRC-AI-thinkingmachines-inkling-2-mini-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-thinkingmachines-inkling-2-mini",
+    "lock": "NAO_MEDIDO",
+    "description": "26,4B; Transformers; safetensors; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-thinkingmachines-inkling-2-mini-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-thinkingmachines-inkling-2-mini",
+    "lock": "DOCUMENTADO",
+    "description": "Assistente multimodal e interpretação de imagens",
+    "source_ids": [
+      "SRC-AI-thinkingmachines-inkling-2-mini-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-thinkingmachines-inkling-2-mini",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-thinkingmachines-inkling-2-mini-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-thinkingmachines-inkling-2-mini",
+    "lock": "NOT_RUN",
+    "planned": "Identificar objetos e texto em 5 imagens sintéticas; comparar resposta com gabarito."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-thinkingmachines-inkling-2-mini",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-thinkingmachines-inkling-2-mini",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "AI-inclusionai-ming-image-0-2-design",
+  "name": "Ming Image 0.2 Design",
+  "vendor": "inclusionai",
+  "slug": "ming-image-0-2-design",
+  "category": "Imagem",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-inclusionai-ming-image-0-2-design",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-inclusionai-ming-image-0-2-design-1",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "01/12/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-inclusionai-ming-image-0-2-design",
+    "lock": "NAO_TESTADO",
+    "steps": "Revisar runtime personalizado, verificar arquivos e executar exemplo isolado.",
+    "source_ids": [
+      "SRC-AI-inclusionai-ming-image-0-2-design-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-inclusionai-ming-image-0-2-design",
+    "lock": "NAO_MEDIDO",
+    "description": "Runtime custom/Diffusers; safetensors; tamanho não medido; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-inclusionai-ming-image-0-2-design-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-inclusionai-ming-image-0-2-design",
+    "lock": "DOCUMENTADO",
+    "description": "Design gráfico, texto em imagens e RGBA conforme metadados",
+    "source_ids": [
+      "SRC-AI-inclusionai-ming-image-0-2-design-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-inclusionai-ming-image-0-2-design",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT",
+    "source_ids": [
+      "SRC-AI-inclusionai-ming-image-0-2-design-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-inclusionai-ming-image-0-2-design",
+    "lock": "NOT_RUN",
+    "planned": "Conferir legibilidade de texto e transparência em 5 peças."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-inclusionai-ming-image-0-2-design",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-inclusionai-ming-image-0-2-design",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

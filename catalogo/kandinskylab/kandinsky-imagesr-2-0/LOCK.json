@@ -1,0 +1,76 @@
+{
+  "id": "AI-kandinskylab-kandinsky-imagesr-2-0",
+  "name": "Kandinsky ImageSR 2.0",
+  "vendor": "kandinskylab",
+  "slug": "kandinsky-imagesr-2-0",
+  "category": "Restauração de imagens",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-kandinskylab-kandinsky-imagesr-2-0",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-kandinskylab-kandinsky-imagesr-2-0-1",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "02/12/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-kandinskylab-kandinsky-imagesr-2-0",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir pipeline KandinskyImageSR e versão do Diffusers; iniciar com imagem pequena.",
+    "source_ids": [
+      "SRC-AI-kandinskylab-kandinsky-imagesr-2-0-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-kandinskylab-kandinsky-imagesr-2-0",
+    "lock": "NAO_MEDIDO",
+    "description": "3,96B; Diffusers; safetensors; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-kandinskylab-kandinsky-imagesr-2-0-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-kandinskylab-kandinsky-imagesr-2-0",
+    "lock": "DOCUMENTADO",
+    "description": "Super-resolução e recuperação de detalhes",
+    "source_ids": [
+      "SRC-AI-kandinskylab-kandinsky-imagesr-2-0-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-kandinskylab-kandinsky-imagesr-2-0",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT",
+    "source_ids": [
+      "SRC-AI-kandinskylab-kandinsky-imagesr-2-0-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-kandinskylab-kandinsky-imagesr-2-0",
+    "lock": "NOT_RUN",
+    "planned": "Comparar resolução e artefatos com interpolação simples."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-kandinskylab-kandinsky-imagesr-2-0",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-kandinskylab-kandinsky-imagesr-2-0",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

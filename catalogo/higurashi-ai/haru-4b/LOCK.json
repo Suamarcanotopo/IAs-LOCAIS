@@ -1,0 +1,76 @@
+{
+  "id": "AI-higurashi-ai-haru-4b",
+  "name": "Haru 4B",
+  "vendor": "higurashi-ai",
+  "slug": "haru-4b",
+  "category": "Voz",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-higurashi-ai-haru-4b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/higurashi-ai/Haru-4B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-higurashi-ai-haru-4b-1",
+      "url": "https://huggingface.co/higurashi-ai/Haru-4B",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "13/11/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-higurashi-ai-haru-4b",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir runtime e suporte ao áudio; usar microfone ou gravação própria em ambiente isolado.",
+    "source_ids": [
+      "SRC-AI-higurashi-ai-haru-4b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-higurashi-ai-haru-4b",
+    "lock": "NAO_MEDIDO",
+    "description": "5,27B nos metadados; fala full-duplex; português indicado; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-higurashi-ai-haru-4b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-higurashi-ai-haru-4b",
+    "lock": "DOCUMENTADO",
+    "description": "Conversação de voz para voz",
+    "source_ids": [
+      "SRC-AI-higurashi-ai-haru-4b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-higurashi-ai-haru-4b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-higurashi-ai-haru-4b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-higurashi-ai-haru-4b",
+    "lock": "NOT_RUN",
+    "planned": "Medir latência e inteligibilidade em 5 perguntas em português."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-higurashi-ai-haru-4b",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-higurashi-ai-haru-4b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

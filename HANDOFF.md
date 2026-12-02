@@ -4,3 +4,6 @@
 
 ## R1.1 — índice e auditoria
 Commit 60dfc42df998c3654501cbc7623957544cc141aa: gerador determinístico, workflow GitHub Actions e auditoria de metadados upstream somente leitura, agendada semanalmente. Releitura via conector de todas as 19 fichas: 19/19 verificações de estrutura, IDs por ficha, vínculos de fontes e não promoção; nas primeiras 9 também igualdade completa com INDEX, nas outras 10 identidade por path. 204 IDs verificados por namespace; não é execução do validador Python. CI remoto sem execução retornada na consulta; clone no ambiente isolado bloqueado por DNS. Sem prova de execução do monitor, sem pin/hash homologado e sem proteção de branch comprovada. Repositório público confirmado. Não alegar autoatualização contínua: mudança detectada é candidata à revisão, não publicação automática.
+
+## R2 — expansão pública
+20 novos candidatos de fontes de publicadores confirmadas por metadados HF; total 39 fichas, nenhuma instalação homologada. Navegação rápida, sugestões, revisão de tráfego e teste de aceite por ficha nova. Revisões e checksums pendentes. [Revisão R2](governanca/REVISAO-R2.md). Preservar 19 fichas anteriores. Não publicar números de tráfego sem medição; revisão independente NOT_RUN. Papers novos referenciados, leitura integral pendente.

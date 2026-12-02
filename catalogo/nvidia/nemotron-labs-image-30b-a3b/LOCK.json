@@ -1,0 +1,84 @@
+{
+  "id": "AI-nvidia-nemotron-labs-image-30b-a3b",
+  "name": "Nemotron Labs Image 30B A3B",
+  "vendor": "nvidia",
+  "slug": "nemotron-labs-image-30b-a3b",
+  "category": "Imagem",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-nvidia-nemotron-labs-image-30b-a3b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-nvidia-nemotron-labs-image-30b-a3b-1",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "01/12/2026"
+    },
+    {
+      "id": "SRC-AI-nvidia-nemotron-labs-image-30b-a3b-2",
+      "url": "https://arxiv.org/abs/2611.31358",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-nvidia-nemotron-labs-image-30b-a3b",
+    "lock": "NAO_TESTADO",
+    "steps": "Revisar código remoto e termos NVIDIA; conferir requisitos antes de baixar.",
+    "source_ids": [
+      "SRC-AI-nvidia-nemotron-labs-image-30b-a3b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-nvidia-nemotron-labs-image-30b-a3b",
+    "lock": "NAO_MEDIDO",
+    "description": "32,63B nos metadados; Transformers; código personalizado; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-nvidia-nemotron-labs-image-30b-a3b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-nvidia-nemotron-labs-image-30b-a3b",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de imagens",
+    "source_ids": [
+      "SRC-AI-nvidia-nemotron-labs-image-30b-a3b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-nvidia-nemotron-labs-image-30b-a3b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença NVIDIA própria; revisar termos",
+    "source_ids": [
+      "SRC-AI-nvidia-nemotron-labs-image-30b-a3b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-nvidia-nemotron-labs-image-30b-a3b",
+    "lock": "NOT_RUN",
+    "planned": "Avaliar aderência a 5 prompts e medir consumo real."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-nvidia-nemotron-labs-image-30b-a3b",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-nvidia-nemotron-labs-image-30b-a3b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

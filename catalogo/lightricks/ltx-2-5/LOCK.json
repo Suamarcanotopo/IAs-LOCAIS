@@ -1,0 +1,84 @@
+{
+  "id": "AI-lightricks-ltx-2-5",
+  "name": "LTX-2.5",
+  "vendor": "lightricks",
+  "slug": "ltx-2-5",
+  "category": "Vídeo",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-lightricks-ltx-2-5",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Lightricks/LTX-2.5",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-lightricks-ltx-2-5-1",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "26/11/2026"
+    },
+    {
+      "id": "SRC-AI-lightricks-ltx-2-5-2",
+      "url": "https://arxiv.org/abs/2601.03233",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-lightricks-ltx-2-5",
+    "lock": "NAO_TESTADO",
+    "steps": "Ler termos no Hugging Face; selecionar checkpoint e workflow correspondente no ComfyUI; começar com clip curto.",
+    "source_ids": [
+      "SRC-AI-lightricks-ltx-2-5-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-lightricks-ltx-2-5",
+    "lock": "NAO_MEDIDO",
+    "description": "Checkpoint de difusão; ComfyUI; VRAM e tamanho variam por arquivo; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-lightricks-ltx-2-5-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-lightricks-ltx-2-5",
+    "lock": "DOCUMENTADO",
+    "description": "Geração audiovisual a partir de texto, imagens e áudio, conforme variante",
+    "source_ids": [
+      "SRC-AI-lightricks-ltx-2-5-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-lightricks-ltx-2-5",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria; acesso condicionado",
+    "source_ids": [
+      "SRC-AI-lightricks-ltx-2-5-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-lightricks-ltx-2-5",
+    "lock": "NOT_RUN",
+    "planned": "Avaliar consistência, áudio sincronizado e pico de VRAM."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-lightricks-ltx-2-5",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-lightricks-ltx-2-5",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "AI-meta-sam3",
+  "name": "SAM 3",
+  "vendor": "meta",
+  "slug": "sam3",
+  "category": "Segmentação",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-meta-sam3",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/facebook/sam3",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-meta-sam3-1",
+      "url": "https://huggingface.co/facebook/sam3",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "20/11/2025"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-meta-sam3",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir termos e versão do runtime; iniciar com imagem sintética.",
+    "source_ids": [
+      "SRC-AI-meta-sam3-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-meta-sam3",
+    "lock": "NAO_MEDIDO",
+    "description": "0,86B; Transformers; safetensors; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-meta-sam3-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-meta-sam3",
+    "lock": "DOCUMENTADO",
+    "description": "Máscaras de objetos em imagens e vídeo",
+    "source_ids": [
+      "SRC-AI-meta-sam3-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-meta-sam3",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria; acesso condicionado",
+    "source_ids": [
+      "SRC-AI-meta-sam3-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-meta-sam3",
+    "lock": "NOT_RUN",
+    "planned": "Medir IoU de máscaras em 5 exemplos com gabarito."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-meta-sam3",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-meta-sam3",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

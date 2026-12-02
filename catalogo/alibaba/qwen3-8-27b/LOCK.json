@@ -1,0 +1,76 @@
+{
+  "id": "AI-alibaba-qwen3-8-27b",
+  "name": "Qwen3.8 27B",
+  "vendor": "alibaba",
+  "slug": "qwen3-8-27b",
+  "category": "Texto e visão",
+  "tier": "PC avançado / servidor — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-alibaba-qwen3-8-27b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Qwen/Qwen3.8-27B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-alibaba-qwen3-8-27b-1",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "07/11/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-alibaba-qwen3-8-27b",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir arquitetura qwen3_5 e requisitos no model card; escolher formato e runtime compatíveis.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-8-27b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-alibaba-qwen3-8-27b",
+    "lock": "NAO_MEDIDO",
+    "description": "27,78B; Transformers; safetensors; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-8-27b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-alibaba-qwen3-8-27b",
+    "lock": "DOCUMENTADO",
+    "description": "Assistentes multimodais e análise de imagens",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-8-27b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-alibaba-qwen3-8-27b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen3-8-27b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-alibaba-qwen3-8-27b",
+    "lock": "NOT_RUN",
+    "planned": "Avaliar 10 tarefas em português e 5 imagens com gabarito."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-alibaba-qwen3-8-27b",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-alibaba-qwen3-8-27b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

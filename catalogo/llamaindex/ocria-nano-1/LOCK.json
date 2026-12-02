@@ -1,0 +1,84 @@
+{
+  "id": "AI-llamaindex-ocria-nano-1",
+  "name": "OCRia Nano 1",
+  "vendor": "llamaindex",
+  "slug": "ocria-nano-1",
+  "category": "OCR e documentos",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-llamaindex-ocria-nano-1",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/llamaindex/OCRia-nano-1",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-llamaindex-ocria-nano-1-1",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "01/12/2026"
+    },
+    {
+      "id": "SRC-AI-llamaindex-ocria-nano-1-2",
+      "url": "https://arxiv.org/abs/2611.38018",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-llamaindex-ocria-nano-1",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir versão do liteparse e artefato ONNX; testar PDF sintético local.",
+    "source_ids": [
+      "SRC-AI-llamaindex-ocria-nano-1-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-llamaindex-ocria-nano-1",
+    "lock": "NAO_MEDIDO",
+    "description": "ONNX/liteparse; CPU indicada nos metadados; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-llamaindex-ocria-nano-1-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-llamaindex-ocria-nano-1",
+    "lock": "DOCUMENTADO",
+    "description": "Extração de documentos PDF, tabelas e layout",
+    "source_ids": [
+      "SRC-AI-llamaindex-ocria-nano-1-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-llamaindex-ocria-nano-1",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria; revisar termos",
+    "source_ids": [
+      "SRC-AI-llamaindex-ocria-nano-1-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-llamaindex-ocria-nano-1",
+    "lock": "NOT_RUN",
+    "planned": "Medir precisão textual e ordem de leitura em 3 PDFs."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-llamaindex-ocria-nano-1",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-llamaindex-ocria-nano-1",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

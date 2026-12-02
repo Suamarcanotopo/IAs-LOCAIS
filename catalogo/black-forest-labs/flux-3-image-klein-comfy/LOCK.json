@@ -1,0 +1,76 @@
+{
+  "id": "AI-black-forest-labs-flux-3-image-klein-comfy",
+  "name": "FLUX.3 Image Klein Comfy",
+  "vendor": "black-forest-labs",
+  "slug": "flux-3-image-klein-comfy",
+  "category": "Edição de imagens",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-black-forest-labs-flux-3-image-klein-comfy",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-black-forest-labs-flux-3-image-klein-comfy-1",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "19/11/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-black-forest-labs-flux-3-image-klein-comfy",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir termos, arquivos e workflow oficial; importar somente nós revisados.",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-3-image-klein-comfy-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-black-forest-labs-flux-3-image-klein-comfy",
+    "lock": "NAO_MEDIDO",
+    "description": "Checkpoint para ComfyUI; tamanho e VRAM dependem da variante; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-3-image-klein-comfy-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-black-forest-labs-flux-3-image-klein-comfy",
+    "lock": "DOCUMENTADO",
+    "description": "Geração e edição de imagens via ComfyUI",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-3-image-klein-comfy-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-black-forest-labs-flux-3-image-klein-comfy",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria; acesso condicionado",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-3-image-klein-comfy-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-black-forest-labs-flux-3-image-klein-comfy",
+    "lock": "NOT_RUN",
+    "planned": "Editar imagem própria sem alterar elementos protegidos."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-black-forest-labs-flux-3-image-klein-comfy",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-black-forest-labs-flux-3-image-klein-comfy",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

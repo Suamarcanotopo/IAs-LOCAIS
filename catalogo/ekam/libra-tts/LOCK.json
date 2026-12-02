@@ -1,0 +1,76 @@
+{
+  "id": "AI-ekam-libra-tts",
+  "name": "Libra TTS",
+  "vendor": "ekam",
+  "slug": "libra-tts",
+  "category": "Voz",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-ekam-libra-tts",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Ekam/Libra-TTS",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-ekam-libra-tts-1",
+      "url": "https://huggingface.co/Ekam/Libra-TTS",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "28/11/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-ekam-libra-tts",
+    "lock": "NAO_TESTADO",
+    "steps": "Selecionar backend MLX (Apple compatível) ou ONNX conforme documentação; testar texto próprio.",
+    "source_ids": [
+      "SRC-AI-ekam-libra-tts-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-ekam-libra-tts",
+    "lock": "NAO_MEDIDO",
+    "description": "0,307B; MLX/ONNX; derivado Qwen3-TTS; português indicado; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-ekam-libra-tts-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-ekam-libra-tts",
+    "lock": "DOCUMENTADO",
+    "description": "Síntese vocal multilíngue",
+    "source_ids": [
+      "SRC-AI-ekam-libra-tts-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-ekam-libra-tts",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 no registro; conferir base",
+    "source_ids": [
+      "SRC-AI-ekam-libra-tts-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-ekam-libra-tts",
+    "lock": "NOT_RUN",
+    "planned": "Avaliar naturalidade e pronúncia portuguesa em 5 frases."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-ekam-libra-tts",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-ekam-libra-tts",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

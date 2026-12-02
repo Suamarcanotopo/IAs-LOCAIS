@@ -1,0 +1,84 @@
+{
+  "id": "AI-baai-bge-m3",
+  "name": "BGE-M3",
+  "vendor": "baai",
+  "slug": "bge-m3",
+  "category": "Embeddings e RAG",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-baai-bge-m3",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/BAAI/bge-m3",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-baai-bge-m3-1",
+      "url": "https://huggingface.co/BAAI/bge-m3",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "03/07/2024"
+    },
+    {
+      "id": "SRC-AI-baai-bge-m3-2",
+      "url": "https://arxiv.org/abs/2402.03216",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-baai-bge-m3",
+    "lock": "NAO_TESTADO",
+    "steps": "Usar runtime indicado na ficha; indexar 20 documentos públicos ou sintéticos.",
+    "source_ids": [
+      "SRC-AI-baai-bge-m3-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-baai-bge-m3",
+    "lock": "NAO_MEDIDO",
+    "description": "Sentence Transformers / ONNX; arquitetura XLM-RoBERTa; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-baai-bge-m3-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-baai-bge-m3",
+    "lock": "DOCUMENTADO",
+    "description": "Representações vetoriais para busca documental",
+    "source_ids": [
+      "SRC-AI-baai-bge-m3-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-baai-bge-m3",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT",
+    "source_ids": [
+      "SRC-AI-baai-bge-m3-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-baai-bge-m3",
+    "lock": "NOT_RUN",
+    "planned": "Medir recall@5 em 10 perguntas."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-baai-bge-m3",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-baai-bge-m3",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

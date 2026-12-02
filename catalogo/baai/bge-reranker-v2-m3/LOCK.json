@@ -1,0 +1,84 @@
+{
+  "id": "AI-baai-bge-reranker-v2-m3",
+  "name": "BGE Reranker v2 M3",
+  "vendor": "baai",
+  "slug": "bge-reranker-v2-m3",
+  "category": "Embeddings e RAG",
+  "tier": "PC pessoal — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-baai-bge-reranker-v2-m3",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-baai-bge-reranker-v2-m3-1",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "24/06/2024"
+    },
+    {
+      "id": "SRC-AI-baai-bge-reranker-v2-m3-2",
+      "url": "https://arxiv.org/abs/2402.03216",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-baai-bge-reranker-v2-m3",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir API do reranker na ficha; passar pares pergunta/documento sintéticos.",
+    "source_ids": [
+      "SRC-AI-baai-bge-reranker-v2-m3-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-baai-bge-reranker-v2-m3",
+    "lock": "NAO_MEDIDO",
+    "description": "0,568B; Transformers/Sentence Transformers; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-baai-bge-reranker-v2-m3-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-baai-bge-reranker-v2-m3",
+    "lock": "DOCUMENTADO",
+    "description": "Reordenar resultados de busca por relevância",
+    "source_ids": [
+      "SRC-AI-baai-bge-reranker-v2-m3-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-baai-bge-reranker-v2-m3",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-baai-bge-reranker-v2-m3-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-baai-bge-reranker-v2-m3",
+    "lock": "NOT_RUN",
+    "planned": "Comparar MRR antes e depois do reranking."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-baai-bge-reranker-v2-m3",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-baai-bge-reranker-v2-m3",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

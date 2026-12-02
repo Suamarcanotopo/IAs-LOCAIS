@@ -1,0 +1,76 @@
+{
+  "id": "AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+  "name": "Ternary Bonsai 2.5 27B GGUF",
+  "vendor": "prism-ml",
+  "slug": "ternary-bonsai-2-5-27b-gguf",
+  "category": "Texto e código",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-prism-ml-ternary-bonsai-2-5-27b-gguf-1",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "24/11/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir versão/fork do llama.cpp exigida na ficha; escolher arquivo GGUF e registrar tamanho/hash antes de carregar.",
+    "source_ids": [
+      "SRC-AI-prism-ml-ternary-bonsai-2-5-27b-gguf-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+    "lock": "NAO_MEDIDO",
+    "description": "GGUF ternário; base Qwen3.8-27B; llama.cpp compatível com formato exigido; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-prism-ml-ternary-bonsai-2-5-27b-gguf-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+    "lock": "DOCUMENTADO",
+    "description": "Assistentes locais com quantização agressiva",
+    "source_ids": [
+      "SRC-AI-prism-ml-ternary-bonsai-2-5-27b-gguf-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-prism-ml-ternary-bonsai-2-5-27b-gguf-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+    "lock": "NOT_RUN",
+    "planned": "Comparar qualidade, latência e pico de memória com base em 10 prompts."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

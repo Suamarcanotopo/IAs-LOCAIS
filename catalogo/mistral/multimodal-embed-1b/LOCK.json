@@ -1,0 +1,84 @@
+{
+  "id": "AI-mistral-multimodal-embed-1b",
+  "name": "Mistral Multimodal Embed 1B",
+  "vendor": "mistral",
+  "slug": "multimodal-embed-1b",
+  "category": "Embeddings e RAG",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-mistral-multimodal-embed-1b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-mistral-multimodal-embed-1b-1",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "01/12/2026"
+    },
+    {
+      "id": "SRC-AI-mistral-multimodal-embed-1b-2",
+      "url": "https://arxiv.org/abs/2611.40240",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-mistral-multimodal-embed-1b",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir dependências e revisar código customizado; indexar pequeno conjunto local de mídia.",
+    "source_ids": [
+      "SRC-AI-mistral-multimodal-embed-1b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-mistral-multimodal-embed-1b",
+    "lock": "NAO_MEDIDO",
+    "description": "1,24B; Transformers/Sentence Transformers; código personalizado; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-mistral-multimodal-embed-1b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-mistral-multimodal-embed-1b",
+    "lock": "DOCUMENTADO",
+    "description": "Busca semântica cruzada de texto, imagem e vídeo",
+    "source_ids": [
+      "SRC-AI-mistral-multimodal-embed-1b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-mistral-multimodal-embed-1b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-mistral-multimodal-embed-1b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-mistral-multimodal-embed-1b",
+    "lock": "NOT_RUN",
+    "planned": "Medir recall@5 em consultas com respostas conhecidas."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-mistral-multimodal-embed-1b",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-mistral-multimodal-embed-1b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "AI-baidu-unlimited-svg",
+  "name": "Unlimited-SVG",
+  "vendor": "baidu",
+  "slug": "unlimited-svg",
+  "category": "Design vetorial",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-baidu-unlimited-svg",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/baidu/Unlimited-SVG",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-baidu-unlimited-svg-1",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "01/12/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-baidu-unlimited-svg",
+    "lock": "NAO_TESTADO",
+    "steps": "Revisar código personalizado antes de executar; selecionar ambiente isolado e amostra própria.",
+    "source_ids": [
+      "SRC-AI-baidu-unlimited-svg-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-baidu-unlimited-svg",
+    "lock": "NAO_MEDIDO",
+    "description": "3,34B; Transformers; código personalizado; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-baidu-unlimited-svg-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-baidu-unlimited-svg",
+    "lock": "DOCUMENTADO",
+    "description": "Investigar geração de SVG e design vetorial",
+    "source_ids": [
+      "SRC-AI-baidu-unlimited-svg-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-baidu-unlimited-svg",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT",
+    "source_ids": [
+      "SRC-AI-baidu-unlimited-svg-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-baidu-unlimited-svg",
+    "lock": "NOT_RUN",
+    "planned": "Validar XML/SVG, renderizar sem scripts e comparar fidelidade visual."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-baidu-unlimited-svg",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-baidu-unlimited-svg",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -6,10 +6,50 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 [Comece aqui](guias/PRIMEIROS-PASSOS.md) · [Como escolher pelo hardware](guias/HARDWARE.md) · [Variantes e segurança](guias/VARIANTES.md) · [Categorias e expansão](guias/COBERTURA.md) · [Histórico](CHANGELOG.md)
 
+## Escolha rápida: o que você quer fazer?
+
+| Quero... | Comece por |
+|---|---|
+| Conversar com IA no meu PC | [Ollama](catalogo/ollama/ollama/README.md) + [Qwen3 8B](catalogo/alibaba/qwen3-8b/README.md) |
+| Criar imagens e vídeos | [ComfyUI](catalogo/comfy-org/comfyui/README.md) + [FLUX](catalogo/black-forest-labs/flux-1-schnell/README.md) / [LTX-2.5](catalogo/lightricks/ltx-2-5/README.md) |
+| Limpar áudio e transcrever | [Inworld Voice Isolator](catalogo/inworld/voice-isolator/README.md) + [Whisper](catalogo/openai/whisper/README.md) |
+| Ler PDFs e montar busca privada | [Granite Docling](catalogo/ibm/granite-docling-v2-2b/README.md) + [BGE-M3](catalogo/baai/bge-m3/README.md) |
+| Estudar 3D | [SAM 3D Body](catalogo/meta/sam-3d-body-dinov3/README.md) |
+
+**Quer acompanhar novidades?** Use Star para salvar a biblioteca e Watch para receber atualizações conforme suas preferências. Encontrou erro ou quer sugerir uma IA? [Abra uma issue](https://github.com/Suamarcanotopo/IAs-LOCAIS/issues/new) com link oficial, versão e seu hardware (não inclua dados pessoais ou segredos).
+
+[Como escolher e instalar com segurança](guias/PRIMEIROS-PASSOS.md) · [Últimas adições e metodologia](CHANGELOG.md)
+
 <!-- INDEX:BEGIN -->
-**Estado:** 19 fichas documentais; nenhuma instalação homologada nesta revisão.
+**Estado:** 39 fichas documentais; nenhuma instalação homologada nesta revisão.
 
 ## Encontre por finalidade
+
+### 3D e movimento
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [SAM 3D Body DINOv3](catalogo/meta/sam-3d-body-dinov3/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/facebook/sam-3d-body-dinov3) |
+
+### Design vetorial
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [Unlimited-SVG](catalogo/baidu/unlimited-svg/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/baidu/Unlimited-SVG) |
+
+### Edição de imagens
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [FLUX.3 Image Klein Comfy](catalogo/black-forest-labs/flux-3-image-klein-comfy/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) |
+
+### Embeddings e RAG
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [BGE-M3](catalogo/baai/bge-m3/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/BAAI/bge-m3) |
+| [BGE Reranker v2 M3](catalogo/baai/bge-reranker-v2-m3/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/BAAI/bge-reranker-v2-m3) |
+| [Mistral Multimodal Embed 1B](catalogo/mistral/multimodal-embed-1b/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) |
 
 ### Ferramentas
 
@@ -24,12 +64,34 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
 | [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
+| [Ming Image 0.2 Design](catalogo/inclusionai/ming-image-0-2-design/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
+| [Nemotron Labs Image 30B A3B](catalogo/nvidia/nemotron-labs-image-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) |
 
 ### OCR e documentos
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
+| [Granite Docling v2 2B](catalogo/ibm/granite-docling-v2-2b/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/ibm-granite/granite-docling-v2-2b) |
+| [OCRia Nano 1](catalogo/llamaindex/ocria-nano-1/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/llamaindex/OCRia-nano-1) |
 | [PaddleOCR](catalogo/paddlepaddle/paddleocr/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md) |
+
+### Profundidade e visão
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [DepthPro 2](catalogo/apple/depthpro2/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/apple/DepthPro2) |
+
+### Restauração de imagens
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [Kandinsky ImageSR 2.0](catalogo/kandinskylab/kandinsky-imagesr-2-0/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) |
+
+### Segmentação
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [SAM 3](catalogo/meta/sam3/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/facebook/sam3) |
 
 ### Texto e código
 
@@ -41,15 +103,18 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 | [DeepSeek R1 Distill Qwen 7B](catalogo/deepseek/r1-distill-qwen-7b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) |
 | [Phi-4](catalogo/microsoft/phi-4/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/microsoft/phi-4) |
 | [GPT-OSS 20B](catalogo/openai/gpt-oss-20b/README.md) | PC avançado | [Fonte oficial](https://huggingface.co/openai/gpt-oss-20b) |
+| [Ternary Bonsai 2.5 27B GGUF](catalogo/prism-ml/ternary-bonsai-2-5-27b-gguf/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) |
 
 ### Texto e visão
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
+| [Qwen3.8 27B](catalogo/alibaba/qwen3-8-27b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3.8-27B) |
 | [Gemma 3 4B IT](catalogo/google/gemma-3-4b-it/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/google/gemma-3-4b-it) |
 | [Muse Spark Open 816B](catalogo/meta/muse-spark-open/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4) |
 | [Kimi K3](catalogo/moonshotai/kimi-k3/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/moonshotai/Kimi-K3) |
 | [Kimi K3.1 Pro](catalogo/moonshotai/kimi-k3-1-pro/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
+| [Inkling-2 Mini](catalogo/thinkingmachines/inkling-2-mini/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 
 ### Transcrição
 
@@ -57,16 +122,25 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 |---|---|---|
 | [Whisper](catalogo/openai/whisper/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/openai/whisper) |
 
+### Tratamento de áudio
+
+| IA ou ferramenta | Perfil | Guia e fonte |
+|---|---|---|
+| [Inworld Voice Isolator](catalogo/inworld/voice-isolator/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/inworld/voice-isolator) |
+
 ### Voz
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
 | [Qwen3-TTS](catalogo/alibaba/qwen3-tts/README.md) | PC avançado — candidato | [Fonte oficial](https://github.com/QwenLM/Qwen3-TTS) |
+| [Libra TTS](catalogo/ekam/libra-tts/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/Ekam/Libra-TTS) |
+| [Haru 4B](catalogo/higurashi-ai/haru-4b/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/higurashi-ai/Haru-4B) |
 
 ### Vídeo
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
+| [LTX-2.5](catalogo/lightricks/ltx-2-5/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Lightricks/LTX-2.5) |
 | [LTX-Video](catalogo/lightricks/ltx-video/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Lightricks/ComfyUI-LTXVideo) |
 | [Wan 2.2](catalogo/wan/wan-2-2/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Wan-Video/Wan2.2) |
 

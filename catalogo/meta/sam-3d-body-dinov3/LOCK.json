@@ -1,0 +1,76 @@
+{
+  "id": "AI-meta-sam-3d-body-dinov3",
+  "name": "SAM 3D Body DINOv3",
+  "vendor": "meta",
+  "slug": "sam-3d-body-dinov3",
+  "category": "3D e movimento",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-meta-sam-3d-body-dinov3",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-meta-sam-3d-body-dinov3-1",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "10/12/2025"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-meta-sam-3d-body-dinov3",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir termos e runtime; usar imagem própria/autorizada; exportação e malha imprimível exigem validação separada.",
+    "source_ids": [
+      "SRC-AI-meta-sam-3d-body-dinov3-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-meta-sam-3d-body-dinov3",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca sam-3d-body; requisitos não medidos; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-meta-sam-3d-body-dinov3-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-meta-sam-3d-body-dinov3",
+    "lock": "DOCUMENTADO",
+    "description": "Reconstrução de malha corporal e pose a partir de imagem",
+    "source_ids": [
+      "SRC-AI-meta-sam-3d-body-dinov3-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-meta-sam-3d-body-dinov3",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria; acesso condicionado",
+    "source_ids": [
+      "SRC-AI-meta-sam-3d-body-dinov3-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-meta-sam-3d-body-dinov3",
+    "lock": "NOT_RUN",
+    "planned": "Inspecionar topologia, pose e escala; não confundir reconstrução com malha pronta para impressão."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-meta-sam-3d-body-dinov3",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-meta-sam-3d-body-dinov3",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "AI-ibm-granite-docling-v2-2b",
+  "name": "Granite Docling v2 2B",
+  "vendor": "ibm",
+  "slug": "granite-docling-v2-2b",
+  "category": "OCR e documentos",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-ibm-granite-docling-v2-2b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-ibm-granite-docling-v2-2b-1",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "01/12/2026"
+    },
+    {
+      "id": "SRC-AI-ibm-granite-docling-v2-2b-2",
+      "url": "https://arxiv.org/abs/2611.37727",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-ibm-granite-docling-v2-2b",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir versão Transformers/Docling; usar PDF ou página sintética sem dados pessoais.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-docling-v2-2b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-ibm-granite-docling-v2-2b",
+    "lock": "NAO_MEDIDO",
+    "description": "2,68B; Transformers; suporte a português indicado; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-docling-v2-2b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-ibm-granite-docling-v2-2b",
+    "lock": "DOCUMENTADO",
+    "description": "Extrair texto, tabelas, fórmulas e layout de documentos",
+    "source_ids": [
+      "SRC-AI-ibm-granite-docling-v2-2b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-ibm-granite-docling-v2-2b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-ibm-granite-docling-v2-2b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-ibm-granite-docling-v2-2b",
+    "lock": "NOT_RUN",
+    "planned": "Comparar texto e células com documento de referência, incluindo português."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-ibm-granite-docling-v2-2b",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-ibm-granite-docling-v2-2b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

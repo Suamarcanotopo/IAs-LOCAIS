@@ -1,0 +1,84 @@
+{
+  "id": "AI-apple-depthpro2",
+  "name": "DepthPro 2",
+  "vendor": "apple",
+  "slug": "depthpro2",
+  "category": "Profundidade e visão",
+  "tier": "PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-apple-depthpro2",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/apple/DepthPro2",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-apple-depthpro2-1",
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "20/11/2026"
+    },
+    {
+      "id": "SRC-AI-apple-depthpro2-2",
+      "url": "https://arxiv.org/abs/2611.26603",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "REFERENCIADO_NO_HUB_LEITURA_PENDENTE",
+      "kind": "paper"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-apple-depthpro2",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir instalação oficial da biblioteca; testar uma imagem com escala conhecida.",
+    "source_ids": [
+      "SRC-AI-apple-depthpro2-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-apple-depthpro2",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca depth-pro-2; hardware não medido; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-apple-depthpro2-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-apple-depthpro2",
+    "lock": "DOCUMENTADO",
+    "description": "Estimativa de profundidade para composição visual",
+    "source_ids": [
+      "SRC-AI-apple-depthpro2-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-apple-depthpro2",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria; revisar termos",
+    "source_ids": [
+      "SRC-AI-apple-depthpro2-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-apple-depthpro2",
+    "lock": "NOT_RUN",
+    "planned": "Comparar profundidade relativa e estabilidade em frames."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-apple-depthpro2",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-apple-depthpro2",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

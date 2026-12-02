@@ -2,6 +2,15 @@
   "schema": 1,
   "items": [
     {
+      "id": "AI-alibaba-qwen3-8-27b",
+      "path": "catalogo/alibaba/qwen3-8-27b",
+      "name": "Qwen3.8 27B",
+      "category": "Texto e visão",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+    },
+    {
       "id": "AI-alibaba-qwen3-8b",
       "path": "catalogo/alibaba/qwen3-8b",
       "name": "Qwen3 8B",
@@ -38,6 +47,42 @@
       "url": "https://platform.claude.com/docs/en/intro"
     },
     {
+      "id": "AI-apple-depthpro2",
+      "path": "catalogo/apple/depthpro2",
+      "name": "DepthPro 2",
+      "category": "Profundidade e visão",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/apple/DepthPro2"
+    },
+    {
+      "id": "AI-baai-bge-m3",
+      "path": "catalogo/baai/bge-m3",
+      "name": "BGE-M3",
+      "category": "Embeddings e RAG",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/BAAI/bge-m3"
+    },
+    {
+      "id": "AI-baai-bge-reranker-v2-m3",
+      "path": "catalogo/baai/bge-reranker-v2-m3",
+      "name": "BGE Reranker v2 M3",
+      "category": "Embeddings e RAG",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3"
+    },
+    {
+      "id": "AI-baidu-unlimited-svg",
+      "path": "catalogo/baidu/unlimited-svg",
+      "name": "Unlimited-SVG",
+      "category": "Design vetorial",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
       "id": "AI-black-forest-labs-flux-1-schnell",
       "path": "catalogo/black-forest-labs/flux-1-schnell",
       "name": "FLUX.1 schnell",
@@ -45,6 +90,15 @@
       "tier": "PC avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
+    },
+    {
+      "id": "AI-black-forest-labs-flux-3-image-klein-comfy",
+      "path": "catalogo/black-forest-labs/flux-3-image-klein-comfy",
+      "name": "FLUX.3 Image Klein Comfy",
+      "category": "Edição de imagens",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
     },
     {
       "id": "AI-comfy-org-comfyui",
@@ -65,6 +119,15 @@
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
     },
     {
+      "id": "AI-ekam-libra-tts",
+      "path": "catalogo/ekam/libra-tts",
+      "name": "Libra TTS",
+      "category": "Voz",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Ekam/Libra-TTS"
+    },
+    {
       "id": "AI-ggml-org-llama-cpp",
       "path": "catalogo/ggml-org/llama-cpp",
       "name": "llama.cpp",
@@ -83,6 +146,60 @@
       "url": "https://huggingface.co/google/gemma-3-4b-it"
     },
     {
+      "id": "AI-higurashi-ai-haru-4b",
+      "path": "catalogo/higurashi-ai/haru-4b",
+      "name": "Haru 4B",
+      "category": "Voz",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/higurashi-ai/Haru-4B"
+    },
+    {
+      "id": "AI-ibm-granite-docling-v2-2b",
+      "path": "catalogo/ibm/granite-docling-v2-2b",
+      "name": "Granite Docling v2 2B",
+      "category": "OCR e documentos",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+    },
+    {
+      "id": "AI-inclusionai-ming-image-0-2-design",
+      "path": "catalogo/inclusionai/ming-image-0-2-design",
+      "name": "Ming Image 0.2 Design",
+      "category": "Imagem",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+    },
+    {
+      "id": "AI-inworld-voice-isolator",
+      "path": "catalogo/inworld/voice-isolator",
+      "name": "Inworld Voice Isolator",
+      "category": "Tratamento de áudio",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/inworld/voice-isolator"
+    },
+    {
+      "id": "AI-kandinskylab-kandinsky-imagesr-2-0",
+      "path": "catalogo/kandinskylab/kandinsky-imagesr-2-0",
+      "name": "Kandinsky ImageSR 2.0",
+      "category": "Restauração de imagens",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+    },
+    {
+      "id": "AI-lightricks-ltx-2-5",
+      "path": "catalogo/lightricks/ltx-2-5",
+      "name": "LTX-2.5",
+      "category": "Vídeo",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5"
+    },
+    {
       "id": "AI-lightricks-ltx-video",
       "path": "catalogo/lightricks/ltx-video",
       "name": "LTX-Video",
@@ -90,6 +207,15 @@
       "tier": "PC avançado / servidor — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/Lightricks/ComfyUI-LTXVideo"
+    },
+    {
+      "id": "AI-llamaindex-ocria-nano-1",
+      "path": "catalogo/llamaindex/ocria-nano-1",
+      "name": "OCRia Nano 1",
+      "category": "OCR e documentos",
+      "tier": "PC pessoal — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
     },
     {
       "id": "AI-meta-muse-spark-open",
@@ -101,6 +227,24 @@
       "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4"
     },
     {
+      "id": "AI-meta-sam-3d-body-dinov3",
+      "path": "catalogo/meta/sam-3d-body-dinov3",
+      "name": "SAM 3D Body DINOv3",
+      "category": "3D e movimento",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3"
+    },
+    {
+      "id": "AI-meta-sam3",
+      "path": "catalogo/meta/sam3",
+      "name": "SAM 3",
+      "category": "Segmentação",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/facebook/sam3"
+    },
+    {
       "id": "AI-microsoft-phi-4",
       "path": "catalogo/microsoft/phi-4",
       "name": "Phi-4",
@@ -108,6 +252,15 @@
       "tier": "PC avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/microsoft/phi-4"
+    },
+    {
+      "id": "AI-mistral-multimodal-embed-1b",
+      "path": "catalogo/mistral/multimodal-embed-1b",
+      "name": "Mistral Multimodal Embed 1B",
+      "category": "Embeddings e RAG",
+      "tier": "PC pessoal / avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
     },
     {
       "id": "AI-moonshotai-kimi-k3",
@@ -126,6 +279,15 @@
       "tier": "Servidor / cluster",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+    },
+    {
+      "id": "AI-nvidia-nemotron-labs-image-30b-a3b",
+      "path": "catalogo/nvidia/nemotron-labs-image-30b-a3b",
+      "name": "Nemotron Labs Image 30B A3B",
+      "category": "Imagem",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
     },
     {
       "id": "AI-ollama-ollama",
@@ -162,6 +324,24 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md"
+    },
+    {
+      "id": "AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
+      "path": "catalogo/prism-ml/ternary-bonsai-2-5-27b-gguf",
+      "name": "Ternary Bonsai 2.5 27B GGUF",
+      "category": "Texto e código",
+      "tier": "PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    },
+    {
+      "id": "AI-thinkingmachines-inkling-2-mini",
+      "path": "catalogo/thinkingmachines/inkling-2-mini",
+      "name": "Inkling-2 Mini",
+      "category": "Texto e visão",
+      "tier": "PC avançado / servidor — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     },
     {
       "id": "AI-wan-wan-2-2",

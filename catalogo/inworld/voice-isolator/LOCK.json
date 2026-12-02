@@ -1,0 +1,76 @@
+{
+  "id": "AI-inworld-voice-isolator",
+  "name": "Inworld Voice Isolator",
+  "vendor": "inworld",
+  "slug": "voice-isolator",
+  "category": "Tratamento de áudio",
+  "tier": "PC pessoal / avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-inworld-voice-isolator",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/inworld/voice-isolator",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-inworld-voice-isolator-1",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "checked_at": "2026-12-02",
+      "revision": null,
+      "lock_status": "METADADOS_OFICIAIS_CONFERIDOS_PIN_PENDENTE",
+      "kind": "fonte_primaria",
+      "upstream_updated_display": "14/11/2026"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-inworld-voice-isolator",
+    "lock": "NAO_TESTADO",
+    "steps": "Conferir instalação da biblioteca no model card; usar áudio próprio e preservar original.",
+    "source_ids": [
+      "SRC-AI-inworld-voice-isolator-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-inworld-voice-isolator",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca inworld-voice-isolation; 48 kHz; requisitos não medidos; RAM/VRAM, armazenamento, SO e versões exatas não medidos.",
+    "source_ids": [
+      "SRC-AI-inworld-voice-isolator-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-inworld-voice-isolator",
+    "lock": "DOCUMENTADO",
+    "description": "Isolamento de voz e redução de ruído",
+    "source_ids": [
+      "SRC-AI-inworld-voice-isolator-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-inworld-voice-isolator",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0",
+    "source_ids": [
+      "SRC-AI-inworld-voice-isolator-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-inworld-voice-isolator",
+    "lock": "NOT_RUN",
+    "planned": "A/B com 5 áudios; medir inteligibilidade e distorção."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-inworld-voice-isolator",
+    "lock": "REV_1",
+    "limitation": "Metadados do publicador conferidos; tutorial detalhado, revisão imutável, licença integral, download e execução ainda não validados."
+  },
+  "wiring": {
+    "id": "WIRE-AI-inworld-voice-isolator",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}
