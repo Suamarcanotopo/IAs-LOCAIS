@@ -16,3 +16,6 @@ Commit 9570489e10af7eb4275c31fd850ae3b363bb80d8 publicado. Gate JS pré-publica�
 
 ## R4.1 — áudio e multimídia
 Baseline 73cc744e2931e2a2b40a6a5ec6184a02c3295856. 19 fichas adicionais, total 68, 17 categorias. Metadados HF conferidos; IDs, URLs primárias e caminhos únicos, 49 fichas preservadas, 68 links no README. Licenças e variantes claramente diferenciadas; MusicGen NC não recomendado para comércio. Demucs: consulta HF sem resultado, não incluído; investigar GitHub oficial em lote posterior. ACE-Step e CogVideoX usam IDs canônicos retornados. Nenhuma instalação, download de pesos ou teste de modelo; pin/checksum e CI pendentes. Revisão interna RETEST. Não copiar conteúdo da biblioteca de prompts nem expor repositório privado. Rollback por revert.
+
+### Evidência posterior R4.1
+Commit c2404e7c86a2279009a03860f52b90debd6e32dd: [GitHub Actions #46950595720](https://github.com/Suamarcanotopo/IAs-LOCAIS/actions/runs/46950595720) retornou completed/success para push. Releitura remota: 68 IDs distintos e 68 links no README; gate JS de pré-publicação positivo, duplicidade e path inválido rejeitados; 190 IDs novos. Workflow estrutural, não teste de modelos, nem comprovação de execução do monitor agendado. A evidência se refere ao commit R4.1, não ao commit documental posterior. Revisão independente NOT_RUN.
