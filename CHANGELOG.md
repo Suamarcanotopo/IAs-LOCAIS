@@ -10,6 +10,6 @@
 - Releitura estrutural 19/19 via conector, não execução de Python; CI e testes dos modelos pendentes.
 
 ## R2 — 2026-12-02
-- 20 novas fichas documentais (39 no total), com 7 novas categorias e critérios de teste individuais.
+- 20 novas fichas documentais (39 no total), com 8 novas categorias e critérios de teste individuais.
 - Navegação rápida, links oficiais, sinais de licença/acesso condicionado e proposta de medição de tráfego.
 - Metadados confirmados; downloads, runtime e licença integral não homologados.

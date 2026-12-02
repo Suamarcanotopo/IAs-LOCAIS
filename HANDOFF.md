@@ -7,3 +7,6 @@ Commit 60dfc42df998c3654501cbc7623957544cc141aa: gerador determinístico, workfl
 
 ## R2 — expansão pública
 20 novos candidatos de fontes de publicadores confirmadas por metadados HF; total 39 fichas, nenhuma instalação homologada. Navegação rápida, sugestões, revisão de tráfego e teste de aceite por ficha nova. Revisões e checksums pendentes. [Revisão R2](governanca/REVISAO-R2.md). Preservar 19 fichas anteriores. Não publicar números de tráfego sem medição; revisão independente NOT_RUN. Papers novos referenciados, leitura integral pendente.
+
+### Evidência R2
+Commit 9570489e10af7eb4275c31fd850ae3b363bb80d8 publicado. Gate JS pré-publicação: 39 IDs/path únicos; 20 fichas novas, 208 IDs internos distintos no lote; vínculos de fonte e NOT_RUN conferidos; contraprovas de duplicação e path inválido rejeitadas. Releitura remota pós-publicação: 39/39 IDs e links no README, 16 categorias, 46 arquivos modificados/adicionados. 19 fichas anteriores preservadas. GitHub Actions sem execução retornada; Python e modelos NOT_RUN. Métricas de tráfego ainda não observadas. Revisão interna aplicou contrato Coliseum; sem atestação independente.
