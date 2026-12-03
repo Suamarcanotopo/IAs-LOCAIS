@@ -1,0 +1,108 @@
+{
+  "id": "AI-sand-ai-magi-2-preview",
+  "name": "MAGI-2 Preview 114B",
+  "vendor": "sand-ai",
+  "slug": "magi-2-preview",
+  "category": "Vídeo",
+  "tier": "Servidor / cluster — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sand-ai-magi-2-preview",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/sand-ai/MAGI-2-preview",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sand-ai-magi-2-preview-1",
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-magi-2-preview-2",
+      "url": "https://github.com/SandAI-org/MAGI-2-preview",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-magi-2-preview-3",
+      "url": "https://sand.ai/blog/magi-2-preview/",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-magi-2-preview-4",
+      "url": "https://github.com/SandAI-org/MAGI-2-preview/blob/main/Dockerfile",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sand-ai-magi-2-preview",
+    "lock": "NAO_TESTADO",
+    "steps": "Usar tag Docker por commit e checkpoints pinados; validar vídeo de 10 segundos com áudio, memória por GPU e custo. Conferir MagiAttention/MagiCompiler e licenças componentes.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magi-2-preview-1",
+      "SRC-AI-sand-ai-magi-2-preview-2",
+      "SRC-AI-sand-ai-magi-2-preview-3",
+      "SRC-AI-sand-ai-magi-2-preview-4"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sand-ai-magi-2-preview",
+    "lock": "NAO_MEDIDO",
+    "description": "8 GPUs NVIDIA Hopper, Python 3.12, CUDA recente, FFmpeg; ~307 GB de checkpoints. Não é o modelo comercial de 480B.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magi-2-preview-1",
+      "SRC-AI-sand-ai-magi-2-preview-2",
+      "SRC-AI-sand-ai-magi-2-preview-3",
+      "SRC-AI-sand-ai-magi-2-preview-4"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sand-ai-magi-2-preview",
+    "lock": "DOCUMENTADO",
+    "description": "Vídeo e áudio conjuntos em clipes de 10 segundos; dois estágios até 1080p; 114B totais e 6B ativos por token.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magi-2-preview-1",
+      "SRC-AI-sand-ai-magi-2-preview-2",
+      "SRC-AI-sand-ai-magi-2-preview-3",
+      "SRC-AI-sand-ai-magi-2-preview-4"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sand-ai-magi-2-preview",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 nos metadados HF; revisar componentes",
+    "source_ids": [
+      "SRC-AI-sand-ai-magi-2-preview-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sand-ai-magi-2-preview",
+    "lock": "NOT_RUN",
+    "planned": "Usar tag Docker por commit e checkpoints pinados; validar vídeo de 10 segundos com áudio, memória por GPU e custo. Conferir MagiAttention/MagiCompiler e licenças componentes."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sand-ai-magi-2-preview",
+    "lock": "REV_1",
+    "limitation": "Documentação oficial consultada; nenhum runtime, checksum ou licença integral homologado."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sand-ai-magi-2-preview",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

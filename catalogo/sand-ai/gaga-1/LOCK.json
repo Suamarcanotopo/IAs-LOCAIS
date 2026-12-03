@@ -1,0 +1,86 @@
+{
+  "id": "AI-sand-ai-gaga-1",
+  "name": "GAGA-1 (referência externa)",
+  "vendor": "sand-ai",
+  "slug": "gaga-1",
+  "category": "Vídeo",
+  "tier": "Referência — sem pesos confirmados",
+  "status": "REFERENCIA_SEM_PESOS",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sand-ai-gaga-1",
+    "lock": "REFERENCIA",
+    "upstream": "https://sand.ai/about-us/",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sand-ai-gaga-1-1",
+      "url": "https://sand.ai/about-us/",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-gaga-1-2",
+      "url": "https://sand.ai/research/",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sand-ai-gaga-1",
+    "lock": "NAO_TESTADO",
+    "steps": "Monitorar lançamento oficial de pesos; não inferir equivalência com daVinci-MagiHuman nem MAGI-2.",
+    "source_ids": [
+      "SRC-AI-sand-ai-gaga-1-1",
+      "SRC-AI-sand-ai-gaga-1-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sand-ai-gaga-1",
+    "lock": "NAO_MEDIDO",
+    "description": "Requisitos locais desconhecidos.",
+    "source_ids": [
+      "SRC-AI-sand-ai-gaga-1-1",
+      "SRC-AI-sand-ai-gaga-1-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sand-ai-gaga-1",
+    "lock": "DOCUMENTADO",
+    "description": "Geração simultânea audiovisual anunciada pela empresa. Pesos e código oficiais específicos não localizados.",
+    "source_ids": [
+      "SRC-AI-sand-ai-gaga-1-1",
+      "SRC-AI-sand-ai-gaga-1-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sand-ai-gaga-1",
+    "lock": "REVISAR_VERSAO",
+    "description": "Serviço/modelo anunciado; termos a revisar",
+    "source_ids": [
+      "SRC-AI-sand-ai-gaga-1-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sand-ai-gaga-1",
+    "lock": "NOT_RUN",
+    "planned": "Monitorar lançamento oficial de pesos; não inferir equivalência com daVinci-MagiHuman nem MAGI-2."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sand-ai-gaga-1",
+    "lock": "REV_1",
+    "limitation": "Documentação oficial consultada; nenhum runtime, checksum ou licença integral homologado."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sand-ai-gaga-1",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

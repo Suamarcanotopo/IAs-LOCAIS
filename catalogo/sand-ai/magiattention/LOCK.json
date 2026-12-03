@@ -1,0 +1,86 @@
+{
+  "id": "AI-sand-ai-magiattention",
+  "name": "MagiAttention",
+  "vendor": "sand-ai",
+  "slug": "magiattention",
+  "category": "Ferramentas",
+  "tier": "Infraestrutura NVIDIA / cluster — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sand-ai-magiattention",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/SandAI-org/MagiAttention",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sand-ai-magiattention-1",
+      "url": "https://github.com/SandAI-org/MagiAttention",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-magiattention-2",
+      "url": "https://github.com/SandAI-org/MagiAttention/releases",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sand-ai-magiattention",
+    "lock": "NAO_TESTADO",
+    "steps": "Fixar release compatível, comparar atenção de referência e resultados determinísticos; medir memória e comunicação.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magiattention-1",
+      "SRC-AI-sand-ai-magiattention-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sand-ai-magiattention",
+    "lock": "NAO_MEDIDO",
+    "description": "Kernels CUDA e arquiteturas NVIDIA específicas conforme release; sem prova em ROCm.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magiattention-1",
+      "SRC-AI-sand-ai-magiattention-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sand-ai-magiattention",
+    "lock": "DOCUMENTADO",
+    "description": "Atenção distribuída e paralelismo de contexto para sequências longas.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magiattention-1",
+      "SRC-AI-sand-ai-magiattention-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sand-ai-magiattention",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 no GitHub",
+    "source_ids": [
+      "SRC-AI-sand-ai-magiattention-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sand-ai-magiattention",
+    "lock": "NOT_RUN",
+    "planned": "Fixar release compatível, comparar atenção de referência e resultados determinísticos; medir memória e comunicação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sand-ai-magiattention",
+    "lock": "REV_1",
+    "limitation": "Documentação oficial consultada; nenhum runtime, checksum ou licença integral homologado."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sand-ai-magiattention",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

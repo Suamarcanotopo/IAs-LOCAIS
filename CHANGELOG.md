@@ -22,3 +22,7 @@
 - 19 fichas adicionais de áudio, voz, transcrição, música, vídeo, imagem, 3D e visão; total 68.
 - Nova categoria música e efeitos; 17 categorias. Licença não comercial indicada explicitamente para MusicGen.
 - Testes de modelo, revisões imutáveis e CI não homologados.
+
+## R4.2 — 2026-12-03
+- 7 fichas Sand.ai: MAGI-1/1.1, MAGI-2 Preview, daVinci-MagiHuman, MAGI-2 480B (referência), GAGA-1 (referência), MagiCompiler e MagiAttention. Total 75.
+- Requisitos de GPU e fontes oficiais explicitados, sem promoção de runtime.

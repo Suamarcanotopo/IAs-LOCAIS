@@ -1,0 +1,75 @@
+{
+  "id": "AI-sand-ai-magicompiler",
+  "name": "MagiCompiler",
+  "vendor": "sand-ai",
+  "slug": "magicompiler",
+  "category": "Ferramentas",
+  "tier": "Infraestrutura NVIDIA — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sand-ai-magicompiler",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/SandAI-org/MagiCompiler",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sand-ai-magicompiler-1",
+      "url": "https://github.com/SandAI-org/MagiCompiler",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sand-ai-magicompiler",
+    "lock": "NAO_TESTADO",
+    "steps": "Medir baseline versus compilado, pico VRAM, latência e equivalência de saída; não trocar backend estável sem prova.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magicompiler-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sand-ai-magicompiler",
+    "lock": "NAO_MEDIDO",
+    "description": "CUDA/PyTorch e requisitos por revisão; benchmarks oficiais em H100 e RTX 5090, não comprovam AMD.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magicompiler-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sand-ai-magicompiler",
+    "lock": "DOCUMENTADO",
+    "description": "Compilação e offload de inferência/treinamento; otimização de grafo.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magicompiler-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sand-ai-magicompiler",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 no GitHub",
+    "source_ids": [
+      "SRC-AI-sand-ai-magicompiler-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sand-ai-magicompiler",
+    "lock": "NOT_RUN",
+    "planned": "Medir baseline versus compilado, pico VRAM, latência e equivalência de saída; não trocar backend estável sem prova."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sand-ai-magicompiler",
+    "lock": "REV_1",
+    "limitation": "Documentação oficial consultada; nenhum runtime, checksum ou licença integral homologado."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sand-ai-magicompiler",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

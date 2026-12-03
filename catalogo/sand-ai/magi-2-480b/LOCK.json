@@ -1,0 +1,108 @@
+{
+  "id": "AI-sand-ai-magi-2-480b",
+  "name": "MAGI-2 480B (referência externa)",
+  "vendor": "sand-ai",
+  "slug": "magi-2-480b",
+  "category": "Vídeo",
+  "tier": "Referência — sem pesos confirmados",
+  "status": "REFERENCIA_SEM_PESOS",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sand-ai-magi-2-480b",
+    "lock": "REFERENCIA",
+    "upstream": "https://sand.ai/blog/magi-2",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sand-ai-magi-2-480b-1",
+      "url": "https://sand.ai/blog/magi-2",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-magi-2-480b-2",
+      "url": "https://platform.sand.ai/docs/get-started",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-magi-2-480b-3",
+      "url": "https://platform.sand.ai/docs/create-generation/",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-magi-2-480b-4",
+      "url": "https://platform.sand.ai/docs/model-pricing/",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sand-ai-magi-2-480b",
+    "lock": "NAO_TESTADO",
+    "steps": "Somente estudo documental. Antes de qualquer integração, validar acesso, autorização de custo, privacidade, contrato e evitar reenvio de geração não idempotente. Não baixar pesos de terceiros como oficiais.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magi-2-480b-1",
+      "SRC-AI-sand-ai-magi-2-480b-2",
+      "SRC-AI-sand-ai-magi-2-480b-3",
+      "SRC-AI-sand-ai-magi-2-480b-4"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sand-ai-magi-2-480b",
+    "lock": "NAO_MEDIDO",
+    "description": "API exige modelo habilitado e credenciais da organização; não há instalação local confirmada. Documentação indica US$0,08/s e recarga temporariamente indisponível em 03/12/2026.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magi-2-480b-1",
+      "SRC-AI-sand-ai-magi-2-480b-2",
+      "SRC-AI-sand-ai-magi-2-480b-3",
+      "SRC-AI-sand-ai-magi-2-480b-4"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sand-ai-magi-2-480b",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo audiovisual comercial, até 30s a 1080p e 25 fps; 480B anunciado; publicação completa de pesos prometida, não localizada.",
+    "source_ids": [
+      "SRC-AI-sand-ai-magi-2-480b-1",
+      "SRC-AI-sand-ai-magi-2-480b-2",
+      "SRC-AI-sand-ai-magi-2-480b-3",
+      "SRC-AI-sand-ai-magi-2-480b-4"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sand-ai-magi-2-480b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Serviço externo; revisar termos, preço e privacidade",
+    "source_ids": [
+      "SRC-AI-sand-ai-magi-2-480b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sand-ai-magi-2-480b",
+    "lock": "NOT_RUN",
+    "planned": "Somente estudo documental. Antes de qualquer integração, validar acesso, autorização de custo, privacidade, contrato e evitar reenvio de geração não idempotente. Não baixar pesos de terceiros como oficiais."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sand-ai-magi-2-480b",
+    "lock": "REV_1",
+    "limitation": "Documentação oficial consultada; nenhum runtime, checksum ou licença integral homologado."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sand-ai-magi-2-480b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

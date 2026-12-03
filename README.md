@@ -21,7 +21,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 [Como escolher e instalar com segurança](guias/PRIMEIROS-PASSOS.md) · [Últimas adições e metodologia](CHANGELOG.md)
 
 <!-- INDEX:BEGIN -->
-**Estado:** 68 fichas documentais; nenhuma instalação homologada nesta revisão.
+**Estado:** 75 fichas documentais; nenhuma instalação homologada nesta revisão.
 
 ## Encontre por finalidade
 
@@ -62,6 +62,8 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 | [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/Comfy-Org/ComfyUI) |
 | [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ggml-org/llama.cpp) |
 | [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ollama/ollama) |
+| [MagiAttention](catalogo/sand-ai/magiattention/README.md) | Infraestrutura NVIDIA / cluster — candidato | [Fonte oficial](https://github.com/SandAI-org/MagiAttention) |
+| [MagiCompiler](catalogo/sand-ai/magicompiler/README.md) | Infraestrutura NVIDIA — candidato | [Fonte oficial](https://github.com/SandAI-org/MagiCompiler) |
 
 ### Imagem
 
@@ -174,6 +176,11 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 |---|---|---|
 | [LTX-2.5](catalogo/lightricks/ltx-2-5/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Lightricks/LTX-2.5) |
 | [LTX-Video](catalogo/lightricks/ltx-video/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Lightricks/ComfyUI-LTXVideo) |
+| [daVinci-MagiHuman 15B](catalogo/sand-ai/davinci-magihuman/README.md) | Servidor / estação avançada — candidato | [Fonte oficial](https://huggingface.co/GAIR/daVinci-MagiHuman) |
+| [GAGA-1 (referência externa)](catalogo/sand-ai/gaga-1/README.md) | Referência — sem pesos confirmados | [Referência](https://sand.ai/about-us/) |
+| [MAGI-1 / 1.1 — família de checkpoints](catalogo/sand-ai/magi-1/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/sand-ai/MAGI-1) |
+| [MAGI-2 480B (referência externa)](catalogo/sand-ai/magi-2-480b/README.md) | Referência — sem pesos confirmados | [Referência](https://sand.ai/blog/magi-2) |
+| [MAGI-2 Preview 114B](catalogo/sand-ai/magi-2-preview/README.md) | Servidor / cluster — candidato | [Fonte oficial](https://huggingface.co/sand-ai/MAGI-2-preview) |
 | [HunyuanVideo 1.5](catalogo/tencent/hunyuanvideo-1-5/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/tencent/HunyuanVideo-1.5) |
 | [Wan 2.2](catalogo/wan/wan-2-2/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Wan-Video/Wan2.2) |
 | [CogVideoX 5B](catalogo/zai/cogvideox-5b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/zai-org/CogVideoX-5b) |

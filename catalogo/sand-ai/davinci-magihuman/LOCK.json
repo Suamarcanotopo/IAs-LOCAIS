@@ -1,0 +1,108 @@
+{
+  "id": "AI-sand-ai-davinci-magihuman",
+  "name": "daVinci-MagiHuman 15B",
+  "vendor": "sand-ai",
+  "slug": "davinci-magihuman",
+  "category": "Vídeo",
+  "tier": "Servidor / estação avançada — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sand-ai-davinci-magihuman",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/GAIR/daVinci-MagiHuman",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sand-ai-davinci-magihuman-1",
+      "url": "https://huggingface.co/GAIR/daVinci-MagiHuman",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-davinci-magihuman-2",
+      "url": "https://github.com/SandAI-org/daVinci-MagiHuman",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-sand-ai-davinci-magihuman-3",
+      "url": "https://arxiv.org/abs/2603.21986",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "REFERENCIA_BIBLIOGRAFICA_PIN_PENDENTE",
+      "kind": "paper"
+    },
+    {
+      "id": "SRC-AI-sand-ai-davinci-magihuman-4",
+      "url": "https://github.com/GAIR-NLP/daVinci-MagiHuman",
+      "checked_at": "2026-12-03",
+      "revision": null,
+      "lock_status": "FONTE_OFICIAL_CONFERIDA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sand-ai-davinci-magihuman",
+    "lock": "NAO_TESTADO",
+    "steps": "Testar clipe de 5s com personagem fictício e fala autorizada; medir sincronismo, WER, memória e latência. Não assumir desempenho em GPU diferente.",
+    "source_ids": [
+      "SRC-AI-sand-ai-davinci-magihuman-1",
+      "SRC-AI-sand-ai-davinci-magihuman-2",
+      "SRC-AI-sand-ai-davinci-magihuman-3",
+      "SRC-AI-sand-ai-davinci-magihuman-4"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sand-ai-davinci-magihuman",
+    "lock": "NAO_MEDIDO",
+    "description": "15B; exemplos oficiais em H100; Python 3.12, PyTorch 2.10 e dependências descritas; encoder T5Gemma, Stable Audio Open e VAE Wan. Português não consta na lista de idiomas documentada; AMD não comprovado.",
+    "source_ids": [
+      "SRC-AI-sand-ai-davinci-magihuman-1",
+      "SRC-AI-sand-ai-davinci-magihuman-2",
+      "SRC-AI-sand-ai-davinci-magihuman-3",
+      "SRC-AI-sand-ai-davinci-magihuman-4"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sand-ai-davinci-magihuman",
+    "lock": "DOCUMENTADO",
+    "description": "Geração conjunta de áudio e vídeo de personagens; fala, expressão e sincronização; colaboração SII-GAIR/Sand.ai.",
+    "source_ids": [
+      "SRC-AI-sand-ai-davinci-magihuman-1",
+      "SRC-AI-sand-ai-davinci-magihuman-2",
+      "SRC-AI-sand-ai-davinci-magihuman-3",
+      "SRC-AI-sand-ai-davinci-magihuman-4"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sand-ai-davinci-magihuman",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 nos metadados HF; revisar modelos dependentes",
+    "source_ids": [
+      "SRC-AI-sand-ai-davinci-magihuman-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sand-ai-davinci-magihuman",
+    "lock": "NOT_RUN",
+    "planned": "Testar clipe de 5s com personagem fictício e fala autorizada; medir sincronismo, WER, memória e latência. Não assumir desempenho em GPU diferente."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sand-ai-davinci-magihuman",
+    "lock": "REV_1",
+    "limitation": "Documentação oficial consultada; nenhum runtime, checksum ou licença integral homologado."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sand-ai-davinci-magihuman",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

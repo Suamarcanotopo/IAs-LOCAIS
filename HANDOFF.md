@@ -19,3 +19,6 @@ Baseline 73cc744e2931e2a2b40a6a5ec6184a02c3295856. 19 fichas adicionais, total 6
 
 ### Evidência posterior R4.1
 Commit c2404e7c86a2279009a03860f52b90debd6e32dd: [GitHub Actions #46950595720](https://github.com/Suamarcanotopo/IAs-LOCAIS/actions/runs/46950595720) retornou completed/success para push. Releitura remota: 68 IDs distintos e 68 links no README; gate JS de pré-publicação positivo, duplicidade e path inválido rejeitados; 190 IDs novos. Workflow estrutural, não teste de modelos, nem comprovação de execução do monitor agendado. A evidência se refere ao commit R4.1, não ao commit documental posterior. Revisão independente NOT_RUN.
+
+## R4.2 — Sand.ai (03/12/2026)
+7 fichas novas: 3 famílias de pesos publicados, 2 ferramentas e 2 referências sem pesos localizados. 75 fichas no total; 68 anteriores preservadas. Diferenciar MAGI-2 Preview 114B e MAGI-2 comercial 480B. Fontes oficiais e requisitos registrados; sem instalação, uso de API ou pagamento. AMD não homologado. Guia de prompts pertence à curadoria de aprendizagem; integração audiovisual pertence ao projeto executor. Não expor repositório privado. ECP/Coliseum aplicados metodologicamente, revisão independente NOT_RUN. Rollback por revert.
