@@ -22,3 +22,6 @@ Commit c2404e7c86a2279009a03860f52b90debd6e32dd: [GitHub Actions #46950595720](h
 
 ## R4.2 — Sand.ai (03/12/2026)
 7 fichas novas: 3 famílias de pesos publicados, 2 ferramentas e 2 referências sem pesos localizados. 75 fichas no total; 68 anteriores preservadas. Diferenciar MAGI-2 Preview 114B e MAGI-2 comercial 480B. Fontes oficiais e requisitos registrados; sem instalação, uso de API ou pagamento. AMD não homologado. Guia de prompts pertence à curadoria de aprendizagem; integração audiovisual pertence ao projeto executor. Não expor repositório privado. ECP/Coliseum aplicados metodologicamente, revisão independente NOT_RUN. Rollback por revert.
+
+
+03/12/2026 — candidato documental agnóstico; base 41dad720. Sem mudança de ficha, identidade, licença, modelo, download, workflow ou publicação de pesos. Validador Python, CI e canários por provedor NOT_RUN; revisão independente NOT_RUN. Reverter delta se necessário; próxima ação executar gates e revisar. Nenhum dado privado incluído.

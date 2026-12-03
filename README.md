@@ -189,3 +189,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 ## Bastidores da qualidade
 [Índice técnico](INDEX.md) · [Governança](GOVERNANCA.md) · [Proveniência](PROVENIENCIA.md) · [Agentes](AGENTS.md) · [Missão](MISSION_LOCK.md) · [Handoff](HANDOFF.md) · [Visão 2031](ROADMAP.md)
+
+
+## Governança agnóstica — PARTIAL
+[Orientações para agentes](AGENTS.md): colaboração OpenAI, Claude e Meta Muse. Homologação de cada ambiente separada; não implica modelos testados ou instalados.

@@ -1,3 +1,7 @@
 # AGENTS — leitura obrigatória
 
 Leia INDEX, GOVERNANCA, MISSION_LOCK, HANDOFF e governanca/LOCKS. Resolva HEAD e branch antes de alterar. CLAIM com paths e SHA; não edite paths de outro agente. IDs estáveis; revisão por registro; atualize índice, prova e handoff na mesma alteração. Execute `python tools/validate.py` e `python tools/validate.py --self-test`. NOT_RUN != PASS. Não promover download, executar modelos, aceitar termos em nome de terceiros ou transferir dados privados sem autorização. DONE/BLOCKED com commit, comandos, resultados, limitações. Não sobrescrever histórico, nem force push. Revisão independente proporcional ao risco.
+
+
+## Orientação agnóstica de colaboração
+OpenAI (ChatGPT/Codex), Claude (Anthropic) e Meta Muse (Muse.ai/Muse Code) são executores intercambiáveis; preserve compatibilidade com Gemini/Grok e modelos locais. Antes de atuar: leitura acima, CLAIM com SHA, paths, produto/modelo/versão, sessão, permissões e escopo; conferir concorrência; executar gates; DONE/BLOCKED e handoff com provas, limitações e rollback. Agente não é autoridade nem permissão. Preservar curadoria local-first, IDs, fontes primárias, licenças, checksums, requisitos e separação DOCUMENTADO/TESTADO. Sem baixar pesos, executar código remoto, instalar modelos ou aceitar termos sem autorização. Não transferir contexto privado para serviços externos. Sem evidência real por ambiente: NOT_RUN/NOT_VERIFIED; sem revisão independente própria. Nenhum loader ou acesso presumido.
