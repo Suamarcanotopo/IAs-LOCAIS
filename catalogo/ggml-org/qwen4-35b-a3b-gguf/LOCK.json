@@ -1,0 +1,111 @@
+{
+  "id": "AI-ggml-org-qwen4-35b-a3b-gguf",
+  "name": "Qwen4 35B A3B GGUF",
+  "vendor": "ggml-org",
+  "slug": "qwen4-35b-a3b-gguf",
+  "category": "Texto e visão",
+  "tier": "PC avançado / híbrido — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-ggml-org-qwen4-35b-a3b-gguf",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-1",
+      "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-2",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-3",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-4",
+      "url": "https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/inference/llamacpp.html",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-ggml-org-qwen4-35b-a3b-gguf",
+    "lock": "NAO_TESTADO",
+    "steps": "Primeiro medir baseline CPU e Vulkan, depois ROCm se compatível. Comparar mesmo arquivo e contexto; não presumir equivalência de velocidade.",
+    "source_ids": [
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-1",
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-2",
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-3",
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-4"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-ggml-org-qwen4-35b-a3b-gguf",
+    "lock": "NAO_MEDIDO",
+    "description": "Runtime llama.cpp com suporte à arquitetura; Vulkan/ROCm candidatos; conferir tamanho real, RAM, VRAM e projeção visual.",
+    "source_ids": [
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-1",
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-2",
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-3",
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-4"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-ggml-org-qwen4-35b-a3b-gguf",
+    "lock": "DOCUMENTADO",
+    "description": "Quantização do modelo Qwen publicada por ggml-org; baseline para comparação do derivado.",
+    "source_ids": [
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-1",
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-2",
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-3",
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-4"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-ggml-org-qwen4-35b-a3b-gguf",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 declarada",
+    "source_ids": [
+      "SRC-AI-ggml-org-qwen4-35b-a3b-gguf-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-ggml-org-qwen4-35b-a3b-gguf",
+    "lock": "NOT_RUN",
+    "planned": "Primeiro medir baseline CPU e Vulkan, depois ROCm se compatível. Comparar mesmo arquivo e contexto; não presumir equivalência de velocidade."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-ggml-org-qwen4-35b-a3b-gguf",
+    "lock": "REV_1",
+    "limitation": "Fontes consultadas; sem prova de execução AMD ou ZLUDA, sem pin/hash ou revisão integral de licença."
+  },
+  "wiring": {
+    "id": "WIRE-AI-ggml-org-qwen4-35b-a3b-gguf",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "related_asset_ids": [
+      "AI-alibaba-qwen4-35b-a3b"
+    ]
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

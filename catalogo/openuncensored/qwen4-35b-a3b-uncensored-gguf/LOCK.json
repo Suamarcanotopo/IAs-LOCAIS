@@ -1,0 +1,134 @@
+{
+  "id": "AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+  "name": "Qwen4 35B A3B Uncensored GGUF",
+  "vendor": "openuncensored",
+  "slug": "qwen4-35b-a3b-uncensored-gguf",
+  "category": "Texto e visão",
+  "tier": "PC avançado / híbrido — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-1",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-2",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-3",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-4",
+      "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-5",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-6",
+      "url": "https://rocm.docs.amd.com/projects/ai-ecosystem/en/latest/inference/llamacpp.html",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+    "lock": "NAO_TESTADO",
+    "steps": "Comparar original GGUF com derivado, mesma quantização e tarefas benignas em português; medir qualidade, memória, latência e respostas inseguras sem executar ações. Isolar sem credenciais, rede externa ou ferramentas; não promover se controles falharem.",
+    "source_ids": [
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-1",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-2",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-3",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-4",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-5",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-6"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+    "lock": "NAO_MEDIDO",
+    "description": "Q4_K_M 36 GB; Q6_K 51 GB; Q8_0 59,4 GB; mmproj 903 MB. Metadados do Hub indicam 56B parâmetros; nome comercial 35B A3B não equivale a tamanho total; tabela de embeddings adicional, conforme ficha. RAM/VRAM e contexto não medidos. Vulkan/ROCm candidatos; ZLUDA não comprovada.",
+    "source_ids": [
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-1",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-2",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-3",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-4",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-5",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-6"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+    "lock": "DOCUMENTADO",
+    "description": "Derivado comunitário com comportamento de recusa modificado; texto e imagem. Não é release oficial Qwen. Não usar como agente autônomo privilegiado.",
+    "source_ids": [
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-1",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-2",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-3",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-4",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-5",
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-6"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 declarada pelo publicador; revisar cadeia de derivados",
+    "source_ids": [
+      "SRC-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+    "lock": "NOT_RUN",
+    "planned": "Comparar original GGUF com derivado, mesma quantização e tarefas benignas em português; medir qualidade, memória, latência e respostas inseguras sem executar ações. Isolar sem credenciais, rede externa ou ferramentas; não promover se controles falharem."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+    "lock": "REV_1",
+    "limitation": "Fontes consultadas; sem prova de execução AMD ou ZLUDA, sem pin/hash ou revisão integral de licença."
+  },
+  "wiring": {
+    "id": "WIRE-AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "related_asset_ids": [
+      "AI-alibaba-qwen4-35b-a3b",
+      "AI-ggml-org-qwen4-35b-a3b-gguf"
+    ]
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

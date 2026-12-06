@@ -74,6 +74,24 @@
       "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
     },
     {
+      "id": "AI-alibaba-qwen4-35b-a3b",
+      "path": "catalogo/alibaba/qwen4-35b-a3b",
+      "name": "Qwen4 35B A3B",
+      "category": "Texto e visão",
+      "tier": "Servidor / PC avançado — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "AI-alibaba-z-image-turbo",
+      "path": "catalogo/alibaba/z-image-turbo",
+      "name": "Z-Image Turbo",
+      "category": "Imagem",
+      "tier": "PC avançado / AMD — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+    },
+    {
       "id": "AI-amazon-ergo",
       "path": "catalogo/amazon/ergo",
       "name": "Amazon Ergo",
@@ -198,6 +216,15 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "id": "AI-ggml-org-qwen4-35b-a3b-gguf",
+      "path": "catalogo/ggml-org/qwen4-35b-a3b-gguf",
+      "name": "Qwen4 35B A3B GGUF",
+      "category": "Texto e visão",
+      "tier": "PC avançado / híbrido — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF"
     },
     {
       "id": "AI-google-gemma-3-4b-it",
@@ -506,6 +533,15 @@
       "url": "https://huggingface.co/openai/whisper-large-v3-turbo"
     },
     {
+      "id": "AI-openuncensored-qwen4-35b-a3b-uncensored-gguf",
+      "path": "catalogo/openuncensored/qwen4-35b-a3b-uncensored-gguf",
+      "name": "Qwen4 35B A3B Uncensored GGUF",
+      "category": "Texto e visão",
+      "tier": "PC avançado / híbrido — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF"
+    },
+    {
       "id": "AI-paddlepaddle-paddleocr",
       "path": "catalogo/paddlepaddle/paddleocr",
       "name": "PaddleOCR",
@@ -513,6 +549,15 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md"
+    },
+    {
+      "id": "AI-patientx-comfyui-zluda",
+      "path": "catalogo/patientx/comfyui-zluda",
+      "name": "ComfyUI-Zluda (fork comunitário)",
+      "category": "Ferramentas",
+      "tier": "AMD / Windows — experimental",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/patientx/ComfyUI-Zluda"
     },
     {
       "id": "AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
@@ -623,6 +668,24 @@
       "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0"
     },
     {
+      "id": "AI-stabilityai-stable-diffusion-1-5",
+      "path": "catalogo/stabilityai/stable-diffusion-1-5",
+      "name": "Stable Diffusion 1.5",
+      "category": "Imagem",
+      "tier": "PC pessoal / AMD — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5"
+    },
+    {
+      "id": "AI-stabilityai-stable-diffusion-3-5-medium",
+      "path": "catalogo/stabilityai/stable-diffusion-3-5-medium",
+      "name": "Stable Diffusion 3.5 Medium",
+      "category": "Imagem",
+      "tier": "PC avançado / AMD — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium"
+    },
+    {
       "id": "AI-systran-faster-whisper-large-v3",
       "path": "catalogo/systran/faster-whisper-large-v3",
       "name": "Faster Whisper Large V3",
@@ -657,6 +720,15 @@
       "tier": "PC avançado / servidor — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "id": "AI-vosen-zluda",
+      "path": "catalogo/vosen/zluda",
+      "name": "ZLUDA",
+      "category": "Ferramentas",
+      "tier": "AMD / CUDA experimental",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/vosen/ZLUDA"
     },
     {
       "id": "AI-wan-wan-2-2",

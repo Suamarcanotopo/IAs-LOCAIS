@@ -1,0 +1,76 @@
+{
+  "id": "AI-alibaba-qwen4-35b-a3b",
+  "name": "Qwen4 35B A3B",
+  "vendor": "alibaba",
+  "slug": "qwen4-35b-a3b",
+  "category": "Texto e visão",
+  "tier": "Servidor / PC avançado — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-alibaba-qwen4-35b-a3b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-alibaba-qwen4-35b-a3b-1",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-alibaba-qwen4-35b-a3b",
+    "lock": "NAO_TESTADO",
+    "steps": "Comparar respostas em cinco tarefas sintéticas e registrar versão, qualidade e consumo.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen4-35b-a3b-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-alibaba-qwen4-35b-a3b",
+    "lock": "NAO_MEDIDO",
+    "description": "Transformers e safetensors; memória real e runtime AMD não medidos; preferir variante GGUF para laboratório limitado.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen4-35b-a3b-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-alibaba-qwen4-35b-a3b",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo-base multimodal MoE oficial Qwen; referência canônica para comparar derivados.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen4-35b-a3b-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-alibaba-qwen4-35b-a3b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 declarada",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen4-35b-a3b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-alibaba-qwen4-35b-a3b",
+    "lock": "NOT_RUN",
+    "planned": "Comparar respostas em cinco tarefas sintéticas e registrar versão, qualidade e consumo."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-alibaba-qwen4-35b-a3b",
+    "lock": "REV_1",
+    "limitation": "Fontes consultadas; sem prova de execução AMD ou ZLUDA, sem pin/hash ou revisão integral de licença."
+  },
+  "wiring": {
+    "id": "WIRE-AI-alibaba-qwen4-35b-a3b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "related_asset_ids": []
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

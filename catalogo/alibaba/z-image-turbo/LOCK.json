@@ -1,0 +1,98 @@
+{
+  "id": "AI-alibaba-z-image-turbo",
+  "name": "Z-Image Turbo",
+  "vendor": "alibaba",
+  "slug": "z-image-turbo",
+  "category": "Imagem",
+  "tier": "PC avançado / AMD — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-alibaba-z-image-turbo",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-alibaba-z-image-turbo-1",
+      "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-alibaba-z-image-turbo-2",
+      "url": "https://github.com/patientx/ComfyUI-Zluda",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-alibaba-z-image-turbo-3",
+      "url": "https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/compatibility/compatibilityrad/windows/windows_compatibility.html",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-alibaba-z-image-turbo",
+    "lock": "NAO_TESTADO",
+    "steps": "Testar imagem pequena, verificar suporte a nós, precisão e ausência de artefatos; parar em OOM.",
+    "source_ids": [
+      "SRC-AI-alibaba-z-image-turbo-1",
+      "SRC-AI-alibaba-z-image-turbo-2",
+      "SRC-AI-alibaba-z-image-turbo-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-alibaba-z-image-turbo",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers e ComfyUI conforme runtime; família Z-Image listada no fork; RAM/VRAM e variante não medidas.",
+    "source_ids": [
+      "SRC-AI-alibaba-z-image-turbo-1",
+      "SRC-AI-alibaba-z-image-turbo-2",
+      "SRC-AI-alibaba-z-image-turbo-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-alibaba-z-image-turbo",
+    "lock": "DOCUMENTADO",
+    "description": "Geração rápida de imagens; candidato para workflow visual.",
+    "source_ids": [
+      "SRC-AI-alibaba-z-image-turbo-1",
+      "SRC-AI-alibaba-z-image-turbo-2",
+      "SRC-AI-alibaba-z-image-turbo-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-alibaba-z-image-turbo",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 declarada",
+    "source_ids": [
+      "SRC-AI-alibaba-z-image-turbo-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-alibaba-z-image-turbo",
+    "lock": "NOT_RUN",
+    "planned": "Testar imagem pequena, verificar suporte a nós, precisão e ausência de artefatos; parar em OOM."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-alibaba-z-image-turbo",
+    "lock": "REV_1",
+    "limitation": "Fontes consultadas; sem prova de execução AMD ou ZLUDA, sem pin/hash ou revisão integral de licença."
+  },
+  "wiring": {
+    "id": "WIRE-AI-alibaba-z-image-turbo",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "related_asset_ids": []
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

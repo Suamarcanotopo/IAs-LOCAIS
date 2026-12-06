@@ -1,0 +1,98 @@
+{
+  "id": "AI-stabilityai-stable-diffusion-3-5-medium",
+  "name": "Stable Diffusion 3.5 Medium",
+  "vendor": "stabilityai",
+  "slug": "stable-diffusion-3-5-medium",
+  "category": "Imagem",
+  "tier": "PC avançado / AMD — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-stabilityai-stable-diffusion-3-5-medium",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-stabilityai-stable-diffusion-3-5-medium-1",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-stabilityai-stable-diffusion-3-5-medium-2",
+      "url": "https://github.com/patientx/ComfyUI-Zluda",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-stabilityai-stable-diffusion-3-5-medium-3",
+      "url": "https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/compatibility/compatibilityrad/windows/windows_compatibility.html",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-stabilityai-stable-diffusion-3-5-medium",
+    "lock": "NAO_TESTADO",
+    "steps": "Testar somente após baseline; medir memória e comparar imagens com mesmo prompt e seed.",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-1",
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-2",
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-stabilityai-stable-diffusion-3-5-medium",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers; encoders e offload afetam memória. Fork documenta família SD3.5; variante/hardware não homologados.",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-1",
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-2",
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-stabilityai-stable-diffusion-3-5-medium",
+    "lock": "DOCUMENTADO",
+    "description": "Geração visual; candidato após SD1.5/SDXL.",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-1",
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-2",
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-stabilityai-stable-diffusion-3-5-medium",
+    "lock": "REVISAR_VERSAO",
+    "description": "Stability AI Community License declarada; conferir condições comerciais",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-diffusion-3-5-medium-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-stabilityai-stable-diffusion-3-5-medium",
+    "lock": "NOT_RUN",
+    "planned": "Testar somente após baseline; medir memória e comparar imagens com mesmo prompt e seed."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-stabilityai-stable-diffusion-3-5-medium",
+    "lock": "REV_1",
+    "limitation": "Fontes consultadas; sem prova de execução AMD ou ZLUDA, sem pin/hash ou revisão integral de licença."
+  },
+  "wiring": {
+    "id": "WIRE-AI-stabilityai-stable-diffusion-3-5-medium",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "related_asset_ids": []
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

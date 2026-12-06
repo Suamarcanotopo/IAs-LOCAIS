@@ -26,3 +26,7 @@
 ## R4.2 — 2026-12-03
 - 7 fichas Sand.ai: MAGI-1/1.1, MAGI-2 Preview, daVinci-MagiHuman, MAGI-2 480B (referência), GAGA-1 (referência), MagiCompiler e MagiAttention. Total 75.
 - Requisitos de GPU e fontes oficiais explicitados, sem promoção de runtime.
+
+## R4.3 — 2026-12-06
+- 8 fichas novas: Qwen4 base, GGUF, derivado comunitário, ZLUDA, ComfyUI-Zluda, SD1.5, SD3.5 Medium e Z-Image Turbo; 83 fichas.
+- Guia AMD com fontes primárias e candidatos não testados, sem duplicar fichas existentes.

@@ -22,3 +22,6 @@ Commit c2404e7c86a2279009a03860f52b90debd6e32dd: [GitHub Actions #46950595720](h
 
 ## R4.2 — Sand.ai (03/12/2026)
 7 fichas novas: 3 famílias de pesos publicados, 2 ferramentas e 2 referências sem pesos localizados. 75 fichas no total; 68 anteriores preservadas. Diferenciar MAGI-2 Preview 114B e MAGI-2 comercial 480B. Fontes oficiais e requisitos registrados; sem instalação, uso de API ou pagamento. AMD não homologado. Guia de prompts pertence à curadoria de aprendizagem; integração audiovisual pertence ao projeto executor. Não expor repositório privado. ECP/Coliseum aplicados metodologicamente, revisão independente NOT_RUN. Rollback por revert.
+
+## R4.3 — 2026-12-06 — Qwen4 e AMD
+Baseline 41dad72042c493fd6d0ed6e8b5aca2d14fc5b6c8. 8 fichas novas (3 Qwen/derivado, 2 ferramentas, 3 modelos visuais), total 83. Guia AMD com prioridade de backend nativo, fork experimental e comparação com modelo original. Nenhum modelo/driver instalado. Fontes consultadas, licença integral, revisão/hash e execução pendentes. Preservar 75 registros; sem alteração no ListOFprompts ou Render-creators. Gate JS positivo e contraprovas de duplicação e referência órfã; revisão independente NOT_RUN. Rollback por revert.

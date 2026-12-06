@@ -1,0 +1,109 @@
+{
+  "id": "AI-patientx-comfyui-zluda",
+  "name": "ComfyUI-Zluda (fork comunitário)",
+  "vendor": "patientx",
+  "slug": "comfyui-zluda",
+  "category": "Ferramentas",
+  "tier": "AMD / Windows — experimental",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-patientx-comfyui-zluda",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/patientx/ComfyUI-Zluda",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-patientx-comfyui-zluda-1",
+      "url": "https://github.com/patientx/ComfyUI-Zluda",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-patientx-comfyui-zluda-2",
+      "url": "https://github.com/vosen/ZLUDA",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-patientx-comfyui-zluda-3",
+      "url": "https://github.com/patientx/ComfyUI-Zluda/blob/master/docs/installation.md",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-patientx-comfyui-zluda-4",
+      "url": "https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/compatibility/compatibilityrad/windows/windows_compatibility.html",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-patientx-comfyui-zluda",
+    "lock": "NAO_TESTADO",
+    "steps": "Canário com SD1.5, depois SDXL; comparar ROCm nativo. Testar saída não preta, estabilidade, VRAM e tempo; sem instalação automática de scripts/nós desconhecidos.",
+    "source_ids": [
+      "SRC-AI-patientx-comfyui-zluda-1",
+      "SRC-AI-patientx-comfyui-zluda-2",
+      "SRC-AI-patientx-comfyui-zluda-3",
+      "SRC-AI-patientx-comfyui-zluda-4"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-patientx-comfyui-zluda",
+    "lock": "NAO_MEDIDO",
+    "description": "Dependências e build específicos; suporte listado não é comprovação da RX 9060 XT 8 GB. Sem garantia de todos os nós ou modelos.",
+    "source_ids": [
+      "SRC-AI-patientx-comfyui-zluda-1",
+      "SRC-AI-patientx-comfyui-zluda-2",
+      "SRC-AI-patientx-comfyui-zluda-3",
+      "SRC-AI-patientx-comfyui-zluda-4"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-patientx-comfyui-zluda",
+    "lock": "DOCUMENTADO",
+    "description": "Fork que documenta integração ZLUDA para geração visual; distinto do ComfyUI upstream.",
+    "source_ids": [
+      "SRC-AI-patientx-comfyui-zluda-1",
+      "SRC-AI-patientx-comfyui-zluda-2",
+      "SRC-AI-patientx-comfyui-zluda-3",
+      "SRC-AI-patientx-comfyui-zluda-4"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-patientx-comfyui-zluda",
+    "lock": "REVISAR_VERSAO",
+    "description": "Revisar licença do fork, dependências e checkpoints",
+    "source_ids": [
+      "SRC-AI-patientx-comfyui-zluda-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-patientx-comfyui-zluda",
+    "lock": "NOT_RUN",
+    "planned": "Canário com SD1.5, depois SDXL; comparar ROCm nativo. Testar saída não preta, estabilidade, VRAM e tempo; sem instalação automática de scripts/nós desconhecidos."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-patientx-comfyui-zluda",
+    "lock": "REV_1",
+    "limitation": "Fontes consultadas; sem prova de execução AMD ou ZLUDA, sem pin/hash ou revisão integral de licença."
+  },
+  "wiring": {
+    "id": "WIRE-AI-patientx-comfyui-zluda",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "related_asset_ids": []
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

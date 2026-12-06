@@ -1,0 +1,98 @@
+{
+  "id": "AI-stabilityai-stable-diffusion-1-5",
+  "name": "Stable Diffusion 1.5",
+  "vendor": "stabilityai",
+  "slug": "stable-diffusion-1-5",
+  "category": "Imagem",
+  "tier": "PC pessoal / AMD — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-stabilityai-stable-diffusion-1-5",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-stabilityai-stable-diffusion-1-5-1",
+      "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    },
+    {
+      "id": "SRC-AI-stabilityai-stable-diffusion-1-5-2",
+      "url": "https://github.com/patientx/ComfyUI-Zluda",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-stabilityai-stable-diffusion-1-5-3",
+      "url": "https://rocm.docs.amd.com/projects/radeon-ryzen/en/latest/docs/compatibility/compatibilityrad/windows/windows_compatibility.html",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CONSULTADA_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-stabilityai-stable-diffusion-1-5",
+    "lock": "NAO_TESTADO",
+    "steps": "Gerar imagem sintética 512x512 com seed fixa em ROCm e fork isolado; verificar saída, tempo e memória.",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-diffusion-1-5-1",
+      "SRC-AI-stabilityai-stable-diffusion-1-5-2",
+      "SRC-AI-stabilityai-stable-diffusion-1-5-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-stabilityai-stable-diffusion-1-5",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers / ComfyUI; checkpoint leve relativo a modelos modernos; VRAM real não medida; ZLUDA via fork candidato.",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-diffusion-1-5-1",
+      "SRC-AI-stabilityai-stable-diffusion-1-5-2",
+      "SRC-AI-stabilityai-stable-diffusion-1-5-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-stabilityai-stable-diffusion-1-5",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de imagens; modelo de controle inicial para avaliar backend.",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-diffusion-1-5-1",
+      "SRC-AI-stabilityai-stable-diffusion-1-5-2",
+      "SRC-AI-stabilityai-stable-diffusion-1-5-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-stabilityai-stable-diffusion-1-5",
+    "lock": "REVISAR_VERSAO",
+    "description": "CreativeML OpenRAIL-M declarada; espelho comunitário; conferir termos",
+    "source_ids": [
+      "SRC-AI-stabilityai-stable-diffusion-1-5-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-stabilityai-stable-diffusion-1-5",
+    "lock": "NOT_RUN",
+    "planned": "Gerar imagem sintética 512x512 com seed fixa em ROCm e fork isolado; verificar saída, tempo e memória."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-stabilityai-stable-diffusion-1-5",
+    "lock": "REV_1",
+    "limitation": "Fontes consultadas; sem prova de execução AMD ou ZLUDA, sem pin/hash ou revisão integral de licença."
+  },
+  "wiring": {
+    "id": "WIRE-AI-stabilityai-stable-diffusion-1-5",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "related_asset_ids": []
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -6,6 +6,8 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 [Comece aqui](guias/PRIMEIROS-PASSOS.md) · [Como escolher pelo hardware](guias/HARDWARE.md) · [Variantes e segurança](guias/VARIANTES.md) · [Categorias e expansão](guias/COBERTURA.md) · [Histórico](CHANGELOG.md)
 
+[**AMD, ROCm, Vulkan e ZLUDA — guia de compatibilidade**](guias/AMD-ZLUDA.md)
+
 ## Escolha rápida: o que você quer fazer?
 
 | Quero... | Comece por |
@@ -21,7 +23,7 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 [Como escolher e instalar com segurança](guias/PRIMEIROS-PASSOS.md) · [Últimas adições e metodologia](CHANGELOG.md)
 
 <!-- INDEX:BEGIN -->
-**Estado:** 75 fichas documentais; nenhuma instalação homologada nesta revisão.
+**Estado:** 83 fichas documentais; nenhuma instalação homologada nesta revisão.
 
 ## Encontre por finalidade
 
@@ -62,17 +64,22 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 | [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/Comfy-Org/ComfyUI) |
 | [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ggml-org/llama.cpp) |
 | [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ollama/ollama) |
+| [ComfyUI-Zluda (fork comunitário)](catalogo/patientx/comfyui-zluda/README.md) | AMD / Windows — experimental | [Fonte oficial](https://github.com/patientx/ComfyUI-Zluda) |
 | [MagiAttention](catalogo/sand-ai/magiattention/README.md) | Infraestrutura NVIDIA / cluster — candidato | [Fonte oficial](https://github.com/SandAI-org/MagiAttention) |
 | [MagiCompiler](catalogo/sand-ai/magicompiler/README.md) | Infraestrutura NVIDIA — candidato | [Fonte oficial](https://github.com/SandAI-org/MagiCompiler) |
+| [ZLUDA](catalogo/vosen/zluda/README.md) | AMD / CUDA experimental | [Fonte oficial](https://github.com/vosen/ZLUDA) |
 
 ### Imagem
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
+| [Z-Image Turbo](catalogo/alibaba/z-image-turbo/README.md) | PC avançado / AMD — candidato | [Fonte oficial](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) |
 | [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
 | [Ming Image 0.2 Design](catalogo/inclusionai/ming-image-0-2-design/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
 | [Nemotron Labs Image 30B A3B](catalogo/nvidia/nemotron-labs-image-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) |
 | [Stable Diffusion XL Base 1.0](catalogo/stabilityai/sdxl-base-1-0/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
+| [Stable Diffusion 1.5](catalogo/stabilityai/stable-diffusion-1-5/README.md) | PC pessoal / AMD — candidato | [Fonte oficial](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) |
+| [Stable Diffusion 3.5 Medium](catalogo/stabilityai/stable-diffusion-3-5-medium/README.md) | PC avançado / AMD — candidato | [Fonte oficial](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium) |
 
 ### Música e efeitos sonoros
 
@@ -134,11 +141,14 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
 | [Qwen3.8 27B](catalogo/alibaba/qwen3-8-27b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3.8-27B) |
+| [Qwen4 35B A3B](catalogo/alibaba/qwen4-35b-a3b/README.md) | Servidor / PC avançado — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| [Qwen4 35B A3B GGUF](catalogo/ggml-org/qwen4-35b-a3b-gguf/README.md) | PC avançado / híbrido — candidato | [Fonte oficial](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF) |
 | [Gemma 3 4B IT](catalogo/google/gemma-3-4b-it/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/google/gemma-3-4b-it) |
 | [Gemma 4 E4B IT](catalogo/google/gemma-4-e4b-it/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/google/gemma-4-E4B-it) |
 | [Muse Spark Open 816B](catalogo/meta/muse-spark-open/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4) |
 | [Kimi K3](catalogo/moonshotai/kimi-k3/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/moonshotai/Kimi-K3) |
 | [Kimi K3.1 Pro](catalogo/moonshotai/kimi-k3-1-pro/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
+| [Qwen4 35B A3B Uncensored GGUF](catalogo/openuncensored/qwen4-35b-a3b-uncensored-gguf/README.md) | PC avançado / híbrido — candidato | [Fonte oficial](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) |
 | [Inkling-2 Mini](catalogo/thinkingmachines/inkling-2-mini/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 
 ### Transcrição
