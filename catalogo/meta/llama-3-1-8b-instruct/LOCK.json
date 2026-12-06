@@ -1,0 +1,87 @@
+{
+  "id": "AI-meta-llama-3-1-8b-instruct",
+  "name": "Llama-3.1-8B-Instruct",
+  "vendor": "meta",
+  "slug": "llama-3-1-8b-instruct",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-meta-llama-3-1-8b-instruct",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+    "artifact_revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-meta-llama-3-1-8b-instruct-1",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "checked_at": "2026-12-06",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-meta-llama-3-1-8b-instruct-2",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct/tree/0e9e39f249a16976918f6564b8830bc894c89659",
+      "checked_at": "2026-12-06",
+      "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-meta-llama-3-1-8b-instruct",
+    "lock": "NAO_TESTADO",
+    "steps": "Card não recuperado; leitura obrigatória antes de baixar. Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-meta-llama-3-1-8b-instruct-1",
+      "SRC-AI-meta-llama-3-1-8b-instruct-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-meta-llama-3-1-8b-instruct",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: model, pth, safetensors; 6 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Acesso condicionado; revisar termos.",
+    "source_ids": [
+      "SRC-AI-meta-llama-3-1-8b-instruct-1",
+      "SRC-AI-meta-llama-3-1-8b-instruct-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-meta-llama-3-1-8b-instruct",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família Llama.",
+    "source_ids": [
+      "SRC-AI-meta-llama-3-1-8b-instruct-1",
+      "SRC-AI-meta-llama-3-1-8b-instruct-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-meta-llama-3-1-8b-instruct",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: llama3.1. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-meta-llama-3-1-8b-instruct-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-meta-llama-3-1-8b-instruct",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-meta-llama-3-1-8b-instruct",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-meta-llama-3-1-8b-instruct",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-meta-llama"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "AI-sarvamai-sarvam-translate",
+  "name": "sarvam-translate",
+  "vendor": "sarvamai",
+  "slug": "sarvam-translate",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sarvamai-sarvam-translate",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/sarvamai/sarvam-translate",
+    "artifact_revision": "e0a7a6bc21665b568c0c624986d422f6d7f58326",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sarvamai-sarvam-translate-1",
+      "url": "https://huggingface.co/sarvamai/sarvam-translate",
+      "checked_at": "2026-12-06",
+      "revision": "e0a7a6bc21665b568c0c624986d422f6d7f58326",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-sarvamai-sarvam-translate-2",
+      "url": "https://huggingface.co/sarvamai/sarvam-translate/tree/e0a7a6bc21665b568c0c624986d422f6d7f58326",
+      "checked_at": "2026-12-06",
+      "revision": "e0a7a6bc21665b568c0c624986d422f6d7f58326",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-sarvamai-sarvam-translate-3",
+      "url": "https://huggingface.co/sarvamai/sarvam-translate/blob/e0a7a6bc21665b568c0c624986d422f6d7f58326/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "e0a7a6bc21665b568c0c624986d422f6d7f58326",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sarvamai-sarvam-translate",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Sarvam-Translate; Key Features; Supported languages list; Supported directions; Quickstart; Load tokenizer and model; Translation task). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-sarvamai-sarvam-translate-1",
+      "SRC-AI-sarvamai-sarvam-translate-2",
+      "SRC-AI-sarvamai-sarvam-translate-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sarvamai-sarvam-translate",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: model, safetensors; 3 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-sarvamai-sarvam-translate-1",
+      "SRC-AI-sarvamai-sarvam-translate-2",
+      "SRC-AI-sarvamai-sarvam-translate-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sarvamai-sarvam-translate",
+    "lock": "DOCUMENTADO",
+    "description": "Tradução; família Sarvam.",
+    "source_ids": [
+      "SRC-AI-sarvamai-sarvam-translate-1",
+      "SRC-AI-sarvamai-sarvam-translate-2",
+      "SRC-AI-sarvamai-sarvam-translate-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sarvamai-sarvam-translate",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: gpl-3.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-sarvamai-sarvam-translate-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sarvamai-sarvam-translate",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sarvamai-sarvam-translate",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sarvamai-sarvam-translate",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-sarvamai"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

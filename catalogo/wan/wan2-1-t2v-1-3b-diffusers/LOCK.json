@@ -1,0 +1,98 @@
+{
+  "id": "AI-wan-wan2-1-t2v-1-3b-diffusers",
+  "name": "Wan2.1-T2V-1.3B-Diffusers",
+  "vendor": "wan",
+  "slug": "wan2-1-t2v-1-3b-diffusers",
+  "category": "Vídeo",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-wan-wan2-1-t2v-1-3b-diffusers",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+    "artifact_revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-1",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+      "checked_at": "2026-12-06",
+      "revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-2",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers/tree/0fad780a534b6463e45facd96134c9f345acfa5b",
+      "checked_at": "2026-12-06",
+      "revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-3",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers/blob/0fad780a534b6463e45facd96134c9f345acfa5b/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "0fad780a534b6463e45facd96134c9f345acfa5b",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-wan-wan2-1-t2v-1-3b-diffusers",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Wan2.1; Video Demos; 🔥 Latest News!!; 📑 Todo List; Quickstart; Installation; Ensure torch >= 2.4.0). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-1",
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-2",
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-wan-wan2-1-t2v-1-3b-diffusers",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: diffusers. Formatos: model, safetensors; 9 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-1",
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-2",
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-wan-wan2-1-t2v-1-3b-diffusers",
+    "lock": "DOCUMENTADO",
+    "description": "Geração por texto; família Wan.",
+    "source_ids": [
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-1",
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-2",
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-wan-wan2-1-t2v-1-3b-diffusers",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-wan-wan2-1-t2v-1-3b-diffusers-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-wan-wan2-1-t2v-1-3b-diffusers",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-wan-wan2-1-t2v-1-3b-diffusers",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-wan-wan2-1-t2v-1-3b-diffusers",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-wan-ai"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

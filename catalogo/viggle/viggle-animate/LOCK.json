@@ -1,0 +1,109 @@
+{
+  "id": "AI-viggle-viggle-animate",
+  "name": "Viggle-Animate",
+  "vendor": "viggle",
+  "slug": "viggle-animate",
+  "category": "Vídeo",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-viggle-viggle-animate",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Viggle/Viggle-Animate",
+    "artifact_revision": "e3ea3d0119caaebb1e7cf2e1911c62079fcb0bb6",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-viggle-viggle-animate-1",
+      "url": "https://huggingface.co/Viggle/Viggle-Animate",
+      "checked_at": "2026-12-06",
+      "revision": "e3ea3d0119caaebb1e7cf2e1911c62079fcb0bb6",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-viggle-viggle-animate-2",
+      "url": "https://huggingface.co/Viggle/Viggle-Animate/tree/e3ea3d0119caaebb1e7cf2e1911c62079fcb0bb6",
+      "checked_at": "2026-12-06",
+      "revision": "e3ea3d0119caaebb1e7cf2e1911c62079fcb0bb6",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-viggle-viggle-animate-3",
+      "url": "https://huggingface.co/Viggle/Viggle-Animate/blob/e3ea3d0119caaebb1e7cf2e1911c62079fcb0bb6/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "e3ea3d0119caaebb1e7cf2e1911c62079fcb0bb6",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    },
+    {
+      "id": "SRC-AI-viggle-viggle-animate-4",
+      "url": "https://viggle.ai/research/viggle-animate-character-replacement-from-a-repainted-frame/",
+      "checked_at": "2026-12-06",
+      "revision": null,
+      "lock_status": "FONTE_CORPORATIVA_CONSULTADA",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-viggle-viggle-animate",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Viggle-Animate; Character Replacement in Video from a Single Repainted Frame; Abstract; Method; Efficiency; Qualitative comparison; Generalization). Usar vídeo autorizado de 5–10 s e um quadro repintado; comparar movimento, timing, câmera, personagem e preservação do cenário. Conferir Quickstart, hardware e licença própria/base MiniMax-H3; não confundir com serviço API.",
+    "source_ids": [
+      "SRC-AI-viggle-viggle-animate-1",
+      "SRC-AI-viggle-viggle-animate-2",
+      "SRC-AI-viggle-viggle-animate-3",
+      "SRC-AI-viggle-viggle-animate-4"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-viggle-viggle-animate",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: minimax-h3. Formatos: pt, safetensors; 16 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-viggle-viggle-animate-1",
+      "SRC-AI-viggle-viggle-animate-2",
+      "SRC-AI-viggle-viggle-animate-3",
+      "SRC-AI-viggle-viggle-animate-4"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-viggle-viggle-animate",
+    "lock": "DOCUMENTADO",
+    "description": "Transformação de vídeo; família Viggle-Animate, Remake.",
+    "source_ids": [
+      "SRC-AI-viggle-viggle-animate-1",
+      "SRC-AI-viggle-viggle-animate-2",
+      "SRC-AI-viggle-viggle-animate-3",
+      "SRC-AI-viggle-viggle-animate-4"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-viggle-viggle-animate",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: other. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-viggle-viggle-animate-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-viggle-viggle-animate",
+    "lock": "NOT_RUN",
+    "planned": "Usar vídeo autorizado de 5–10 s e um quadro repintado; comparar movimento, timing, câmera, personagem e preservação do cenário. Conferir Quickstart, hardware e licença própria/base MiniMax-H3; não confundir com serviço API."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-viggle-viggle-animate",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-viggle-viggle-animate",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-viggle"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -16,5 +16,9 @@ Família: **FLUX**. Especialidade: Imagem e edição. Registros reportados: 44. 
 - [black-forest-labs/FLUX.2-klein-4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) — ficha individual pendente
 - [black-forest-labs/FLUX.1-dev](https://huggingface.co/black-forest-labs/FLUX.1-dev) — ficha individual pendente
 
+## Fichas vinculadas
+- [FLUX.1 schnell](../../catalogo/black-forest-labs/flux-1-schnell/README.md) — Imagem
+- [FLUX.3 Image Klein Comfy](../../catalogo/black-forest-labs/flux-3-image-klein-comfy/README.md) — Edição de imagens
+
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

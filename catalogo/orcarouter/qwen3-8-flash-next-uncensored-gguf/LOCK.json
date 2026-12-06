@@ -1,0 +1,87 @@
+{
+  "id": "AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+  "name": "Qwen3.8-Flash-Next-Uncensored-GGUF",
+  "vendor": "orcarouter",
+  "slug": "qwen3-8-flash-next-uncensored-gguf",
+  "category": "Texto e visão",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
+    "artifact_revision": "3e4e21135b75cdd1ad8a0ca18f575d340887ded9",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf-1",
+      "url": "https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
+      "checked_at": "2026-12-06",
+      "revision": "3e4e21135b75cdd1ad8a0ca18f575d340887ded9",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf-2",
+      "url": "https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF/tree/3e4e21135b75cdd1ad8a0ca18f575d340887ded9",
+      "checked_at": "2026-12-06",
+      "revision": "3e4e21135b75cdd1ad8a0ca18f575d340887ded9",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+    "lock": "NAO_TESTADO",
+    "steps": "Card não recuperado; leitura obrigatória antes de baixar. Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf-1",
+      "SRC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: gguf. Formatos: gguf; 53 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Acesso condicionado; revisar termos.",
+    "source_ids": [
+      "SRC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf-1",
+      "SRC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+    "lock": "DOCUMENTADO",
+    "description": "Interpretação multimodal; família Qwen derivados.",
+    "source_ids": [
+      "SRC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf-1",
+      "SRC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-orcarouter"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

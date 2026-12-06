@@ -10,11 +10,14 @@ Família: **LatentSync**. Especialidade: Multimodal, lip sync. Registros reporta
 - [Link declarado pelo perfil](https://github.com/ByteDance)
 
 ## Modelos representativos (até cinco por downloads)
-- [ByteDance/LatentSync-1.6](https://huggingface.co/ByteDance/LatentSync-1.6) — ficha individual pendente
+- [ByteDance/LatentSync-1.6](https://huggingface.co/ByteDance/LatentSync-1.6) · [Ficha](../../catalogo/bytedance/latentsync-1-6/README.md)
 - [ByteDance/LatentSync-1.5](https://huggingface.co/ByteDance/LatentSync-1.5) — ficha individual pendente
 - [ByteDance/SDXL-Lightning](https://huggingface.co/ByteDance/SDXL-Lightning) — ficha individual pendente
 - [ByteDance/Hyper-SD](https://huggingface.co/ByteDance/Hyper-SD) — ficha individual pendente
 - [ByteDance/AnimateDiff-Lightning](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — ficha individual pendente
+
+## Fichas vinculadas
+- [LatentSync-1.6](../../catalogo/bytedance/latentsync-1-6/README.md) — Pesquisa e modelos especializados
 
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

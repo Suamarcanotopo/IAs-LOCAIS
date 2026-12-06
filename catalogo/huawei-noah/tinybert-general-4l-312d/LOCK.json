@@ -1,0 +1,98 @@
+{
+  "id": "AI-huawei-noah-tinybert-general-4l-312d",
+  "name": "TinyBERT_General_4L_312D",
+  "vendor": "huawei-noah",
+  "slug": "tinybert-general-4l-312d",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-huawei-noah-tinybert-general-4l-312d",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/huawei-noah/TinyBERT_General_4L_312D",
+    "artifact_revision": "34707a33cd59a94ecde241ac209bf35103691b43",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-huawei-noah-tinybert-general-4l-312d-1",
+      "url": "https://huggingface.co/huawei-noah/TinyBERT_General_4L_312D",
+      "checked_at": "2026-12-06",
+      "revision": "34707a33cd59a94ecde241ac209bf35103691b43",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-huawei-noah-tinybert-general-4l-312d-2",
+      "url": "https://huggingface.co/huawei-noah/TinyBERT_General_4L_312D/tree/34707a33cd59a94ecde241ac209bf35103691b43",
+      "checked_at": "2026-12-06",
+      "revision": "34707a33cd59a94ecde241ac209bf35103691b43",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-huawei-noah-tinybert-general-4l-312d-3",
+      "url": "https://huggingface.co/huawei-noah/TinyBERT_General_4L_312D/blob/34707a33cd59a94ecde241ac209bf35103691b43/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "34707a33cd59a94ecde241ac209bf35103691b43",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-huawei-noah-tinybert-general-4l-312d",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (seções sem títulos extraídos). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-1",
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-2",
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-huawei-noah-tinybert-general-4l-312d",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: bin, msgpack; 2 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-1",
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-2",
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-huawei-noah-tinybert-general-4l-312d",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família TinyBERT.",
+    "source_ids": [
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-1",
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-2",
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-huawei-noah-tinybert-general-4l-312d",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença não identificada nos metadados consultados; não presumir redistribuição.",
+    "source_ids": [
+      "SRC-AI-huawei-noah-tinybert-general-4l-312d-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-huawei-noah-tinybert-general-4l-312d",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-huawei-noah-tinybert-general-4l-312d",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-huawei-noah-tinybert-general-4l-312d",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-huawei-noah"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

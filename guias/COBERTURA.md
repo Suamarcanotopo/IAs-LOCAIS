@@ -4,3 +4,6 @@ Taxonomia: [Hugging Face Tasks](https://huggingface.co/tasks). O [índice](../ca
 
 ## R4.1
 Música e efeitos sonoros passam a ter candidatos documentais; diarização também, sem confundir com identificação de pessoas ou separação de stems. Edição de vídeo, separação de stems e demais lacunas permanecem no backlog. Nenhuma nova capacidade homologada.
+
+## R5.2
+147 fichas individuais; 78 publicadores consultados, 355 links de descoberta. A soma de 11.507 registros do Hub não é número de modelos únicos nem de fichas homologadas. [Diretório](../empresas/README.md).

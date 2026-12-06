@@ -1,0 +1,98 @@
+{
+  "id": "AI-viggle-viggle-remake",
+  "name": "Viggle-Remake",
+  "vendor": "viggle",
+  "slug": "viggle-remake",
+  "category": "Vídeo",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-viggle-viggle-remake",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Viggle/Viggle-Remake",
+    "artifact_revision": "7e5be143702dd53b9154482de673b8519ed2d4d6",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-viggle-viggle-remake-1",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake",
+      "checked_at": "2026-12-06",
+      "revision": "7e5be143702dd53b9154482de673b8519ed2d4d6",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-viggle-viggle-remake-2",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/tree/7e5be143702dd53b9154482de673b8519ed2d4d6",
+      "checked_at": "2026-12-06",
+      "revision": "7e5be143702dd53b9154482de673b8519ed2d4d6",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-viggle-viggle-remake-3",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake/blob/7e5be143702dd53b9154482de673b8519ed2d4d6/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "7e5be143702dd53b9154482de673b8519ed2d4d6",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-viggle-viggle-remake",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Viggle Remake; Remake any video. Just ask.; Quick start; ComfyUI and smaller GPUs; Agent: the MCP server; Two modes; Inputs: painted frames and the prompt). Usar clipe curto autorizado, comparar entrada e saída, identidade, temporalidade e cenário.",
+    "source_ids": [
+      "SRC-AI-viggle-viggle-remake-1",
+      "SRC-AI-viggle-viggle-remake-2",
+      "SRC-AI-viggle-viggle-remake-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-viggle-viggle-remake",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: minimax-h3. Formatos: gguf, safetensors; 16 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-viggle-viggle-remake-1",
+      "SRC-AI-viggle-viggle-remake-2",
+      "SRC-AI-viggle-viggle-remake-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-viggle-viggle-remake",
+    "lock": "DOCUMENTADO",
+    "description": "Transformação de vídeo; família Viggle-Animate, Remake.",
+    "source_ids": [
+      "SRC-AI-viggle-viggle-remake-1",
+      "SRC-AI-viggle-viggle-remake-2",
+      "SRC-AI-viggle-viggle-remake-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-viggle-viggle-remake",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: other. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-viggle-viggle-remake-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-viggle-viggle-remake",
+    "lock": "NOT_RUN",
+    "planned": "Usar clipe curto autorizado, comparar entrada e saída, identidade, temporalidade e cenário."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-viggle-viggle-remake",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-viggle-viggle-remake",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-viggle"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

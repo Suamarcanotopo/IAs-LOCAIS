@@ -17,5 +17,8 @@ Família: **Ergo**. Especialidade: LLM. Registros reportados: 4. Consulta: 2026-
 - [Amazon-FMR/Ergo-bf16](https://huggingface.co/Amazon-FMR/Ergo-bf16) — ficha individual pendente
 - [Amazon-FMR/Ergo-mxfp8](https://huggingface.co/Amazon-FMR/Ergo-mxfp8) — ficha individual pendente
 
+## Fichas vinculadas
+- [Amazon Ergo](../../catalogo/amazon/ergo/README.md) — Texto e código
+
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

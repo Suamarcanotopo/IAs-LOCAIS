@@ -1,0 +1,98 @@
+{
+  "id": "AI-kuaishou-kolors-diffusers",
+  "name": "Kolors-diffusers",
+  "vendor": "kuaishou",
+  "slug": "kolors-diffusers",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-kuaishou-kolors-diffusers",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Kwai-Kolors/Kolors-diffusers",
+    "artifact_revision": "7e091c75199e910a26cd1b51ed52c28de5db3711",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-kuaishou-kolors-diffusers-1",
+      "url": "https://huggingface.co/Kwai-Kolors/Kolors-diffusers",
+      "checked_at": "2026-12-06",
+      "revision": "7e091c75199e910a26cd1b51ed52c28de5db3711",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-kuaishou-kolors-diffusers-2",
+      "url": "https://huggingface.co/Kwai-Kolors/Kolors-diffusers/tree/7e091c75199e910a26cd1b51ed52c28de5db3711",
+      "checked_at": "2026-12-06",
+      "revision": "7e091c75199e910a26cd1b51ed52c28de5db3711",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-kuaishou-kolors-diffusers-3",
+      "url": "https://huggingface.co/Kwai-Kolors/Kolors-diffusers/blob/7e091c75199e910a26cd1b51ed52c28de5db3711/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "7e091c75199e910a26cd1b51ed52c28de5db3711",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-kuaishou-kolors-diffusers",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Kolors: Effective Training of Diffusion Model for Photorealistic Text-to-Image Synthesis; 📖 Introduction; 🚀 Quick Start; Using with Diffusers; 📜 License&Citation; License; Citation). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-kuaishou-kolors-diffusers-1",
+      "SRC-AI-kuaishou-kolors-diffusers-2",
+      "SRC-AI-kuaishou-kolors-diffusers-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-kuaishou-kolors-diffusers",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: diffusers. Formatos: model, safetensors; 6 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-kuaishou-kolors-diffusers-1",
+      "SRC-AI-kuaishou-kolors-diffusers-2",
+      "SRC-AI-kuaishou-kolors-diffusers-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-kuaishou-kolors-diffusers",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família Kolors.",
+    "source_ids": [
+      "SRC-AI-kuaishou-kolors-diffusers-1",
+      "SRC-AI-kuaishou-kolors-diffusers-2",
+      "SRC-AI-kuaishou-kolors-diffusers-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-kuaishou-kolors-diffusers",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-kuaishou-kolors-diffusers-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-kuaishou-kolors-diffusers",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-kuaishou-kolors-diffusers",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-kuaishou-kolors-diffusers",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-kwai-kolors"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -12,11 +12,14 @@ Família: **RPT**. Especialidade: IA tabular empresarial. Registros reportados: 
 - [Link declarado pelo perfil](https://www.sap.com/products/artificial-intelligence.html)
 
 ## Modelos representativos (até cinco por downloads)
-- [SAP/sap-rpt-1-oss](https://huggingface.co/SAP/sap-rpt-1-oss) — ficha individual pendente
+- [SAP/sap-rpt-1-oss](https://huggingface.co/SAP/sap-rpt-1-oss) · [Ficha](../../catalogo/sap/sap-rpt-1-oss/README.md)
 - [SAP/password-model](https://huggingface.co/SAP/password-model) — ficha individual pendente
 - [SAP/FlexTab](https://huggingface.co/SAP/FlexTab) — ficha individual pendente
 - [SAP/miCSE](https://huggingface.co/SAP/miCSE) — ficha individual pendente
 - [SAP/CASE](https://huggingface.co/SAP/CASE) — ficha individual pendente
+
+## Fichas vinculadas
+- [sap-rpt-1-oss](../../catalogo/sap/sap-rpt-1-oss/README.md) — Ciência e dados
 
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

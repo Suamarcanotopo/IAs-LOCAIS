@@ -1,0 +1,98 @@
+{
+  "id": "AI-bytedance-ui-tars-1-5-7b",
+  "name": "UI-TARS-1.5-7B",
+  "vendor": "bytedance",
+  "slug": "ui-tars-1-5-7b",
+  "category": "Texto e visão",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-bytedance-ui-tars-1-5-7b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B",
+    "artifact_revision": "683d002dd99d8f95104d31e70391a39348857f4e",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-bytedance-ui-tars-1-5-7b-1",
+      "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B",
+      "checked_at": "2026-12-06",
+      "revision": "683d002dd99d8f95104d31e70391a39348857f4e",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-bytedance-ui-tars-1-5-7b-2",
+      "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B/tree/683d002dd99d8f95104d31e70391a39348857f4e",
+      "checked_at": "2026-12-06",
+      "revision": "683d002dd99d8f95104d31e70391a39348857f4e",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-bytedance-ui-tars-1-5-7b-3",
+      "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B/blob/683d002dd99d8f95104d31e70391a39348857f4e/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "683d002dd99d8f95104d31e70391a39348857f4e",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-bytedance-ui-tars-1-5-7b",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (UI-TARS-1.5 Model; Introduction; Performance; Model Scale Comparison; What's next; Citation). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-bytedance-ui-tars-1-5-7b-1",
+      "SRC-AI-bytedance-ui-tars-1-5-7b-2",
+      "SRC-AI-bytedance-ui-tars-1-5-7b-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-bytedance-ui-tars-1-5-7b",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 7 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-bytedance-ui-tars-1-5-7b-1",
+      "SRC-AI-bytedance-ui-tars-1-5-7b-2",
+      "SRC-AI-bytedance-ui-tars-1-5-7b-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-bytedance-ui-tars-1-5-7b",
+    "lock": "DOCUMENTADO",
+    "description": "Interpretação multimodal; família UI-TARS, Seed.",
+    "source_ids": [
+      "SRC-AI-bytedance-ui-tars-1-5-7b-1",
+      "SRC-AI-bytedance-ui-tars-1-5-7b-2",
+      "SRC-AI-bytedance-ui-tars-1-5-7b-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-bytedance-ui-tars-1-5-7b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-bytedance-ui-tars-1-5-7b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-bytedance-ui-tars-1-5-7b",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-bytedance-ui-tars-1-5-7b",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-bytedance-ui-tars-1-5-7b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-bytedance-seed"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

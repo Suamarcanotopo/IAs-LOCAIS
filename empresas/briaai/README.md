@@ -18,5 +18,8 @@ Família: **RMBG**. Especialidade: Imagem e segmentação. Registros reportados:
 - [briaai/Fibo-Edit](https://huggingface.co/briaai/Fibo-Edit) — ficha individual pendente
 - [briaai/FIBO-vlm](https://huggingface.co/briaai/FIBO-vlm) — ficha individual pendente
 
+## Fichas vinculadas
+- [BRIA RMBG 2.0](../../catalogo/bria/rmbg-2-0/README.md) — Segmentação
+
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

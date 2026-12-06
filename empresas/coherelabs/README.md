@@ -11,11 +11,14 @@ Família: **Command, Aya**. Especialidade: LLMs e recuperação. Registros repor
 - [Link declarado pelo perfil](https://trustcenter.cohere.com/)
 
 ## Modelos representativos (até cinco por downloads)
-- [CohereLabs/c4ai-command-r-v01](https://huggingface.co/CohereLabs/c4ai-command-r-v01) — ficha individual pendente
+- [CohereLabs/c4ai-command-r-v01](https://huggingface.co/CohereLabs/c4ai-command-r-v01) · [Ficha](../../catalogo/cohere/c4ai-command-r-v01/README.md)
 - [CohereLabs/cohere-transcribe-arabic-07-2026](https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026) — ficha individual pendente
 - [CohereLabs/cohere-transcribe-03-2026](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026) — ficha individual pendente
 - [CohereLabs/tiny-aya-global](https://huggingface.co/CohereLabs/tiny-aya-global) — ficha individual pendente
 - [CohereLabs/North-Micro-Vision-Instruct](https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct) — ficha individual pendente
+
+## Fichas vinculadas
+- [c4ai-command-r-v01](../../catalogo/cohere/c4ai-command-r-v01/README.md) — Texto e código
 
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

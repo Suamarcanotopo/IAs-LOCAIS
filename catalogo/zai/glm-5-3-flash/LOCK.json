@@ -1,0 +1,98 @@
+{
+  "id": "AI-zai-glm-5-3-flash",
+  "name": "GLM-5.3-Flash",
+  "vendor": "zai",
+  "slug": "glm-5-3-flash",
+  "category": "Texto e visão",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-zai-glm-5-3-flash",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+    "artifact_revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-zai-glm-5-3-flash-1",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+      "checked_at": "2026-12-06",
+      "revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-zai-glm-5-3-flash-2",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/tree/46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+      "checked_at": "2026-12-06",
+      "revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-zai-glm-5-3-flash-3",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash/blob/46a050bec13002ad29ee795c16e61cf4fa3c4a9c/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-zai-glm-5-3-flash",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (GLM-5.3-Flash; Introduction; Serve GLM-5.3-Flash Locally; Note; Footnotes; Citation). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-zai-glm-5-3-flash-1",
+      "SRC-AI-zai-glm-5-3-flash-2",
+      "SRC-AI-zai-glm-5-3-flash-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-zai-glm-5-3-flash",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 62 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-zai-glm-5-3-flash-1",
+      "SRC-AI-zai-glm-5-3-flash-2",
+      "SRC-AI-zai-glm-5-3-flash-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-zai-glm-5-3-flash",
+    "lock": "DOCUMENTADO",
+    "description": "Interpretação multimodal; família GLM, CogVideo.",
+    "source_ids": [
+      "SRC-AI-zai-glm-5-3-flash-1",
+      "SRC-AI-zai-glm-5-3-flash-2",
+      "SRC-AI-zai-glm-5-3-flash-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-zai-glm-5-3-flash",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: mit. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-zai-glm-5-3-flash-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-zai-glm-5-3-flash",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-zai-glm-5-3-flash",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-zai-glm-5-3-flash",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-zai-org"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

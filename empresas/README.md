@@ -116,3 +116,6 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 | [OBLITERATUS](https://huggingface.co/OBLITERATUS) | COMUNIDADE | Derivados; não fonte empresarial oficial. |
 
 [Índice JSON](INDEX.json) · [Catálogo](../README.md)
+
+## Fichas de modelos
+O catálogo contém 147 fichas (64 novas). Cada ficha tem origem, finalidade, revisão do Hub quando disponível, requisitos preliminares e plano de teste. [Catálogo](../README.md). 355 links são amostra; nem todos têm ficha individual.

@@ -1,0 +1,98 @@
+{
+  "id": "AI-upstage-solar-open-100b",
+  "name": "Solar-Open-100B",
+  "vendor": "upstage",
+  "slug": "solar-open-100b",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-upstage-solar-open-100b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/upstage/Solar-Open-100B",
+    "artifact_revision": "1f591439b14055004d1a5d1a975608953a022fea",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-upstage-solar-open-100b-1",
+      "url": "https://huggingface.co/upstage/Solar-Open-100B",
+      "checked_at": "2026-12-06",
+      "revision": "1f591439b14055004d1a5d1a975608953a022fea",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-upstage-solar-open-100b-2",
+      "url": "https://huggingface.co/upstage/Solar-Open-100B/tree/1f591439b14055004d1a5d1a975608953a022fea",
+      "checked_at": "2026-12-06",
+      "revision": "1f591439b14055004d1a5d1a975608953a022fea",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-upstage-solar-open-100b-3",
+      "url": "https://huggingface.co/upstage/Solar-Open-100B/blob/1f591439b14055004d1a5d1a975608953a022fea/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "1f591439b14055004d1a5d1a975608953a022fea",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-upstage-solar-open-100b",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (**Solar Open**; Highlights; Model Overview; License; Performance; Korean Benchmarks; English Benchmarks). Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-upstage-solar-open-100b-1",
+      "SRC-AI-upstage-solar-open-100b-2",
+      "SRC-AI-upstage-solar-open-100b-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-upstage-solar-open-100b",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 42 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-upstage-solar-open-100b-1",
+      "SRC-AI-upstage-solar-open-100b-2",
+      "SRC-AI-upstage-solar-open-100b-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-upstage-solar-open-100b",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família Solar.",
+    "source_ids": [
+      "SRC-AI-upstage-solar-open-100b-1",
+      "SRC-AI-upstage-solar-open-100b-2",
+      "SRC-AI-upstage-solar-open-100b-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-upstage-solar-open-100b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: other. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-upstage-solar-open-100b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-upstage-solar-open-100b",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-upstage-solar-open-100b",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-upstage-solar-open-100b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-upstage"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

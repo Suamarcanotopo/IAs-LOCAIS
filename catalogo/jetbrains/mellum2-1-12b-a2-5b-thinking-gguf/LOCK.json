@@ -1,0 +1,98 @@
+{
+  "id": "AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+  "name": "Mellum2.1-12B-A2.5B-Thinking-GGUF",
+  "vendor": "jetbrains",
+  "slug": "mellum2-1-12b-a2-5b-thinking-gguf",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF",
+    "artifact_revision": "42f68c5f53975b7b88bd6dca61161ae88dc3c149",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-1",
+      "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF",
+      "checked_at": "2026-12-06",
+      "revision": "42f68c5f53975b7b88bd6dca61161ae88dc3c149",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-2",
+      "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF/tree/42f68c5f53975b7b88bd6dca61161ae88dc3c149",
+      "checked_at": "2026-12-06",
+      "revision": "42f68c5f53975b7b88bd6dca61161ae88dc3c149",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-3",
+      "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF/blob/42f68c5f53975b7b88bd6dca61161ae88dc3c149/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "42f68c5f53975b7b88bd6dca61161ae88dc3c149",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Mellum2.1 Thinking — GGUF; Available quantizations; Download; Run with llama.cpp; Pull and serve in one step (downloads the GGUF automatically; the suffix picks the quantization; Or chat in the terminal; Speculative decoding with the MTP head). Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-1",
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-2",
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: gguf. Formatos: gguf; 11 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-1",
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-2",
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família Mellum.",
+    "source_ids": [
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-1",
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-2",
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-jetbrains"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

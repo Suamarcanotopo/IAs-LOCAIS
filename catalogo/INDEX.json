@@ -20,6 +20,15 @@
       "url": "https://huggingface.co/Qwen/Qwen-Image-Edit"
     },
     {
+      "id": "AI-alibaba-qwen3-4b-instruct-2507",
+      "path": "catalogo/alibaba/qwen3-4b-instruct-2507",
+      "name": "Qwen3-4B-Instruct-2507",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+    },
+    {
       "id": "AI-alibaba-qwen3-8-27b",
       "path": "catalogo/alibaba/qwen3-8-27b",
       "name": "Qwen3.8 27B",
@@ -92,6 +101,15 @@
       "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
     },
     {
+      "id": "AI-amazon-chronos-2",
+      "path": "catalogo/amazon/chronos-2",
+      "name": "chronos-2",
+      "category": "Ciência e dados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/amazon/chronos-2"
+    },
+    {
       "id": "AI-amazon-ergo",
       "path": "catalogo/amazon/ergo",
       "name": "Amazon Ergo",
@@ -99,6 +117,15 @@
       "tier": "Servidor / cluster",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "id": "AI-amd-minimax-m3-1-flash-quark-mxfp4",
+      "path": "catalogo/amd/minimax-m3-1-flash-quark-mxfp4",
+      "name": "MiniMax-M3.1-Flash-Quark-MXFP4",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/amd/MiniMax-M3.1-Flash-Quark-MXFP4"
     },
     {
       "id": "AI-anthropic-claude",
@@ -119,6 +146,24 @@
       "url": "https://huggingface.co/apple/DepthPro2"
     },
     {
+      "id": "AI-apple-dfn5b-clip-vit-h-14-378",
+      "path": "catalogo/apple/dfn5b-clip-vit-h-14-378",
+      "name": "DFN5B-CLIP-ViT-H-14-378",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/apple/DFN5B-CLIP-ViT-H-14-378"
+    },
+    {
+      "id": "AI-arcee-ai-supernova-medius-gguf",
+      "path": "catalogo/arcee-ai/supernova-medius-gguf",
+      "name": "SuperNova-Medius-GGUF",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/arcee-ai/SuperNova-Medius-GGUF"
+    },
+    {
       "id": "AI-baai-bge-m3",
       "path": "catalogo/baai/bge-m3",
       "name": "BGE-M3",
@@ -135,6 +180,15 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3"
+    },
+    {
+      "id": "AI-baidu-unlimited-ocr",
+      "path": "catalogo/baidu/unlimited-ocr",
+      "name": "Unlimited-OCR",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/baidu/Unlimited-OCR"
     },
     {
       "id": "AI-baidu-unlimited-svg",
@@ -173,6 +227,60 @@
       "url": "https://huggingface.co/briaai/RMBG-2.0"
     },
     {
+      "id": "AI-bytedance-latentsync-1-6",
+      "path": "catalogo/bytedance/latentsync-1-6",
+      "name": "LatentSync-1.6",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ByteDance/LatentSync-1.6"
+    },
+    {
+      "id": "AI-bytedance-lvface",
+      "path": "catalogo/bytedance/lvface",
+      "name": "LVFace",
+      "category": "Profundidade e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/bytedance-research/LVFace"
+    },
+    {
+      "id": "AI-bytedance-ui-tars-1-5-7b",
+      "path": "catalogo/bytedance/ui-tars-1-5-7b",
+      "name": "UI-TARS-1.5-7B",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B"
+    },
+    {
+      "id": "AI-cerebras-qwen3-coder-reap-25b-a3b",
+      "path": "catalogo/cerebras/qwen3-coder-reap-25b-a3b",
+      "name": "Qwen3-Coder-REAP-25B-A3B",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/cerebras/Qwen3-Coder-REAP-25B-A3B"
+    },
+    {
+      "id": "AI-cloudflare-clef",
+      "path": "catalogo/cloudflare/clef",
+      "name": "clef",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Cloudflare/clef"
+    },
+    {
+      "id": "AI-cohere-c4ai-command-r-v01",
+      "path": "catalogo/cohere/c4ai-command-r-v01",
+      "name": "c4ai-command-r-v01",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/CohereLabs/c4ai-command-r-v01"
+    },
+    {
       "id": "AI-comfy-org-comfyui",
       "path": "catalogo/comfy-org/comfyui",
       "name": "ComfyUI",
@@ -180,6 +288,24 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/Comfy-Org/ComfyUI"
+    },
+    {
+      "id": "AI-comfy-org-minimax-h3",
+      "path": "catalogo/comfy-org/minimax-h3",
+      "name": "MiniMax-H3",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3"
+    },
+    {
+      "id": "AI-deepseek-deepseek-v3-2",
+      "path": "catalogo/deepseek/deepseek-v3-2",
+      "name": "DeepSeek-V3.2",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2"
     },
     {
       "id": "AI-deepseek-r1-distill-qwen-7b",
@@ -245,6 +371,24 @@
       "url": "https://huggingface.co/google/gemma-4-E4B-it"
     },
     {
+      "id": "AI-google-language-perceiver",
+      "path": "catalogo/google/language-perceiver",
+      "name": "language-perceiver",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/deepmind/language-perceiver"
+    },
+    {
+      "id": "AI-google-vit-base-patch16-224",
+      "path": "catalogo/google/vit-base-patch16-224",
+      "name": "vit-base-patch16-224",
+      "category": "Profundidade e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/google/vit-base-patch16-224"
+    },
+    {
       "id": "AI-hexgrad-kokoro-82m",
       "path": "catalogo/hexgrad/kokoro-82m",
       "name": "Kokoro 82M",
@@ -254,6 +398,15 @@
       "url": "https://huggingface.co/hexgrad/Kokoro-82M"
     },
     {
+      "id": "AI-hidream-ai-hidream-o1-image",
+      "path": "catalogo/hidream-ai/hidream-o1-image",
+      "name": "HiDream-O1-Image",
+      "category": "Edição de imagens",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/HiDream-ai/HiDream-O1-Image"
+    },
+    {
       "id": "AI-higurashi-ai-haru-4b",
       "path": "catalogo/higurashi-ai/haru-4b",
       "name": "Haru 4B",
@@ -261,6 +414,24 @@
       "tier": "PC avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/higurashi-ai/Haru-4B"
+    },
+    {
+      "id": "AI-huawei-noah-tinybert-general-4l-312d",
+      "path": "catalogo/huawei-noah/tinybert-general-4l-312d",
+      "name": "TinyBERT_General_4L_312D",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/huawei-noah/TinyBERT_General_4L_312D"
+    },
+    {
+      "id": "AI-huggingface-autoformer-tourism-monthly",
+      "path": "catalogo/huggingface/autoformer-tourism-monthly",
+      "name": "autoformer-tourism-monthly",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/huggingface/autoformer-tourism-monthly"
     },
     {
       "id": "AI-huggingface-smollm3-3b",
@@ -281,6 +452,33 @@
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
     },
     {
+      "id": "AI-ibm-granite-embedding-small-english-r2",
+      "path": "catalogo/ibm/granite-embedding-small-english-r2",
+      "name": "granite-embedding-small-english-r2",
+      "category": "Embeddings e RAG",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ibm-granite/granite-embedding-small-english-r2"
+    },
+    {
+      "id": "AI-ibm-molformer-xl-both-10pct",
+      "path": "catalogo/ibm/molformer-xl-both-10pct",
+      "name": "MoLFormer-XL-both-10pct",
+      "category": "Embeddings e RAG",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct"
+    },
+    {
+      "id": "AI-ideogram-ai-ideogram-4-fp8",
+      "path": "catalogo/ideogram-ai/ideogram-4-fp8",
+      "name": "ideogram-4-fp8",
+      "category": "Imagem",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ideogram-ai/ideogram-4-fp8"
+    },
+    {
       "id": "AI-inclusionai-ming-image-0-2-design",
       "path": "catalogo/inclusionai/ming-image-0-2-design",
       "name": "Ming Image 0.2 Design",
@@ -288,6 +486,24 @@
       "tier": "PC avançado / servidor — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+    },
+    {
+      "id": "AI-intel-gemma-4-e4b-it-int8-ov",
+      "path": "catalogo/intel/gemma-4-e4b-it-int8-ov",
+      "name": "gemma-4-E4B-it-int8-ov",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/OpenVINO/gemma-4-E4B-it-int8-ov"
+    },
+    {
+      "id": "AI-intel-qwen3-8-flash-next-w4a16-autoround",
+      "path": "catalogo/intel/qwen3-8-flash-next-w4a16-autoround",
+      "name": "Qwen3.8-Flash-Next-W4A16-AutoRound",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Intel/Qwen3.8-Flash-Next-W4A16-AutoRound"
     },
     {
       "id": "AI-inworld-voice-isolator",
@@ -299,6 +515,24 @@
       "url": "https://huggingface.co/inworld/voice-isolator"
     },
     {
+      "id": "AI-jetbrains-mellum2-1-12b-a2-5b-thinking-gguf",
+      "path": "catalogo/jetbrains/mellum2-1-12b-a2-5b-thinking-gguf",
+      "name": "Mellum2.1-12B-A2.5B-Thinking-GGUF",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF"
+    },
+    {
+      "id": "AI-jinaai-jina-embeddings-v3",
+      "path": "catalogo/jinaai/jina-embeddings-v3",
+      "name": "jina-embeddings-v3",
+      "category": "Embeddings e RAG",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v3"
+    },
+    {
       "id": "AI-kandinskylab-kandinsky-imagesr-2-0",
       "path": "catalogo/kandinskylab/kandinsky-imagesr-2-0",
       "name": "Kandinsky ImageSR 2.0",
@@ -306,6 +540,33 @@
       "tier": "PC avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+    },
+    {
+      "id": "AI-kuaishou-kolors-diffusers",
+      "path": "catalogo/kuaishou/kolors-diffusers",
+      "name": "Kolors-diffusers",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Kwai-Kolors/Kolors-diffusers"
+    },
+    {
+      "id": "AI-kuaishou-liveportrait",
+      "path": "catalogo/kuaishou/liveportrait",
+      "name": "LivePortrait",
+      "category": "Vídeo",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/KlingTeam/LivePortrait"
+    },
+    {
+      "id": "AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+      "path": "catalogo/lgai-exaone/exaone-3-5-7-8b-instruct",
+      "name": "EXAONE-3.5-7.8B-Instruct",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct"
     },
     {
       "id": "AI-lightricks-ltx-2-5",
@@ -344,6 +605,33 @@
       "url": "https://huggingface.co/llamaindex/OCRia-nano-1"
     },
     {
+      "id": "AI-lmarena-ai-p2l-7b-grk-02222025",
+      "path": "catalogo/lmarena-ai/p2l-7b-grk-02222025",
+      "name": "p2l-7b-grk-02222025",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/lmarena-ai/p2l-7b-grk-02222025"
+    },
+    {
+      "id": "AI-meta-contriever",
+      "path": "catalogo/meta/contriever",
+      "name": "contriever",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/facebook/contriever"
+    },
+    {
+      "id": "AI-meta-llama-3-1-8b-instruct",
+      "path": "catalogo/meta/llama-3-1-8b-instruct",
+      "name": "Llama-3.1-8B-Instruct",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+    },
+    {
       "id": "AI-meta-llama-3-2-3b-instruct",
       "path": "catalogo/meta/llama-3-2-3b-instruct",
       "name": "Llama 3.2 3B Instruct",
@@ -360,6 +648,15 @@
       "tier": "Servidor / cluster",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4"
+    },
+    {
+      "id": "AI-meta-muse-spark-open-816b-a42b",
+      "path": "catalogo/meta/muse-spark-open-816b-a42b",
+      "name": "Muse-Spark-Open-816B-A42B",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
     },
     {
       "id": "AI-meta-musicgen-small",
@@ -387,6 +684,15 @@
       "tier": "PC avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/facebook/sam3"
+    },
+    {
+      "id": "AI-microsoft-florence-2-base",
+      "path": "catalogo/microsoft/florence-2-base",
+      "name": "Florence-2-base",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/microsoft/Florence-2-base"
     },
     {
       "id": "AI-microsoft-omniparser-v2",
@@ -425,6 +731,15 @@
       "url": "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
     },
     {
+      "id": "AI-minimaxai-minimax-h3",
+      "path": "catalogo/minimaxai/minimax-h3",
+      "name": "MiniMax-H3",
+      "category": "Vídeo",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+    },
+    {
       "id": "AI-mistral-ministral-3-3b-instruct",
       "path": "catalogo/mistral/ministral-3-3b-instruct",
       "name": "Ministral 3 3B Instruct",
@@ -434,6 +749,15 @@
       "url": "https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512"
     },
     {
+      "id": "AI-mistral-mistral-7b-instruct-v0-3",
+      "path": "catalogo/mistral/mistral-7b-instruct-v0-3",
+      "name": "Mistral-7B-Instruct-v0.3",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3"
+    },
+    {
       "id": "AI-mistral-multimodal-embed-1b",
       "path": "catalogo/mistral/multimodal-embed-1b",
       "name": "Mistral Multimodal Embed 1B",
@@ -441,6 +765,15 @@
       "tier": "PC pessoal / avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+    },
+    {
+      "id": "AI-moondream-moondream3-preview",
+      "path": "catalogo/moondream/moondream3-preview",
+      "name": "moondream3-preview",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/moondream/moondream3-preview"
     },
     {
       "id": "AI-moonshotai-kimi-k3",
@@ -470,6 +803,24 @@
       "url": "https://huggingface.co/nari-labs/Dia-1.6B"
     },
     {
+      "id": "AI-nari-labs-qwen3-8-27b-nariq-gguf",
+      "path": "catalogo/nari-labs/qwen3-8-27b-nariq-gguf",
+      "name": "Qwen3.8-27B-NariQ-GGUF",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"
+    },
+    {
+      "id": "AI-netflix-void-model",
+      "path": "catalogo/netflix/void-model",
+      "name": "void-model",
+      "category": "Vídeo",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/netflix/void-model"
+    },
+    {
       "id": "AI-nomic-ai-nomic-embed-text-v1-5",
       "path": "catalogo/nomic-ai/nomic-embed-text-v1-5",
       "name": "Nomic Embed Text v1.5",
@@ -477,6 +828,15 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5"
+    },
+    {
+      "id": "AI-nousresearch-hermes-3-llama-3-1-8b",
+      "path": "catalogo/nousresearch/hermes-3-llama-3-1-8b",
+      "name": "Hermes-3-Llama-3.1-8B",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B"
     },
     {
       "id": "AI-nvidia-nemotron-labs-image-30b-a3b",
@@ -488,6 +848,15 @@
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
     },
     {
+      "id": "AI-nvidia-qwen3-6-35b-a3b-nvfp4",
+      "path": "catalogo/nvidia/qwen3-6-35b-a3b-nvfp4",
+      "name": "Qwen3.6-35B-A3B-NVFP4",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4"
+    },
+    {
       "id": "AI-ollama-ollama",
       "path": "catalogo/ollama/ollama",
       "name": "Ollama",
@@ -495,6 +864,15 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "id": "AI-openai-clip-vit-base-patch32",
+      "path": "catalogo/openai/clip-vit-base-patch32",
+      "name": "clip-vit-base-patch32",
+      "category": "Profundidade e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/openai/clip-vit-base-patch32"
     },
     {
       "id": "AI-openai-gpt-oss-120b",
@@ -542,6 +920,15 @@
       "url": "https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF"
     },
     {
+      "id": "AI-orcarouter-qwen3-8-flash-next-uncensored-gguf",
+      "path": "catalogo/orcarouter/qwen3-8-flash-next-uncensored-gguf",
+      "name": "Qwen3.8-Flash-Next-Uncensored-GGUF",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF"
+    },
+    {
       "id": "AI-paddlepaddle-paddleocr",
       "path": "catalogo/paddlepaddle/paddleocr",
       "name": "PaddleOCR",
@@ -551,6 +938,15 @@
       "url": "https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md"
     },
     {
+      "id": "AI-paddlepaddle-pp-ocrv5-server-det",
+      "path": "catalogo/paddlepaddle/pp-ocrv5-server-det",
+      "name": "PP-OCRv5_server_det",
+      "category": "OCR e documentos",
+      "tier": "Referência — pesos não constatados",
+      "status": "REFERENCIA_SEM_PESOS",
+      "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_server_det"
+    },
+    {
       "id": "AI-patientx-comfyui-zluda",
       "path": "catalogo/patientx/comfyui-zluda",
       "name": "ComfyUI-Zluda (fork comunitário)",
@@ -558,6 +954,24 @@
       "tier": "AMD / Windows — experimental",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://github.com/patientx/ComfyUI-Zluda"
+    },
+    {
+      "id": "AI-perplexity-ai-pplx-embed-v1-0-6b",
+      "path": "catalogo/perplexity-ai/pplx-embed-v1-0-6b",
+      "name": "pplx-embed-v1-0.6b",
+      "category": "Embeddings e RAG",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b"
+    },
+    {
+      "id": "AI-poolside-laguna-xs-2",
+      "path": "catalogo/poolside/laguna-xs-2",
+      "name": "Laguna-XS.2",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/poolside/Laguna-XS.2"
     },
     {
       "id": "AI-prism-ml-ternary-bonsai-2-5-27b-gguf",
@@ -578,6 +992,15 @@
       "url": "https://huggingface.co/pyannote/speaker-diarization-3.1"
     },
     {
+      "id": "AI-qualcomm-whisper-tiny-en",
+      "path": "catalogo/qualcomm/whisper-tiny-en",
+      "name": "Whisper-Tiny-En",
+      "category": "Ferramentas",
+      "tier": "Referência — pesos não constatados",
+      "status": "REFERENCIA_SEM_PESOS",
+      "url": "https://huggingface.co/qualcomm/Whisper-Tiny-En"
+    },
+    {
       "id": "AI-resembleai-chatterbox",
       "path": "catalogo/resembleai/chatterbox",
       "name": "Chatterbox",
@@ -585,6 +1008,33 @@
       "tier": "PC pessoal / avançado — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/ResembleAI/chatterbox"
+    },
+    {
+      "id": "AI-runwayml-praxis-1-droid",
+      "path": "catalogo/runwayml/praxis-1-droid",
+      "name": "praxis-1-droid",
+      "category": "Ciência e dados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/runwayml/praxis-1-droid"
+    },
+    {
+      "id": "AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+      "path": "catalogo/sakanaai/tinyswallow-1-5b-instruct-gguf",
+      "name": "TinySwallow-1.5B-Instruct-GGUF",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-GGUF"
+    },
+    {
+      "id": "AI-salesforce-blip-image-captioning-base",
+      "path": "catalogo/salesforce/blip-image-captioning-base",
+      "name": "blip-image-captioning-base",
+      "category": "OCR e documentos",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Salesforce/blip-image-captioning-base"
     },
     {
       "id": "AI-sand-ai-davinci-magihuman",
@@ -650,6 +1100,33 @@
       "url": "https://github.com/SandAI-org/MagiCompiler"
     },
     {
+      "id": "AI-sap-sap-rpt-1-oss",
+      "path": "catalogo/sap/sap-rpt-1-oss",
+      "name": "sap-rpt-1-oss",
+      "category": "Ciência e dados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/SAP/sap-rpt-1-oss"
+    },
+    {
+      "id": "AI-sarvamai-sarvam-translate",
+      "path": "catalogo/sarvamai/sarvam-translate",
+      "name": "sarvam-translate",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/sarvamai/sarvam-translate"
+    },
+    {
+      "id": "AI-sesame-csm-1b",
+      "path": "catalogo/sesame/csm-1b",
+      "name": "csm-1b",
+      "category": "Voz",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/sesame/csm-1b"
+    },
+    {
       "id": "AI-stabilityai-sdxl-base-1-0",
       "path": "catalogo/stabilityai/sdxl-base-1-0",
       "name": "Stable Diffusion XL Base 1.0",
@@ -686,6 +1163,24 @@
       "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium"
     },
     {
+      "id": "AI-stepfun-ai-step-3-5-flash",
+      "path": "catalogo/stepfun-ai/step-3-5-flash",
+      "name": "Step-3.5-Flash",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/stepfun-ai/Step-3.5-Flash"
+    },
+    {
+      "id": "AI-suno-bark-small",
+      "path": "catalogo/suno/bark-small",
+      "name": "bark-small",
+      "category": "Voz",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/suno/bark-small"
+    },
+    {
       "id": "AI-systran-faster-whisper-large-v3",
       "path": "catalogo/systran/faster-whisper-large-v3",
       "name": "Faster Whisper Large V3",
@@ -713,6 +1208,15 @@
       "url": "https://huggingface.co/tencent/HunyuanVideo-1.5"
     },
     {
+      "id": "AI-tencent-hy-mt2-7b-gguf",
+      "path": "catalogo/tencent/hy-mt2-7b-gguf",
+      "name": "Hy-MT2-7B-GGUF",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/tencent/Hy-MT2-7B-GGUF"
+    },
+    {
       "id": "AI-thinkingmachines-inkling-2-mini",
       "path": "catalogo/thinkingmachines/inkling-2-mini",
       "name": "Inkling-2 Mini",
@@ -720,6 +1224,33 @@
       "tier": "PC avançado / servidor — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+    },
+    {
+      "id": "AI-upstage-solar-open-100b",
+      "path": "catalogo/upstage/solar-open-100b",
+      "name": "Solar-Open-100B",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/upstage/Solar-Open-100B"
+    },
+    {
+      "id": "AI-viggle-viggle-animate",
+      "path": "catalogo/viggle/viggle-animate",
+      "name": "Viggle-Animate",
+      "category": "Vídeo",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Viggle/Viggle-Animate"
+    },
+    {
+      "id": "AI-viggle-viggle-remake",
+      "path": "catalogo/viggle/viggle-remake",
+      "name": "Viggle-Remake",
+      "category": "Vídeo",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Viggle/Viggle-Remake"
     },
     {
       "id": "AI-vosen-zluda",
@@ -740,6 +1271,33 @@
       "url": "https://github.com/Wan-Video/Wan2.2"
     },
     {
+      "id": "AI-wan-wan2-1-t2v-1-3b-diffusers",
+      "path": "catalogo/wan/wan2-1-t2v-1-3b-diffusers",
+      "name": "Wan2.1-T2V-1.3B-Diffusers",
+      "category": "Vídeo",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers"
+    },
+    {
+      "id": "AI-xai-org-grok-2",
+      "path": "catalogo/xai-org/grok-2",
+      "name": "grok-2",
+      "category": "Pesquisa e modelos especializados",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/xai-org/grok-2"
+    },
+    {
+      "id": "AI-xiaomimimo-mimo-v2-6-flash-rl",
+      "path": "catalogo/xiaomimimo/mimo-v2-6-flash-rl",
+      "name": "MiMo-V2.6-Flash-RL",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
+    },
+    {
       "id": "AI-zai-cogvideox-5b",
       "path": "catalogo/zai/cogvideox-5b",
       "name": "CogVideoX 5B",
@@ -747,6 +1305,24 @@
       "tier": "PC avançado / servidor — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/zai-org/CogVideoX-5b"
+    },
+    {
+      "id": "AI-zai-glm-5-3-flash",
+      "path": "catalogo/zai/glm-5-3-flash",
+      "name": "GLM-5.3-Flash",
+      "category": "Texto e visão",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+    },
+    {
+      "id": "AI-zyphra-zonos3-mini",
+      "path": "catalogo/zyphra/zonos3-mini",
+      "name": "ZONOS3-Mini",
+      "category": "Voz",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Mini"
     }
   ]
 }

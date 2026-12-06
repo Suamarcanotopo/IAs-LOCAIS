@@ -1,0 +1,98 @@
+{
+  "id": "AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+  "name": "TinySwallow-1.5B-Instruct-GGUF",
+  "vendor": "sakanaai",
+  "slug": "tinyswallow-1-5b-instruct-gguf",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-GGUF",
+    "artifact_revision": "38c003aaf8be9d17af11dece1fbabeb873c567fa",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-1",
+      "url": "https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-GGUF",
+      "checked_at": "2026-12-06",
+      "revision": "38c003aaf8be9d17af11dece1fbabeb873c567fa",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-2",
+      "url": "https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-GGUF/tree/38c003aaf8be9d17af11dece1fbabeb873c567fa",
+      "checked_at": "2026-12-06",
+      "revision": "38c003aaf8be9d17af11dece1fbabeb873c567fa",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-3",
+      "url": "https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-GGUF/blob/38c003aaf8be9d17af11dece1fbabeb873c567fa/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "38c003aaf8be9d17af11dece1fbabeb873c567fa",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (TinySwallow-1.5B-Instruct-GGUF; Usage; Model Details; Uses; Acknowledgement; Authors; License). Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-1",
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-2",
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: gguf; 2 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-1",
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-2",
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família TinySwallow.",
+    "source_ids": [
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-1",
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-2",
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-sakanaai-tinyswallow-1-5b-instruct-gguf-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sakanaai-tinyswallow-1-5b-instruct-gguf",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-sakanaai"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

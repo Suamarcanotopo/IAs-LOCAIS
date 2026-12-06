@@ -1,0 +1,98 @@
+{
+  "id": "AI-suno-bark-small",
+  "name": "bark-small",
+  "vendor": "suno",
+  "slug": "bark-small",
+  "category": "Voz",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-suno-bark-small",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/suno/bark-small",
+    "artifact_revision": "1dbd7a128513b8ae4a4e2130fed57b7ac9da5bcd",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-suno-bark-small-1",
+      "url": "https://huggingface.co/suno/bark-small",
+      "checked_at": "2026-12-06",
+      "revision": "1dbd7a128513b8ae4a4e2130fed57b7ac9da5bcd",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-suno-bark-small-2",
+      "url": "https://huggingface.co/suno/bark-small/tree/1dbd7a128513b8ae4a4e2130fed57b7ac9da5bcd",
+      "checked_at": "2026-12-06",
+      "revision": "1dbd7a128513b8ae4a4e2130fed57b7ac9da5bcd",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-suno-bark-small-3",
+      "url": "https://huggingface.co/suno/bark-small/blob/1dbd7a128513b8ae4a4e2130fed57b7ac9da5bcd/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "1dbd7a128513b8ae4a4e2130fed57b7ac9da5bcd",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-suno-bark-small",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Bark; Example; 🤗 Transformers Usage; Optimization tips; Get significant speed-ups:; Reduce memory footprint:; Suno Usage). Usar frase sintética ou voz autorizada; medir inteligibilidade, duração e memória.",
+    "source_ids": [
+      "SRC-AI-suno-bark-small-1",
+      "SRC-AI-suno-bark-small-2",
+      "SRC-AI-suno-bark-small-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-suno-bark-small",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: bin; 1 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-suno-bark-small-1",
+      "SRC-AI-suno-bark-small-2",
+      "SRC-AI-suno-bark-small-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-suno-bark-small",
+    "lock": "DOCUMENTADO",
+    "description": "Síntese vocal; família Bark.",
+    "source_ids": [
+      "SRC-AI-suno-bark-small-1",
+      "SRC-AI-suno-bark-small-2",
+      "SRC-AI-suno-bark-small-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-suno-bark-small",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: mit. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-suno-bark-small-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-suno-bark-small",
+    "lock": "NOT_RUN",
+    "planned": "Usar frase sintética ou voz autorizada; medir inteligibilidade, duração e memória."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-suno-bark-small",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-suno-bark-small",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-suno"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "AI-perplexity-ai-pplx-embed-v1-0-6b",
+  "name": "pplx-embed-v1-0.6b",
+  "vendor": "perplexity-ai",
+  "slug": "pplx-embed-v1-0-6b",
+  "category": "Embeddings e RAG",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-perplexity-ai-pplx-embed-v1-0-6b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b",
+    "artifact_revision": "2c4d510dd4a732063c31a0f70193e35067b51fd8",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-1",
+      "url": "https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b",
+      "checked_at": "2026-12-06",
+      "revision": "2c4d510dd4a732063c31a0f70193e35067b51fd8",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-2",
+      "url": "https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b/tree/2c4d510dd4a732063c31a0f70193e35067b51fd8",
+      "checked_at": "2026-12-06",
+      "revision": "2c4d510dd4a732063c31a0f70193e35067b51fd8",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-3",
+      "url": "https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b/blob/2c4d510dd4a732063c31a0f70193e35067b51fd8/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "2c4d510dd4a732063c31a0f70193e35067b51fd8",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-perplexity-ai-pplx-embed-v1-0-6b",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Models; Usage; Run inference; ONNX produces both int8 and binary precision embeddings:; Technical Details). Comparar pares relevantes/irrelevantes, latência e consumo.",
+    "source_ids": [
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-1",
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-2",
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-perplexity-ai-pplx-embed-v1-0-6b",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: sentence-transformers. Formatos: onnx, safetensors; 4 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-1",
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-2",
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-perplexity-ai-pplx-embed-v1-0-6b",
+    "lock": "DOCUMENTADO",
+    "description": "Extração de representações; família pplx.",
+    "source_ids": [
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-1",
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-2",
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-perplexity-ai-pplx-embed-v1-0-6b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: mit. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-perplexity-ai-pplx-embed-v1-0-6b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-perplexity-ai-pplx-embed-v1-0-6b",
+    "lock": "NOT_RUN",
+    "planned": "Comparar pares relevantes/irrelevantes, latência e consumo."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-perplexity-ai-pplx-embed-v1-0-6b",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-perplexity-ai-pplx-embed-v1-0-6b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-perplexity-ai"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

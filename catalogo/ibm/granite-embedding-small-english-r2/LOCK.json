@@ -1,0 +1,98 @@
+{
+  "id": "AI-ibm-granite-embedding-small-english-r2",
+  "name": "granite-embedding-small-english-r2",
+  "vendor": "ibm",
+  "slug": "granite-embedding-small-english-r2",
+  "category": "Embeddings e RAG",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-ibm-granite-embedding-small-english-r2",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/ibm-granite/granite-embedding-small-english-r2",
+    "artifact_revision": "2ab6fa8ea2d674564defd37171ae19079b864b33",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-ibm-granite-embedding-small-english-r2-1",
+      "url": "https://huggingface.co/ibm-granite/granite-embedding-small-english-r2",
+      "checked_at": "2026-12-06",
+      "revision": "2ab6fa8ea2d674564defd37171ae19079b864b33",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-ibm-granite-embedding-small-english-r2-2",
+      "url": "https://huggingface.co/ibm-granite/granite-embedding-small-english-r2/tree/2ab6fa8ea2d674564defd37171ae19079b864b33",
+      "checked_at": "2026-12-06",
+      "revision": "2ab6fa8ea2d674564defd37171ae19079b864b33",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-ibm-granite-embedding-small-english-r2-3",
+      "url": "https://huggingface.co/ibm-granite/granite-embedding-small-english-r2/blob/2ab6fa8ea2d674564defd37171ae19079b864b33/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "2ab6fa8ea2d674564defd37171ae19079b864b33",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-ibm-granite-embedding-small-english-r2",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Granite-Embedding-Small-English-R2; Model Details; Usage; Load the Sentence Transformer model; encode queries and passages. The model produces unnormalized vectors. If your task requires nor; calculate cosine similarity; Load the model and tokenizer). Comparar pares relevantes/irrelevantes, latência e consumo.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-embedding-small-english-r2-1",
+      "SRC-AI-ibm-granite-embedding-small-english-r2-2",
+      "SRC-AI-ibm-granite-embedding-small-english-r2-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-ibm-granite-embedding-small-english-r2",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: sentence-transformers. Formatos: bin, safetensors; 2 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-embedding-small-english-r2-1",
+      "SRC-AI-ibm-granite-embedding-small-english-r2-2",
+      "SRC-AI-ibm-granite-embedding-small-english-r2-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-ibm-granite-embedding-small-english-r2",
+    "lock": "DOCUMENTADO",
+    "description": "Extração de representações; família Granite.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-embedding-small-english-r2-1",
+      "SRC-AI-ibm-granite-embedding-small-english-r2-2",
+      "SRC-AI-ibm-granite-embedding-small-english-r2-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-ibm-granite-embedding-small-english-r2",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-embedding-small-english-r2-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-ibm-granite-embedding-small-english-r2",
+    "lock": "NOT_RUN",
+    "planned": "Comparar pares relevantes/irrelevantes, latência e consumo."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-ibm-granite-embedding-small-english-r2",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-ibm-granite-embedding-small-english-r2",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-ibm-granite"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -28,3 +28,6 @@ Baseline 41dad72042c493fd6d0ed6e8b5aca2d14fc5b6c8. 8 fichas novas (3 Qwen/deriva
 
 ## R5.1 — 2026-12-06 — diretório de publicadores
 Baseline 9e37207f8470eb0c2cbcad77c15d2e94bbbee70f. 78 perfis corporativos/declarados consultados: 47 com selo HF, 2 corroborados por fonte primária, 29 pendentes; 13 perfis separados por não serem fontes corporativas confirmadas. 11.507 registros somados no Hub, não modelos únicos nem instalações; 355 links representativos. 83 fichas e IDs anteriores preservados; expansão individual em lote seguinte. Somente evidência pública de perfis; sem publicar associação pessoal de seguimento. Nenhuma instalação, auditoria independente ou licença integral comprovada. CI pendente. Rollback por revert.
+
+## R5.2 — 2026-12-06
+Base d2d3ddbfc37161208e165274f29e079d62234b0e. 64 fichas adicionadas (147 total); 77 metadados consultados, 64 cards recuperados com títulos de seções, 13 não recuperados; 13 duplicatas/entradas já existentes não recriadas. Revisões do Hub fixadas nas novas fichas, sem checksum de pesos. 78 READMEs de publicadores vinculados ao catálogo. 355 links representativos, expansão individual incompleta. Não instalar nem promover. Teste JS de unicidade/referência, contraprova de duplicação e ID órfão; CI e revisão independente pendentes. Rollback por revert.

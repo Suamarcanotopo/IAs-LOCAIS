@@ -1,0 +1,98 @@
+{
+  "id": "AI-ibm-molformer-xl-both-10pct",
+  "name": "MoLFormer-XL-both-10pct",
+  "vendor": "ibm",
+  "slug": "molformer-xl-both-10pct",
+  "category": "Embeddings e RAG",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-ibm-molformer-xl-both-10pct",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct",
+    "artifact_revision": "361063d0ad524ef77cf39b08469f6be770dc550f",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-ibm-molformer-xl-both-10pct-1",
+      "url": "https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct",
+      "checked_at": "2026-12-06",
+      "revision": "361063d0ad524ef77cf39b08469f6be770dc550f",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-ibm-molformer-xl-both-10pct-2",
+      "url": "https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct/tree/361063d0ad524ef77cf39b08469f6be770dc550f",
+      "checked_at": "2026-12-06",
+      "revision": "361063d0ad524ef77cf39b08469f6be770dc550f",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-ibm-molformer-xl-both-10pct-3",
+      "url": "https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct/blob/361063d0ad524ef77cf39b08469f6be770dc550f/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "361063d0ad524ef77cf39b08469f6be770dc550f",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-ibm-molformer-xl-both-10pct",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (MoLFormer-XL-both-10%; Model Details; Model Description; Intended use and limitations; Example code; Training Details; Data). Comparar pares relevantes/irrelevantes, latência e consumo.",
+    "source_ids": [
+      "SRC-AI-ibm-molformer-xl-both-10pct-1",
+      "SRC-AI-ibm-molformer-xl-both-10pct-2",
+      "SRC-AI-ibm-molformer-xl-both-10pct-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-ibm-molformer-xl-both-10pct",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 1 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-ibm-molformer-xl-both-10pct-1",
+      "SRC-AI-ibm-molformer-xl-both-10pct-2",
+      "SRC-AI-ibm-molformer-xl-both-10pct-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-ibm-molformer-xl-both-10pct",
+    "lock": "DOCUMENTADO",
+    "description": "Extração de representações; família MoLFormer.",
+    "source_ids": [
+      "SRC-AI-ibm-molformer-xl-both-10pct-1",
+      "SRC-AI-ibm-molformer-xl-both-10pct-2",
+      "SRC-AI-ibm-molformer-xl-both-10pct-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-ibm-molformer-xl-both-10pct",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-ibm-molformer-xl-both-10pct-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-ibm-molformer-xl-both-10pct",
+    "lock": "NOT_RUN",
+    "planned": "Comparar pares relevantes/irrelevantes, latência e consumo."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-ibm-molformer-xl-both-10pct",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-ibm-molformer-xl-both-10pct",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-ibm-research"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

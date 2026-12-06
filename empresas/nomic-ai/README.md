@@ -18,5 +18,8 @@ Família: **Nomic Embed**. Especialidade: Embeddings. Registros reportados: 73. 
 - [nomic-ai/nomic-embed-text-v1.5-GGUF](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF) — ficha individual pendente
 - [nomic-ai/nomic-embed-text-v2-moe-GGUF](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe-GGUF) — ficha individual pendente
 
+## Fichas vinculadas
+- [Nomic Embed Text v1.5](../../catalogo/nomic-ai/nomic-embed-text-v1-5/README.md) — Embeddings e RAG
+
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

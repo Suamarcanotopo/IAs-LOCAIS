@@ -1,0 +1,98 @@
+{
+  "id": "AI-meta-contriever",
+  "name": "contriever",
+  "vendor": "meta",
+  "slug": "contriever",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-meta-contriever",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/facebook/contriever",
+    "artifact_revision": "2bd46a25019aeea091fd42d1f0fd4801675cf699",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-meta-contriever-1",
+      "url": "https://huggingface.co/facebook/contriever",
+      "checked_at": "2026-12-06",
+      "revision": "2bd46a25019aeea091fd42d1f0fd4801675cf699",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-meta-contriever-2",
+      "url": "https://huggingface.co/facebook/contriever/tree/2bd46a25019aeea091fd42d1f0fd4801675cf699",
+      "checked_at": "2026-12-06",
+      "revision": "2bd46a25019aeea091fd42d1f0fd4801675cf699",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-meta-contriever-3",
+      "url": "https://huggingface.co/facebook/contriever/blob/2bd46a25019aeea091fd42d1f0fd4801675cf699/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "2bd46a25019aeea091fd42d1f0fd4801675cf699",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-meta-contriever",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Usage (HuggingFace Transformers); Apply tokenizer; Compute token embeddings; Mean pooling). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-meta-contriever-1",
+      "SRC-AI-meta-contriever-2",
+      "SRC-AI-meta-contriever-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-meta-contriever",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: bin; 1 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-meta-contriever-1",
+      "SRC-AI-meta-contriever-2",
+      "SRC-AI-meta-contriever-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-meta-contriever",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família SAM, Contriever, MusicGen.",
+    "source_ids": [
+      "SRC-AI-meta-contriever-1",
+      "SRC-AI-meta-contriever-2",
+      "SRC-AI-meta-contriever-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-meta-contriever",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença não identificada nos metadados consultados; não presumir redistribuição.",
+    "source_ids": [
+      "SRC-AI-meta-contriever-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-meta-contriever",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-meta-contriever",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-meta-contriever",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-facebook"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

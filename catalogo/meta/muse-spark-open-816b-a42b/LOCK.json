@@ -1,0 +1,87 @@
+{
+  "id": "AI-meta-muse-spark-open-816b-a42b",
+  "name": "Muse-Spark-Open-816B-A42B",
+  "vendor": "meta",
+  "slug": "muse-spark-open-816b-a42b",
+  "category": "Texto e visão",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-meta-muse-spark-open-816b-a42b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
+    "artifact_revision": "a604fa753b672b5dca3304d8648cf756120e29db",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-meta-muse-spark-open-816b-a42b-1",
+      "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
+      "checked_at": "2026-12-06",
+      "revision": "a604fa753b672b5dca3304d8648cf756120e29db",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-meta-muse-spark-open-816b-a42b-2",
+      "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/tree/a604fa753b672b5dca3304d8648cf756120e29db",
+      "checked_at": "2026-12-06",
+      "revision": "a604fa753b672b5dca3304d8648cf756120e29db",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-meta-muse-spark-open-816b-a42b",
+    "lock": "NAO_TESTADO",
+    "steps": "Card não recuperado; leitura obrigatória antes de baixar. Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-meta-muse-spark-open-816b-a42b-1",
+      "SRC-AI-meta-muse-spark-open-816b-a42b-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-meta-muse-spark-open-816b-a42b",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 65 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Acesso condicionado; revisar termos.",
+    "source_ids": [
+      "SRC-AI-meta-muse-spark-open-816b-a42b-1",
+      "SRC-AI-meta-muse-spark-open-816b-a42b-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-meta-muse-spark-open-816b-a42b",
+    "lock": "DOCUMENTADO",
+    "description": "Interpretação multimodal; família Muse.",
+    "source_ids": [
+      "SRC-AI-meta-muse-spark-open-816b-a42b-1",
+      "SRC-AI-meta-muse-spark-open-816b-a42b-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-meta-muse-spark-open-816b-a42b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: other. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-meta-muse-spark-open-816b-a42b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-meta-muse-spark-open-816b-a42b",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-meta-muse-spark-open-816b-a42b",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-meta-muse-spark-open-816b-a42b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-meta-models"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

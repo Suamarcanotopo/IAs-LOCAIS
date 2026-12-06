@@ -16,5 +16,10 @@ Família: **Stable Diffusion, Stable Audio**. Especialidade: Imagem e áudio. Re
 - [stabilityai/TripoSR](https://huggingface.co/stabilityai/TripoSR) — ficha individual pendente
 - [stabilityai/sd-vae-ft-mse](https://huggingface.co/stabilityai/sd-vae-ft-mse) — ficha individual pendente
 
+## Fichas vinculadas
+- [Stable Diffusion XL Base 1.0](../../catalogo/stabilityai/sdxl-base-1-0/README.md) — Imagem
+- [Stable Audio Open 1.0](../../catalogo/stabilityai/stable-audio-open-1-0/README.md) — Música e efeitos sonoros
+- [Stable Diffusion 3.5 Medium](../../catalogo/stabilityai/stable-diffusion-3-5-medium/README.md) — Imagem
+
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

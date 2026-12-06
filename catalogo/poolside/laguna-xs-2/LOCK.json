@@ -1,0 +1,98 @@
+{
+  "id": "AI-poolside-laguna-xs-2",
+  "name": "Laguna-XS.2",
+  "vendor": "poolside",
+  "slug": "laguna-xs-2",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-poolside-laguna-xs-2",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/poolside/Laguna-XS.2",
+    "artifact_revision": "a397bde04501591d0ac3d74a5d9d0a4ec298ffb8",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-poolside-laguna-xs-2-1",
+      "url": "https://huggingface.co/poolside/Laguna-XS.2",
+      "checked_at": "2026-12-06",
+      "revision": "a397bde04501591d0ac3d74a5d9d0a4ec298ffb8",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-poolside-laguna-xs-2-2",
+      "url": "https://huggingface.co/poolside/Laguna-XS.2/tree/a397bde04501591d0ac3d74a5d9d0a4ec298ffb8",
+      "checked_at": "2026-12-06",
+      "revision": "a397bde04501591d0ac3d74a5d9d0a4ec298ffb8",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-poolside-laguna-xs-2-3",
+      "url": "https://huggingface.co/poolside/Laguna-XS.2/blob/a397bde04501591d0ac3d74a5d9d0a4ec298ffb8/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "a397bde04501591d0ac3d74a5d9d0a4ec298ffb8",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-poolside-laguna-xs-2",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Laguna XS.2; Highlights; Model overview; Benchmark results; Usage; pool; Feedback and issues). Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-poolside-laguna-xs-2-1",
+      "SRC-AI-poolside-laguna-xs-2-2",
+      "SRC-AI-poolside-laguna-xs-2-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-poolside-laguna-xs-2",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 14 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-poolside-laguna-xs-2-1",
+      "SRC-AI-poolside-laguna-xs-2-2",
+      "SRC-AI-poolside-laguna-xs-2-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-poolside-laguna-xs-2",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família Laguna.",
+    "source_ids": [
+      "SRC-AI-poolside-laguna-xs-2-1",
+      "SRC-AI-poolside-laguna-xs-2-2",
+      "SRC-AI-poolside-laguna-xs-2-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-poolside-laguna-xs-2",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-poolside-laguna-xs-2-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-poolside-laguna-xs-2",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-poolside-laguna-xs-2",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-poolside-laguna-xs-2",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-poolside"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

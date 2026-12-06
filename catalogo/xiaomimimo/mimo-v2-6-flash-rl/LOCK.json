@@ -1,0 +1,98 @@
+{
+  "id": "AI-xiaomimimo-mimo-v2-6-flash-rl",
+  "name": "MiMo-V2.6-Flash-RL",
+  "vendor": "xiaomimimo",
+  "slug": "mimo-v2-6-flash-rl",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-xiaomimimo-mimo-v2-6-flash-rl",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "artifact_revision": "9ab15d2b55a7c40b0886b26ca22ef3b52f1d9f92",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-1",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+      "checked_at": "2026-12-06",
+      "revision": "9ab15d2b55a7c40b0886b26ca22ef3b52f1d9f92",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-2",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/tree/9ab15d2b55a7c40b0886b26ca22ef3b52f1d9f92",
+      "checked_at": "2026-12-06",
+      "revision": "9ab15d2b55a7c40b0886b26ca22ef3b52f1d9f92",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-3",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL/blob/9ab15d2b55a7c40b0886b26ca22ef3b52f1d9f92/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "9ab15d2b55a7c40b0886b26ca22ef3b52f1d9f92",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-xiaomimimo-mimo-v2-6-flash-rl",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (MiMo-V2.6-Flash-RL; 1. Introduction; Model Summary; 2. Downloads; 3. Evaluation Results; 4. Model Architecture; LLM Backbone). Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-1",
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-2",
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-xiaomimimo-mimo-v2-6-flash-rl",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: pt, safetensors; 68 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-1",
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-2",
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-xiaomimimo-mimo-v2-6-flash-rl",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família MiMo.",
+    "source_ids": [
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-1",
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-2",
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-xiaomimimo-mimo-v2-6-flash-rl",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: mit. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-xiaomimimo-mimo-v2-6-flash-rl-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-xiaomimimo-mimo-v2-6-flash-rl",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-xiaomimimo-mimo-v2-6-flash-rl",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-xiaomimimo-mimo-v2-6-flash-rl",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-xiaomimimo"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

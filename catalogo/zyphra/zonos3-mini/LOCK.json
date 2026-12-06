@@ -1,0 +1,98 @@
+{
+  "id": "AI-zyphra-zonos3-mini",
+  "name": "ZONOS3-Mini",
+  "vendor": "zyphra",
+  "slug": "zonos3-mini",
+  "category": "Voz",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-zyphra-zonos3-mini",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+    "artifact_revision": "2921b8821772b0bd10a04456863d21abf9d2f283",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-zyphra-zonos3-mini-1",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Mini",
+      "checked_at": "2026-12-06",
+      "revision": "2921b8821772b0bd10a04456863d21abf9d2f283",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-zyphra-zonos3-mini-2",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Mini/tree/2921b8821772b0bd10a04456863d21abf9d2f283",
+      "checked_at": "2026-12-06",
+      "revision": "2921b8821772b0bd10a04456863d21abf9d2f283",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-zyphra-zonos3-mini-3",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Mini/blob/2921b8821772b0bd10a04456863d21abf9d2f283/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "2921b8821772b0bd10a04456863d21abf9d2f283",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-zyphra-zonos3-mini",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (ZONOS3-Mini; Languages; Quick start; In your browser; With SGLang; Native runtimes; Architecture (rough outline)). Usar frase sintética ou voz autorizada; medir inteligibilidade, duração e memória.",
+    "source_ids": [
+      "SRC-AI-zyphra-zonos3-mini-1",
+      "SRC-AI-zyphra-zonos3-mini-2",
+      "SRC-AI-zyphra-zonos3-mini-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-zyphra-zonos3-mini",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: zonos3. Formatos: bin, gguf, pt, pth, safetensors; 110 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-zyphra-zonos3-mini-1",
+      "SRC-AI-zyphra-zonos3-mini-2",
+      "SRC-AI-zyphra-zonos3-mini-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-zyphra-zonos3-mini",
+    "lock": "DOCUMENTADO",
+    "description": "Síntese vocal; família Zamba, Zonos.",
+    "source_ids": [
+      "SRC-AI-zyphra-zonos3-mini-1",
+      "SRC-AI-zyphra-zonos3-mini-2",
+      "SRC-AI-zyphra-zonos3-mini-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-zyphra-zonos3-mini",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-zyphra-zonos3-mini-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-zyphra-zonos3-mini",
+    "lock": "NOT_RUN",
+    "planned": "Usar frase sintética ou voz autorizada; medir inteligibilidade, duração e memória."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-zyphra-zonos3-mini",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-zyphra-zonos3-mini",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-zyphra"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

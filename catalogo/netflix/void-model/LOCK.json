@@ -1,0 +1,98 @@
+{
+  "id": "AI-netflix-void-model",
+  "name": "void-model",
+  "vendor": "netflix",
+  "slug": "void-model",
+  "category": "Vídeo",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-netflix-void-model",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/netflix/void-model",
+    "artifact_revision": "1a0ed95d55ff6a85b7501ce82cde21d3be695943",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-netflix-void-model-1",
+      "url": "https://huggingface.co/netflix/void-model",
+      "checked_at": "2026-12-06",
+      "revision": "1a0ed95d55ff6a85b7501ce82cde21d3be695943",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-netflix-void-model-2",
+      "url": "https://huggingface.co/netflix/void-model/tree/1a0ed95d55ff6a85b7501ce82cde21d3be695943",
+      "checked_at": "2026-12-06",
+      "revision": "1a0ed95d55ff6a85b7501ce82cde21d3be695943",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-netflix-void-model-3",
+      "url": "https://huggingface.co/netflix/void-model/blob/1a0ed95d55ff6a85b7501ce82cde21d3be695943/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "1a0ed95d55ff6a85b7501ce82cde21d3be695943",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-netflix-void-model",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (VOID: Video Object and Interaction Deletion; Quick Start; Model Details; Checkpoints; Architecture; Usage; From the Notebook). Usar clipe curto autorizado, comparar entrada e saída, identidade, temporalidade e cenário.",
+    "source_ids": [
+      "SRC-AI-netflix-void-model-1",
+      "SRC-AI-netflix-void-model-2",
+      "SRC-AI-netflix-void-model-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-netflix-void-model",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: não identificada. Formatos: safetensors; 2 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-netflix-void-model-1",
+      "SRC-AI-netflix-void-model-2",
+      "SRC-AI-netflix-void-model-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-netflix-void-model",
+    "lock": "DOCUMENTADO",
+    "description": "Transformação de vídeo; família VOID.",
+    "source_ids": [
+      "SRC-AI-netflix-void-model-1",
+      "SRC-AI-netflix-void-model-2",
+      "SRC-AI-netflix-void-model-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-netflix-void-model",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-netflix-void-model-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-netflix-void-model",
+    "lock": "NOT_RUN",
+    "planned": "Usar clipe curto autorizado, comparar entrada e saída, identidade, temporalidade e cenário."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-netflix-void-model",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-netflix-void-model",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-netflix"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

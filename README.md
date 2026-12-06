@@ -143,177 +143,251 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 [Diretório por empresa](empresas/README.md) · [Índice de organizações](empresas/INDEX.json)
 
 <!-- INDEX:BEGIN -->
-**Estado:** 83 fichas documentais; nenhuma instalação homologada nesta revisão.
+**Estado:** 147 fichas documentais; nenhuma instalação homologada nesta revisão.
 
 ## Encontre por finalidade
 
 ### 3D e movimento
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [SAM 3D Body DINOv3](catalogo/meta/sam-3d-body-dinov3/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/facebook/sam-3d-body-dinov3) |
-| [Hunyuan3D 2.1](catalogo/tencent/hunyuan3d-2-1/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/tencent/Hunyuan3D-2.1) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [SAM 3D Body DINOv3](catalogo/meta/sam-3d-body-dinov3/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/facebook/sam-3d-body-dinov3) |
+| [Hunyuan3D 2.1](catalogo/tencent/hunyuan3d-2-1/README.md) | PC avançado / servidor — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/tencent/Hunyuan3D-2.1) |
+
+### Ciência e dados
+
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [chronos-2](catalogo/amazon/chronos-2/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/amazon/chronos-2) |
+| [praxis-1-droid](catalogo/runwayml/praxis-1-droid/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/runwayml/praxis-1-droid) |
+| [sap-rpt-1-oss](catalogo/sap/sap-rpt-1-oss/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/SAP/sap-rpt-1-oss) |
 
 ### Design vetorial
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Unlimited-SVG](catalogo/baidu/unlimited-svg/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/baidu/Unlimited-SVG) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Unlimited-SVG](catalogo/baidu/unlimited-svg/README.md) | PC pessoal / avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/baidu/Unlimited-SVG) |
 
 ### Edição de imagens
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Qwen Image Edit](catalogo/alibaba/qwen-image-edit/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen-Image-Edit) |
-| [FLUX.3 Image Klein Comfy](catalogo/black-forest-labs/flux-3-image-klein-comfy/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Qwen Image Edit](catalogo/alibaba/qwen-image-edit/README.md) | PC avançado / servidor — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen-Image-Edit) |
+| [FLUX.3 Image Klein Comfy](catalogo/black-forest-labs/flux-3-image-klein-comfy/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) |
+| [HiDream-O1-Image](catalogo/hidream-ai/hidream-o1-image/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/HiDream-ai/HiDream-O1-Image) |
 
 ### Embeddings e RAG
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Qwen3 Embedding 0.6B](catalogo/alibaba/qwen3-embedding-0-6b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) |
-| [BGE-M3](catalogo/baai/bge-m3/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/BAAI/bge-m3) |
-| [BGE Reranker v2 M3](catalogo/baai/bge-reranker-v2-m3/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/BAAI/bge-reranker-v2-m3) |
-| [Mistral Multimodal Embed 1B](catalogo/mistral/multimodal-embed-1b/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) |
-| [Nomic Embed Text v1.5](catalogo/nomic-ai/nomic-embed-text-v1-5/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Qwen3 Embedding 0.6B](catalogo/alibaba/qwen3-embedding-0-6b/README.md) | PC pessoal — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) |
+| [BGE-M3](catalogo/baai/bge-m3/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/BAAI/bge-m3) |
+| [BGE Reranker v2 M3](catalogo/baai/bge-reranker-v2-m3/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/BAAI/bge-reranker-v2-m3) |
+| [granite-embedding-small-english-r2](catalogo/ibm/granite-embedding-small-english-r2/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/ibm-granite/granite-embedding-small-english-r2) |
+| [MoLFormer-XL-both-10pct](catalogo/ibm/molformer-xl-both-10pct/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct) |
+| [jina-embeddings-v3](catalogo/jinaai/jina-embeddings-v3/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/jinaai/jina-embeddings-v3) |
+| [Mistral Multimodal Embed 1B](catalogo/mistral/multimodal-embed-1b/README.md) | PC pessoal / avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) |
+| [Nomic Embed Text v1.5](catalogo/nomic-ai/nomic-embed-text-v1-5/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) |
+| [pplx-embed-v1-0.6b](catalogo/perplexity-ai/pplx-embed-v1-0-6b/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/perplexity-ai/pplx-embed-v1-0.6b) |
 
 ### Ferramentas
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/Comfy-Org/ComfyUI) |
-| [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/ggml-org/llama.cpp) |
-| [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/ollama/ollama) |
-| [ComfyUI-Zluda (fork comunitário)](catalogo/patientx/comfyui-zluda/README.md) | AMD / Windows — experimental | [Fonte do publicador](https://github.com/patientx/ComfyUI-Zluda) |
-| [MagiAttention](catalogo/sand-ai/magiattention/README.md) | Infraestrutura NVIDIA / cluster — candidato | [Fonte do publicador](https://github.com/SandAI-org/MagiAttention) |
-| [MagiCompiler](catalogo/sand-ai/magicompiler/README.md) | Infraestrutura NVIDIA — candidato | [Fonte do publicador](https://github.com/SandAI-org/MagiCompiler) |
-| [ZLUDA](catalogo/vosen/zluda/README.md) | AMD / CUDA experimental | [Fonte do publicador](https://github.com/vosen/ZLUDA) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | Vínculo pendente | [Fonte do publicador](https://github.com/Comfy-Org/ComfyUI) |
+| [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://github.com/ggml-org/llama.cpp) |
+| [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://github.com/ollama/ollama) |
+| [ComfyUI-Zluda (fork comunitário)](catalogo/patientx/comfyui-zluda/README.md) | AMD / Windows — experimental | Fork comunitário | [Fonte do publicador](https://github.com/patientx/ComfyUI-Zluda) |
+| [Whisper-Tiny-En](catalogo/qualcomm/whisper-tiny-en/README.md) | Referência — pesos não constatados | Verificado HF | [Referência](https://huggingface.co/qualcomm/Whisper-Tiny-En) |
+| [MagiAttention](catalogo/sand-ai/magiattention/README.md) | Infraestrutura NVIDIA / cluster — candidato | Vínculo pendente | [Fonte do publicador](https://github.com/SandAI-org/MagiAttention) |
+| [MagiCompiler](catalogo/sand-ai/magicompiler/README.md) | Infraestrutura NVIDIA — candidato | Vínculo pendente | [Fonte do publicador](https://github.com/SandAI-org/MagiCompiler) |
+| [ZLUDA](catalogo/vosen/zluda/README.md) | AMD / CUDA experimental | Fora do diretório — conferir | [Fonte do publicador](https://github.com/vosen/ZLUDA) |
 
 ### Imagem
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Z-Image Turbo](catalogo/alibaba/z-image-turbo/README.md) | PC avançado / AMD — candidato | [Fonte do publicador](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) |
-| [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
-| [Ming Image 0.2 Design](catalogo/inclusionai/ming-image-0-2-design/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
-| [Nemotron Labs Image 30B A3B](catalogo/nvidia/nemotron-labs-image-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) |
-| [Stable Diffusion XL Base 1.0](catalogo/stabilityai/sdxl-base-1-0/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
-| [Stable Diffusion 1.5](catalogo/stabilityai/stable-diffusion-1-5/README.md) | PC pessoal / AMD — candidato | [Fonte do publicador](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) |
-| [Stable Diffusion 3.5 Medium](catalogo/stabilityai/stable-diffusion-3-5-medium/README.md) | PC avançado / AMD — candidato | [Fonte do publicador](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Z-Image Turbo](catalogo/alibaba/z-image-turbo/README.md) | PC avançado / AMD — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) |
+| [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
+| [ideogram-4-fp8](catalogo/ideogram-ai/ideogram-4-fp8/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/ideogram-ai/ideogram-4-fp8) |
+| [Ming Image 0.2 Design](catalogo/inclusionai/ming-image-0-2-design/README.md) | PC avançado / servidor — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
+| [Nemotron Labs Image 30B A3B](catalogo/nvidia/nemotron-labs-image-30b-a3b/README.md) | PC avançado / servidor — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) |
+| [Stable Diffusion XL Base 1.0](catalogo/stabilityai/sdxl-base-1-0/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
+| [Stable Diffusion 1.5](catalogo/stabilityai/stable-diffusion-1-5/README.md) | PC pessoal / AMD — candidato | Espelho comunitário | [Fonte do publicador](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) |
+| [Stable Diffusion 3.5 Medium](catalogo/stabilityai/stable-diffusion-3-5-medium/README.md) | PC avançado / AMD — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium) |
 
 ### Música e efeitos sonoros
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [ACE-Step V1 3.5B](catalogo/ace-music/ace-step-v1-3-5b/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/ACE-Music/ACE-Step-v1-3.5B) |
-| [MusicGen Small](catalogo/meta/musicgen-small/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/facebook/musicgen-small) |
-| [Stable Audio Open 1.0](catalogo/stabilityai/stable-audio-open-1-0/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/stabilityai/stable-audio-open-1.0) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [ACE-Step V1 3.5B](catalogo/ace-music/ace-step-v1-3-5b/README.md) | PC avançado — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/ACE-Music/ACE-Step-v1-3.5B) |
+| [MusicGen Small](catalogo/meta/musicgen-small/README.md) | PC pessoal / avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/facebook/musicgen-small) |
+| [Stable Audio Open 1.0](catalogo/stabilityai/stable-audio-open-1-0/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/stabilityai/stable-audio-open-1.0) |
 
 ### OCR e documentos
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Granite Docling v2 2B](catalogo/ibm/granite-docling-v2-2b/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/ibm-granite/granite-docling-v2-2b) |
-| [OCRia Nano 1](catalogo/llamaindex/ocria-nano-1/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/llamaindex/OCRia-nano-1) |
-| [PaddleOCR](catalogo/paddlepaddle/paddleocr/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Granite Docling v2 2B](catalogo/ibm/granite-docling-v2-2b/README.md) | PC pessoal / avançado — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/ibm-granite/granite-docling-v2-2b) |
+| [OCRia Nano 1](catalogo/llamaindex/ocria-nano-1/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/llamaindex/OCRia-nano-1) |
+| [PaddleOCR](catalogo/paddlepaddle/paddleocr/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md) |
+| [PP-OCRv5_server_det](catalogo/paddlepaddle/pp-ocrv5-server-det/README.md) | Referência — pesos não constatados | Verificado HF | [Referência](https://huggingface.co/PaddlePaddle/PP-OCRv5_server_det) |
+| [blip-image-captioning-base](catalogo/salesforce/blip-image-captioning-base/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/Salesforce/blip-image-captioning-base) |
+
+### Pesquisa e modelos especializados
+
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [MiniMax-M3.1-Flash-Quark-MXFP4](catalogo/amd/minimax-m3-1-flash-quark-mxfp4/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/amd/MiniMax-M3.1-Flash-Quark-MXFP4) |
+| [DFN5B-CLIP-ViT-H-14-378](catalogo/apple/dfn5b-clip-vit-h-14-378/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/apple/DFN5B-CLIP-ViT-H-14-378) |
+| [SuperNova-Medius-GGUF](catalogo/arcee-ai/supernova-medius-gguf/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/arcee-ai/SuperNova-Medius-GGUF) |
+| [LatentSync-1.6](catalogo/bytedance/latentsync-1-6/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/ByteDance/LatentSync-1.6) |
+| [MiniMax-H3](catalogo/comfy-org/minimax-h3/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Comfy-Org/MiniMax-H3) |
+| [TinyBERT_General_4L_312D](catalogo/huawei-noah/tinybert-general-4l-312d/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/huawei-noah/TinyBERT_General_4L_312D) |
+| [autoformer-tourism-monthly](catalogo/huggingface/autoformer-tourism-monthly/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/huggingface/autoformer-tourism-monthly) |
+| [Kolors-diffusers](catalogo/kuaishou/kolors-diffusers/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Kwai-Kolors/Kolors-diffusers) |
+| [p2l-7b-grk-02222025](catalogo/lmarena-ai/p2l-7b-grk-02222025/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/lmarena-ai/p2l-7b-grk-02222025) |
+| [contriever](catalogo/meta/contriever/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/facebook/contriever) |
+| [Mistral-7B-Instruct-v0.3](catalogo/mistral/mistral-7b-instruct-v0-3/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3) |
+| [Hy-MT2-7B-GGUF](catalogo/tencent/hy-mt2-7b-gguf/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/tencent/Hy-MT2-7B-GGUF) |
+| [grok-2](catalogo/xai-org/grok-2/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/xai-org/grok-2) |
 
 ### Profundidade e visão
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [DepthPro 2](catalogo/apple/depthpro2/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/apple/DepthPro2) |
-| [OmniParser V2](catalogo/microsoft/omniparser-v2/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/microsoft/OmniParser-v2.0) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [DepthPro 2](catalogo/apple/depthpro2/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/apple/DepthPro2) |
+| [LVFace](catalogo/bytedance/lvface/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/bytedance-research/LVFace) |
+| [vit-base-patch16-224](catalogo/google/vit-base-patch16-224/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/google/vit-base-patch16-224) |
+| [OmniParser V2](catalogo/microsoft/omniparser-v2/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/microsoft/OmniParser-v2.0) |
+| [clip-vit-base-patch32](catalogo/openai/clip-vit-base-patch32/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/openai/clip-vit-base-patch32) |
 
 ### Restauração de imagens
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Kandinsky ImageSR 2.0](catalogo/kandinskylab/kandinsky-imagesr-2-0/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Kandinsky ImageSR 2.0](catalogo/kandinskylab/kandinsky-imagesr-2-0/README.md) | PC avançado — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) |
 
 ### Segmentação
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [BRIA RMBG 2.0](catalogo/bria/rmbg-2-0/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/briaai/RMBG-2.0) |
-| [SAM 3](catalogo/meta/sam3/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/facebook/sam3) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [BRIA RMBG 2.0](catalogo/bria/rmbg-2-0/README.md) | PC pessoal / avançado — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/briaai/RMBG-2.0) |
+| [SAM 3](catalogo/meta/sam3/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/facebook/sam3) |
 
 ### Texto e código
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Qwen3 8B](catalogo/alibaba/qwen3-8b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-8B) |
-| [Qwen3 Coder 30B A3B](catalogo/alibaba/qwen3-coder-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) |
-| [Amazon Ergo](catalogo/amazon/ergo/README.md) | Servidor / cluster | [Fonte do publicador](https://huggingface.co/Amazon-FMR/Ergo) |
-| [Claude](catalogo/anthropic/claude/README.md) | Referência — sem pesos confirmados | [Referência](https://platform.claude.com/docs/en/intro) |
-| [DeepSeek R1 Distill Qwen 7B](catalogo/deepseek/r1-distill-qwen-7b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) |
-| [SmolLM3 3B](catalogo/huggingface/smollm3-3b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) |
-| [LFM2 1.2B](catalogo/liquidai/lfm2-1-2b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/LiquidAI/LFM2-1.2B) |
-| [Llama 3.2 3B Instruct](catalogo/meta/llama-3-2-3b-instruct/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) |
-| [Phi-4](catalogo/microsoft/phi-4/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/microsoft/phi-4) |
-| [Phi-4 Mini Instruct](catalogo/microsoft/phi-4-mini-instruct/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/microsoft/Phi-4-mini-instruct) |
-| [Ministral 3 3B Instruct](catalogo/mistral/ministral-3-3b-instruct/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512) |
-| [GPT-OSS 120B](catalogo/openai/gpt-oss-120b/README.md) | Servidor / estação avançada — candidato | [Fonte do publicador](https://huggingface.co/openai/gpt-oss-120b) |
-| [GPT-OSS 20B](catalogo/openai/gpt-oss-20b/README.md) | PC avançado | [Fonte do publicador](https://huggingface.co/openai/gpt-oss-20b) |
-| [Ternary Bonsai 2.5 27B GGUF](catalogo/prism-ml/ternary-bonsai-2-5-27b-gguf/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Qwen3-4B-Instruct-2507](catalogo/alibaba/qwen3-4b-instruct-2507/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) |
+| [Qwen3 8B](catalogo/alibaba/qwen3-8b/README.md) | PC pessoal — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-8B) |
+| [Qwen3 Coder 30B A3B](catalogo/alibaba/qwen3-coder-30b-a3b/README.md) | PC avançado / servidor — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) |
+| [Amazon Ergo](catalogo/amazon/ergo/README.md) | Servidor / cluster | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Amazon-FMR/Ergo) |
+| [Claude](catalogo/anthropic/claude/README.md) | Referência — sem pesos confirmados | Verificado HF | [Referência](https://platform.claude.com/docs/en/intro) |
+| [Qwen3-Coder-REAP-25B-A3B](catalogo/cerebras/qwen3-coder-reap-25b-a3b/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/cerebras/Qwen3-Coder-REAP-25B-A3B) |
+| [c4ai-command-r-v01](catalogo/cohere/c4ai-command-r-v01/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/CohereLabs/c4ai-command-r-v01) |
+| [DeepSeek-V3.2](catalogo/deepseek/deepseek-v3-2/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/deepseek-ai/DeepSeek-V3.2) |
+| [DeepSeek R1 Distill Qwen 7B](catalogo/deepseek/r1-distill-qwen-7b/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) |
+| [language-perceiver](catalogo/google/language-perceiver/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/deepmind/language-perceiver) |
+| [SmolLM3 3B](catalogo/huggingface/smollm3-3b/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) |
+| [Mellum2.1-12B-A2.5B-Thinking-GGUF](catalogo/jetbrains/mellum2-1-12b-a2-5b-thinking-gguf/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF) |
+| [EXAONE-3.5-7.8B-Instruct](catalogo/lgai-exaone/exaone-3-5-7-8b-instruct/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct) |
+| [LFM2 1.2B](catalogo/liquidai/lfm2-1-2b/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/LiquidAI/LFM2-1.2B) |
+| [Llama-3.1-8B-Instruct](catalogo/meta/llama-3-1-8b-instruct/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) |
+| [Llama 3.2 3B Instruct](catalogo/meta/llama-3-2-3b-instruct/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) |
+| [Phi-4](catalogo/microsoft/phi-4/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/microsoft/phi-4) |
+| [Phi-4 Mini Instruct](catalogo/microsoft/phi-4-mini-instruct/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/microsoft/Phi-4-mini-instruct) |
+| [Ministral 3 3B Instruct](catalogo/mistral/ministral-3-3b-instruct/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512) |
+| [Hermes-3-Llama-3.1-8B](catalogo/nousresearch/hermes-3-llama-3-1-8b/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B) |
+| [Qwen3.6-35B-A3B-NVFP4](catalogo/nvidia/qwen3-6-35b-a3b-nvfp4/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4) |
+| [GPT-OSS 120B](catalogo/openai/gpt-oss-120b/README.md) | Servidor / estação avançada — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/openai/gpt-oss-120b) |
+| [GPT-OSS 20B](catalogo/openai/gpt-oss-20b/README.md) | PC avançado | Verificado HF | [Fonte do publicador](https://huggingface.co/openai/gpt-oss-20b) |
+| [Laguna-XS.2](catalogo/poolside/laguna-xs-2/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/poolside/Laguna-XS.2) |
+| [Ternary Bonsai 2.5 27B GGUF](catalogo/prism-ml/ternary-bonsai-2-5-27b-gguf/README.md) | PC avançado — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) |
+| [TinySwallow-1.5B-Instruct-GGUF](catalogo/sakanaai/tinyswallow-1-5b-instruct-gguf/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-GGUF) |
+| [sarvam-translate](catalogo/sarvamai/sarvam-translate/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/sarvamai/sarvam-translate) |
+| [Step-3.5-Flash](catalogo/stepfun-ai/step-3-5-flash/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/stepfun-ai/Step-3.5-Flash) |
+| [Solar-Open-100B](catalogo/upstage/solar-open-100b/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/upstage/Solar-Open-100B) |
+| [MiMo-V2.6-Flash-RL](catalogo/xiaomimimo/mimo-v2-6-flash-rl/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL) |
 
 ### Texto e visão
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Qwen3.8 27B](catalogo/alibaba/qwen3-8-27b/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3.8-27B) |
-| [Qwen4 35B A3B](catalogo/alibaba/qwen4-35b-a3b/README.md) | Servidor / PC avançado — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| [Qwen4 35B A3B GGUF](catalogo/ggml-org/qwen4-35b-a3b-gguf/README.md) | PC avançado / híbrido — candidato | [Fonte do publicador](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF) |
-| [Gemma 3 4B IT](catalogo/google/gemma-3-4b-it/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/google/gemma-3-4b-it) |
-| [Gemma 4 E4B IT](catalogo/google/gemma-4-e4b-it/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/google/gemma-4-E4B-it) |
-| [Muse Spark Open 816B](catalogo/meta/muse-spark-open/README.md) | Servidor / cluster | [Fonte do publicador](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4) |
-| [Kimi K3](catalogo/moonshotai/kimi-k3/README.md) | Servidor / cluster | [Fonte do publicador](https://huggingface.co/moonshotai/Kimi-K3) |
-| [Kimi K3.1 Pro](catalogo/moonshotai/kimi-k3-1-pro/README.md) | Servidor / cluster | [Fonte do publicador](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
-| [Qwen4 35B A3B Uncensored GGUF](catalogo/openuncensored/qwen4-35b-a3b-uncensored-gguf/README.md) | PC avançado / híbrido — candidato | [Fonte do publicador](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) |
-| [Inkling-2 Mini](catalogo/thinkingmachines/inkling-2-mini/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Qwen3.8 27B](catalogo/alibaba/qwen3-8-27b/README.md) | PC avançado / servidor — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3.8-27B) |
+| [Qwen4 35B A3B](catalogo/alibaba/qwen4-35b-a3b/README.md) | Servidor / PC avançado — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| [Unlimited-OCR](catalogo/baidu/unlimited-ocr/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/baidu/Unlimited-OCR) |
+| [UI-TARS-1.5-7B](catalogo/bytedance/ui-tars-1-5-7b/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B) |
+| [clef](catalogo/cloudflare/clef/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/Cloudflare/clef) |
+| [Qwen4 35B A3B GGUF](catalogo/ggml-org/qwen4-35b-a3b-gguf/README.md) | PC avançado / híbrido — candidato | Conversão de terceiro | [Fonte do publicador](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF) |
+| [Gemma 3 4B IT](catalogo/google/gemma-3-4b-it/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/google/gemma-3-4b-it) |
+| [Gemma 4 E4B IT](catalogo/google/gemma-4-e4b-it/README.md) | PC pessoal / avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/google/gemma-4-E4B-it) |
+| [gemma-4-E4B-it-int8-ov](catalogo/intel/gemma-4-e4b-it-int8-ov/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/OpenVINO/gemma-4-E4B-it-int8-ov) |
+| [Qwen3.8-Flash-Next-W4A16-AutoRound](catalogo/intel/qwen3-8-flash-next-w4a16-autoround/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/Intel/Qwen3.8-Flash-Next-W4A16-AutoRound) |
+| [Muse Spark Open 816B](catalogo/meta/muse-spark-open/README.md) | Servidor / cluster | Verificado HF | [Fonte do publicador](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4) |
+| [Muse-Spark-Open-816B-A42B](catalogo/meta/muse-spark-open-816b-a42b/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B) |
+| [Florence-2-base](catalogo/microsoft/florence-2-base/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/microsoft/Florence-2-base) |
+| [moondream3-preview](catalogo/moondream/moondream3-preview/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/moondream/moondream3-preview) |
+| [Kimi K3](catalogo/moonshotai/kimi-k3/README.md) | Servidor / cluster | Fonte primária | [Fonte do publicador](https://huggingface.co/moonshotai/Kimi-K3) |
+| [Kimi K3.1 Pro](catalogo/moonshotai/kimi-k3-1-pro/README.md) | Servidor / cluster | Fonte primária | [Fonte do publicador](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
+| [Qwen3.8-27B-NariQ-GGUF](catalogo/nari-labs/qwen3-8-27b-nariq-gguf/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF) |
+| [Qwen4 35B A3B Uncensored GGUF](catalogo/openuncensored/qwen4-35b-a3b-uncensored-gguf/README.md) | PC avançado / híbrido — candidato | Derivado comunitário | [Fonte do publicador](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) |
+| [Qwen3.8-Flash-Next-Uncensored-GGUF](catalogo/orcarouter/qwen3-8-flash-next-uncensored-gguf/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF) |
+| [Inkling-2 Mini](catalogo/thinkingmachines/inkling-2-mini/README.md) | PC avançado / servidor — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| [GLM-5.3-Flash](catalogo/zai/glm-5-3-flash/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/zai-org/GLM-5.3-Flash) |
 
 ### Transcrição
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Paraformer ZH](catalogo/funasr/paraformer-zh/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/funasr/paraformer-zh) |
-| [Whisper](catalogo/openai/whisper/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/openai/whisper) |
-| [Whisper Large V3 Turbo](catalogo/openai/whisper-large-v3-turbo/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/openai/whisper-large-v3-turbo) |
-| [Faster Whisper Large V3](catalogo/systran/faster-whisper-large-v3/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/Systran/faster-whisper-large-v3) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Paraformer ZH](catalogo/funasr/paraformer-zh/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/funasr/paraformer-zh) |
+| [Whisper](catalogo/openai/whisper/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://github.com/openai/whisper) |
+| [Whisper Large V3 Turbo](catalogo/openai/whisper-large-v3-turbo/README.md) | PC pessoal / avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/openai/whisper-large-v3-turbo) |
+| [Faster Whisper Large V3](catalogo/systran/faster-whisper-large-v3/README.md) | PC pessoal / avançado — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/Systran/faster-whisper-large-v3) |
 
 ### Tratamento de áudio
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Inworld Voice Isolator](catalogo/inworld/voice-isolator/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/inworld/voice-isolator) |
-| [Pyannote Diarization 3.1](catalogo/pyannote/speaker-diarization-3-1/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/pyannote/speaker-diarization-3.1) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Inworld Voice Isolator](catalogo/inworld/voice-isolator/README.md) | PC pessoal / avançado — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/inworld/voice-isolator) |
+| [Pyannote Diarization 3.1](catalogo/pyannote/speaker-diarization-3-1/README.md) | PC pessoal / avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/pyannote/speaker-diarization-3.1) |
 
 ### Voz
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [Qwen3-TTS](catalogo/alibaba/qwen3-tts/README.md) | PC avançado — candidato | [Fonte do publicador](https://github.com/QwenLM/Qwen3-TTS) |
-| [Qwen3 TTS 0.6B Base](catalogo/alibaba/qwen3-tts-0-6b-base/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base) |
-| [Libra TTS](catalogo/ekam/libra-tts/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/Ekam/Libra-TTS) |
-| [Kokoro 82M](catalogo/hexgrad/kokoro-82m/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/hexgrad/Kokoro-82M) |
-| [Haru 4B](catalogo/higurashi-ai/haru-4b/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/higurashi-ai/Haru-4B) |
-| [VibeVoice Realtime 0.5B](catalogo/microsoft/vibevoice-realtime-0-5b/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B) |
-| [Dia 1.6B](catalogo/nari-labs/dia-1-6b/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/nari-labs/Dia-1.6B) |
-| [Chatterbox](catalogo/resembleai/chatterbox/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/ResembleAI/chatterbox) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [Qwen3-TTS](catalogo/alibaba/qwen3-tts/README.md) | PC avançado — candidato | Vínculo pendente | [Fonte do publicador](https://github.com/QwenLM/Qwen3-TTS) |
+| [Qwen3 TTS 0.6B Base](catalogo/alibaba/qwen3-tts-0-6b-base/README.md) | PC pessoal / avançado — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base) |
+| [Libra TTS](catalogo/ekam/libra-tts/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/Ekam/Libra-TTS) |
+| [Kokoro 82M](catalogo/hexgrad/kokoro-82m/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/hexgrad/Kokoro-82M) |
+| [Haru 4B](catalogo/higurashi-ai/haru-4b/README.md) | PC avançado — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/higurashi-ai/Haru-4B) |
+| [VibeVoice Realtime 0.5B](catalogo/microsoft/vibevoice-realtime-0-5b/README.md) | PC pessoal / avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B) |
+| [Dia 1.6B](catalogo/nari-labs/dia-1-6b/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/nari-labs/Dia-1.6B) |
+| [Chatterbox](catalogo/resembleai/chatterbox/README.md) | PC pessoal / avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/ResembleAI/chatterbox) |
+| [csm-1b](catalogo/sesame/csm-1b/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/sesame/csm-1b) |
+| [bark-small](catalogo/suno/bark-small/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/suno/bark-small) |
+| [ZONOS3-Mini](catalogo/zyphra/zonos3-mini/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Zyphra/ZONOS3-Mini) |
 
 ### Vídeo
 
-| IA ou ferramenta | Perfil | Guia e fonte |
-|---|---|---|
-| [LTX-2.5](catalogo/lightricks/ltx-2-5/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/Lightricks/LTX-2.5) |
-| [LTX-Video](catalogo/lightricks/ltx-video/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://github.com/Lightricks/ComfyUI-LTXVideo) |
-| [daVinci-MagiHuman 15B](catalogo/sand-ai/davinci-magihuman/README.md) | Servidor / estação avançada — candidato | [Fonte do publicador](https://huggingface.co/GAIR/daVinci-MagiHuman) |
-| [GAGA-1 (referência externa)](catalogo/sand-ai/gaga-1/README.md) | Referência — sem pesos confirmados | [Referência](https://sand.ai/about-us/) |
-| [MAGI-1 / 1.1 — família de checkpoints](catalogo/sand-ai/magi-1/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/sand-ai/MAGI-1) |
-| [MAGI-2 480B (referência externa)](catalogo/sand-ai/magi-2-480b/README.md) | Referência — sem pesos confirmados | [Referência](https://sand.ai/blog/magi-2) |
-| [MAGI-2 Preview 114B](catalogo/sand-ai/magi-2-preview/README.md) | Servidor / cluster — candidato | [Fonte do publicador](https://huggingface.co/sand-ai/MAGI-2-preview) |
-| [HunyuanVideo 1.5](catalogo/tencent/hunyuanvideo-1-5/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/tencent/HunyuanVideo-1.5) |
-| [Wan 2.2](catalogo/wan/wan-2-2/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://github.com/Wan-Video/Wan2.2) |
-| [CogVideoX 5B](catalogo/zai/cogvideox-5b/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/zai-org/CogVideoX-5b) |
+| IA ou ferramenta | Perfil | Origem | Guia e fonte |
+|---|---|---|---|
+| [LivePortrait](catalogo/kuaishou/liveportrait/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/KlingTeam/LivePortrait) |
+| [LTX-2.5](catalogo/lightricks/ltx-2-5/README.md) | PC avançado / servidor — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/Lightricks/LTX-2.5) |
+| [LTX-Video](catalogo/lightricks/ltx-video/README.md) | PC avançado / servidor — candidato | Verificado HF | [Fonte do publicador](https://github.com/Lightricks/ComfyUI-LTXVideo) |
+| [MiniMax-H3](catalogo/minimaxai/minimax-h3/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/MiniMaxAI/MiniMax-H3) |
+| [void-model](catalogo/netflix/void-model/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/netflix/void-model) |
+| [daVinci-MagiHuman 15B](catalogo/sand-ai/davinci-magihuman/README.md) | Servidor / estação avançada — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/GAIR/daVinci-MagiHuman) |
+| [GAGA-1 (referência externa)](catalogo/sand-ai/gaga-1/README.md) | Referência — sem pesos confirmados | Vínculo pendente | [Referência](https://sand.ai/about-us/) |
+| [MAGI-1 / 1.1 — família de checkpoints](catalogo/sand-ai/magi-1/README.md) | PC avançado / servidor — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/sand-ai/MAGI-1) |
+| [MAGI-2 480B (referência externa)](catalogo/sand-ai/magi-2-480b/README.md) | Referência — sem pesos confirmados | Vínculo pendente | [Referência](https://sand.ai/blog/magi-2) |
+| [MAGI-2 Preview 114B](catalogo/sand-ai/magi-2-preview/README.md) | Servidor / cluster — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/sand-ai/MAGI-2-preview) |
+| [HunyuanVideo 1.5](catalogo/tencent/hunyuanvideo-1-5/README.md) | PC avançado / servidor — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/tencent/HunyuanVideo-1.5) |
+| [Viggle-Animate](catalogo/viggle/viggle-animate/README.md) | Hardware a dimensionar — candidato | Fonte primária | [Fonte do publicador](https://huggingface.co/Viggle/Viggle-Animate) |
+| [Viggle-Remake](catalogo/viggle/viggle-remake/README.md) | Hardware a dimensionar — candidato | Fonte primária | [Fonte do publicador](https://huggingface.co/Viggle/Viggle-Remake) |
+| [Wan 2.2](catalogo/wan/wan-2-2/README.md) | PC avançado / servidor — candidato | Vínculo pendente | [Fonte do publicador](https://github.com/Wan-Video/Wan2.2) |
+| [Wan2.1-T2V-1.3B-Diffusers](catalogo/wan/wan2-1-t2v-1-3b-diffusers/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B-Diffusers) |
+| [CogVideoX 5B](catalogo/zai/cogvideox-5b/README.md) | PC avançado / servidor — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/zai-org/CogVideoX-5b) |
 
 <!-- INDEX:END -->
 

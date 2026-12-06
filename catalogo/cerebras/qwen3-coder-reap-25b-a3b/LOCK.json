@@ -1,0 +1,98 @@
+{
+  "id": "AI-cerebras-qwen3-coder-reap-25b-a3b",
+  "name": "Qwen3-Coder-REAP-25B-A3B",
+  "vendor": "cerebras",
+  "slug": "qwen3-coder-reap-25b-a3b",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-cerebras-qwen3-coder-reap-25b-a3b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/cerebras/Qwen3-Coder-REAP-25B-A3B",
+    "artifact_revision": "cb22381beb50373af3a714b87f1d0b72b0eb6ad3",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-1",
+      "url": "https://huggingface.co/cerebras/Qwen3-Coder-REAP-25B-A3B",
+      "checked_at": "2026-12-06",
+      "revision": "cb22381beb50373af3a714b87f1d0b72b0eb6ad3",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-2",
+      "url": "https://huggingface.co/cerebras/Qwen3-Coder-REAP-25B-A3B/tree/cb22381beb50373af3a714b87f1d0b72b0eb6ad3",
+      "checked_at": "2026-12-06",
+      "revision": "cb22381beb50373af3a714b87f1d0b72b0eb6ad3",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-3",
+      "url": "https://huggingface.co/cerebras/Qwen3-Coder-REAP-25B-A3B/blob/cb22381beb50373af3a714b87f1d0b72b0eb6ad3/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "cb22381beb50373af3a714b87f1d0b72b0eb6ad3",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-cerebras-qwen3-coder-reap-25b-a3b",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Qwen3-Coder-REAP-25B-A3B; ✨ Highlights; 📋 Model Overview; 📊 Evaluations; 🚀 Deployment; 🧩 Model Creation; How REAP Works). Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-1",
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-2",
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-cerebras-qwen3-coder-reap-25b-a3b",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 10 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-1",
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-2",
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-cerebras-qwen3-coder-reap-25b-a3b",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família REAP.",
+    "source_ids": [
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-1",
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-2",
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-cerebras-qwen3-coder-reap-25b-a3b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-cerebras-qwen3-coder-reap-25b-a3b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-cerebras-qwen3-coder-reap-25b-a3b",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-cerebras-qwen3-coder-reap-25b-a3b",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-cerebras-qwen3-coder-reap-25b-a3b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-cerebras"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

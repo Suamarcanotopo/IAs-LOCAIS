@@ -1,0 +1,98 @@
+{
+  "id": "AI-lmarena-ai-p2l-7b-grk-02222025",
+  "name": "p2l-7b-grk-02222025",
+  "vendor": "lmarena-ai",
+  "slug": "p2l-7b-grk-02222025",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-lmarena-ai-p2l-7b-grk-02222025",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/lmarena-ai/p2l-7b-grk-02222025",
+    "artifact_revision": "16ba30d5da15d61282434e7a995c61c952547711",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-1",
+      "url": "https://huggingface.co/lmarena-ai/p2l-7b-grk-02222025",
+      "checked_at": "2026-12-06",
+      "revision": "16ba30d5da15d61282434e7a995c61c952547711",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-2",
+      "url": "https://huggingface.co/lmarena-ai/p2l-7b-grk-02222025/tree/16ba30d5da15d61282434e7a995c61c952547711",
+      "checked_at": "2026-12-06",
+      "revision": "16ba30d5da15d61282434e7a995c61c952547711",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-3",
+      "url": "https://huggingface.co/lmarena-ai/p2l-7b-grk-02222025/blob/16ba30d5da15d61282434e7a995c61c952547711/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "16ba30d5da15d61282434e7a995c61c952547711",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-lmarena-ai-p2l-7b-grk-02222025",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (lmarena-ai/p2l-7b-grk-02222025; Serving; Loading from Pretrained; Citation). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-1",
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-2",
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-lmarena-ai-p2l-7b-grk-02222025",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: não identificada. Formatos: bin, safetensors; 4 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-1",
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-2",
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-lmarena-ai-p2l-7b-grk-02222025",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família p2l.",
+    "source_ids": [
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-1",
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-2",
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-lmarena-ai-p2l-7b-grk-02222025",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-lmarena-ai-p2l-7b-grk-02222025-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-lmarena-ai-p2l-7b-grk-02222025",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-lmarena-ai-p2l-7b-grk-02222025",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-lmarena-ai-p2l-7b-grk-02222025",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-lmarena-ai"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

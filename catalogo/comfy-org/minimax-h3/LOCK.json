@@ -1,0 +1,98 @@
+{
+  "id": "AI-comfy-org-minimax-h3",
+  "name": "MiniMax-H3",
+  "vendor": "comfy-org",
+  "slug": "minimax-h3",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-comfy-org-minimax-h3",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Comfy-Org/MiniMax-H3",
+    "artifact_revision": "4b53a35191437de05370da548e59aeabe2a5a09a",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-comfy-org-minimax-h3-1",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3",
+      "checked_at": "2026-12-06",
+      "revision": "4b53a35191437de05370da548e59aeabe2a5a09a",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-comfy-org-minimax-h3-2",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/tree/4b53a35191437de05370da548e59aeabe2a5a09a",
+      "checked_at": "2026-12-06",
+      "revision": "4b53a35191437de05370da548e59aeabe2a5a09a",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-comfy-org-minimax-h3-3",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/blob/4b53a35191437de05370da548e59aeabe2a5a09a/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "4b53a35191437de05370da548e59aeabe2a5a09a",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-comfy-org-minimax-h3",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (MiniMax H3; Embeddings; Workflows). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-comfy-org-minimax-h3-1",
+      "SRC-AI-comfy-org-minimax-h3-2",
+      "SRC-AI-comfy-org-minimax-h3-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-comfy-org-minimax-h3",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: diffusion-single-file. Formatos: safetensors; 39 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-comfy-org-minimax-h3-1",
+      "SRC-AI-comfy-org-minimax-h3-2",
+      "SRC-AI-comfy-org-minimax-h3-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-comfy-org-minimax-h3",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família ComfyUI.",
+    "source_ids": [
+      "SRC-AI-comfy-org-minimax-h3-1",
+      "SRC-AI-comfy-org-minimax-h3-2",
+      "SRC-AI-comfy-org-minimax-h3-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-comfy-org-minimax-h3",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: other. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-comfy-org-minimax-h3-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-comfy-org-minimax-h3",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-comfy-org-minimax-h3",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-comfy-org-minimax-h3",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-comfy-org"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

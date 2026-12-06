@@ -1,0 +1,98 @@
+{
+  "id": "AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+  "name": "EXAONE-3.5-7.8B-Instruct",
+  "vendor": "lgai-exaone",
+  "slug": "exaone-3-5-7-8b-instruct",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
+    "artifact_revision": "553ea250b9a5317231459279d5847d6cf955b9aa",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-1",
+      "url": "https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
+      "checked_at": "2026-12-06",
+      "revision": "553ea250b9a5317231459279d5847d6cf955b9aa",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-2",
+      "url": "https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/tree/553ea250b9a5317231459279d5847d6cf955b9aa",
+      "checked_at": "2026-12-06",
+      "revision": "553ea250b9a5317231459279d5847d6cf955b9aa",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-3",
+      "url": "https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/blob/553ea250b9a5317231459279d5847d6cf955b9aa/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "553ea250b9a5317231459279d5847d6cf955b9aa",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (EXAONE-3.5-7.8B-Instruct; Introduction; Quickstart; Choose your prompt; Evaluation; Deployment; Quantization). Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-1",
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-2",
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 7 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-1",
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-2",
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família EXAONE.",
+    "source_ids": [
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-1",
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-2",
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: other. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-lgai-exaone-exaone-3-5-7-8b-instruct-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-lgai-exaone-exaone-3-5-7-8b-instruct",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-lgai-exaone"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

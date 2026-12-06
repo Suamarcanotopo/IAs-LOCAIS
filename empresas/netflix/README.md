@@ -9,7 +9,10 @@ Família: **VOID**. Especialidade: Pesquisa de vídeo. Registros reportados: 1. 
 
 
 ## Modelos representativos (até cinco por downloads)
-- [netflix/void-model](https://huggingface.co/netflix/void-model) — ficha individual pendente
+- [netflix/void-model](https://huggingface.co/netflix/void-model) · [Ficha](../../catalogo/netflix/void-model/README.md)
+
+## Fichas vinculadas
+- [void-model](../../catalogo/netflix/void-model/README.md) — Vídeo
 
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

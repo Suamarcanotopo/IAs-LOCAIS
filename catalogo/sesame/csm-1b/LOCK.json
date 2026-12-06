@@ -1,0 +1,87 @@
+{
+  "id": "AI-sesame-csm-1b",
+  "name": "csm-1b",
+  "vendor": "sesame",
+  "slug": "csm-1b",
+  "category": "Voz",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sesame-csm-1b",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/sesame/csm-1b",
+    "artifact_revision": "c92a71e1c419772e25be7dc14d952c2521a740ab",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sesame-csm-1b-1",
+      "url": "https://huggingface.co/sesame/csm-1b",
+      "checked_at": "2026-12-06",
+      "revision": "c92a71e1c419772e25be7dc14d952c2521a740ab",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-sesame-csm-1b-2",
+      "url": "https://huggingface.co/sesame/csm-1b/tree/c92a71e1c419772e25be7dc14d952c2521a740ab",
+      "checked_at": "2026-12-06",
+      "revision": "c92a71e1c419772e25be7dc14d952c2521a740ab",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sesame-csm-1b",
+    "lock": "NAO_TESTADO",
+    "steps": "Card não recuperado; leitura obrigatória antes de baixar. Usar frase sintética ou voz autorizada; medir inteligibilidade, duração e memória.",
+    "source_ids": [
+      "SRC-AI-sesame-csm-1b-1",
+      "SRC-AI-sesame-csm-1b-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sesame-csm-1b",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: pt, safetensors; 4 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Acesso condicionado; revisar termos.",
+    "source_ids": [
+      "SRC-AI-sesame-csm-1b-1",
+      "SRC-AI-sesame-csm-1b-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sesame-csm-1b",
+    "lock": "DOCUMENTADO",
+    "description": "Síntese vocal; família CSM.",
+    "source_ids": [
+      "SRC-AI-sesame-csm-1b-1",
+      "SRC-AI-sesame-csm-1b-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sesame-csm-1b",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-sesame-csm-1b-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sesame-csm-1b",
+    "lock": "NOT_RUN",
+    "planned": "Usar frase sintética ou voz autorizada; medir inteligibilidade, duração e memória."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sesame-csm-1b",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sesame-csm-1b",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-sesame"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

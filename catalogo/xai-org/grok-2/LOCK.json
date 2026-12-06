@@ -1,0 +1,98 @@
+{
+  "id": "AI-xai-org-grok-2",
+  "name": "grok-2",
+  "vendor": "xai-org",
+  "slug": "grok-2",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-xai-org-grok-2",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/xai-org/grok-2",
+    "artifact_revision": "daf4395a80ad177386cfe39641b64fc12b1d70ed",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-xai-org-grok-2-1",
+      "url": "https://huggingface.co/xai-org/grok-2",
+      "checked_at": "2026-12-06",
+      "revision": "daf4395a80ad177386cfe39641b64fc12b1d70ed",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-xai-org-grok-2-2",
+      "url": "https://huggingface.co/xai-org/grok-2/tree/daf4395a80ad177386cfe39641b64fc12b1d70ed",
+      "checked_at": "2026-12-06",
+      "revision": "daf4395a80ad177386cfe39641b64fc12b1d70ed",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-xai-org-grok-2-3",
+      "url": "https://huggingface.co/xai-org/grok-2/blob/daf4395a80ad177386cfe39641b64fc12b1d70ed/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "daf4395a80ad177386cfe39641b64fc12b1d70ed",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-xai-org-grok-2",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Grok 2; Usage: Serving with SGLang; License). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-xai-org-grok-2-1",
+      "SRC-AI-xai-org-grok-2-2",
+      "SRC-AI-xai-org-grok-2-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-xai-org-grok-2",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: não identificada. Formatos: safetensors; 39 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-xai-org-grok-2-1",
+      "SRC-AI-xai-org-grok-2-2",
+      "SRC-AI-xai-org-grok-2-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-xai-org-grok-2",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família Grok.",
+    "source_ids": [
+      "SRC-AI-xai-org-grok-2-1",
+      "SRC-AI-xai-org-grok-2-2",
+      "SRC-AI-xai-org-grok-2-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-xai-org-grok-2",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença não identificada nos metadados consultados; não presumir redistribuição.",
+    "source_ids": [
+      "SRC-AI-xai-org-grok-2-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-xai-org-grok-2",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-xai-org-grok-2",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-xai-org-grok-2",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-xai-org"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

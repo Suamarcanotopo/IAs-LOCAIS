@@ -10,11 +10,14 @@ Família: **EXAONE**. Especialidade: LLMs. Registros reportados: 50. Consulta: 2
 - [Link declarado pelo perfil](https://github.com/LG-AI-EXAONE)
 
 ## Modelos representativos (até cinco por downloads)
-- [LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct) — ficha individual pendente
+- [LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct) · [Ficha](../../catalogo/lgai-exaone/exaone-3-5-7-8b-instruct/README.md)
 - [LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct) — ficha individual pendente
 - [LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct-AWQ](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct-AWQ) — ficha individual pendente
 - [LGAI-EXAONE/EXAONE-3.5-32B-Instruct](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-32B-Instruct) — ficha individual pendente
 - [LGAI-EXAONE/EXAONE-4.5-33B](https://huggingface.co/LGAI-EXAONE/EXAONE-4.5-33B) — ficha individual pendente
+
+## Fichas vinculadas
+- [EXAONE-3.5-7.8B-Instruct](../../catalogo/lgai-exaone/exaone-3-5-7-8b-instruct/README.md) — Texto e código
 
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

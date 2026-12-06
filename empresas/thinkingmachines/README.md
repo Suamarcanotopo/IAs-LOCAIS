@@ -15,5 +15,8 @@ Família: **Inkling**. Especialidade: Raciocínio multimodal. Registros reportad
 - [thinkingmachines/Inkling-Small](https://huggingface.co/thinkingmachines/Inkling-Small) — ficha individual pendente
 - [thinkingmachines/Inkling-Small-NVFP4](https://huggingface.co/thinkingmachines/Inkling-Small-NVFP4) — ficha individual pendente
 
+## Fichas vinculadas
+- [Inkling-2 Mini](../../catalogo/thinkingmachines/inkling-2-mini/README.md) — Texto e visão
+
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

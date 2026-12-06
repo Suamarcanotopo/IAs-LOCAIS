@@ -1,0 +1,98 @@
+{
+  "id": "AI-huggingface-autoformer-tourism-monthly",
+  "name": "autoformer-tourism-monthly",
+  "vendor": "huggingface",
+  "slug": "autoformer-tourism-monthly",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-huggingface-autoformer-tourism-monthly",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/huggingface/autoformer-tourism-monthly",
+    "artifact_revision": "3801324c8213b225c5ee93ee53f7bfd8094ae7e2",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-huggingface-autoformer-tourism-monthly-1",
+      "url": "https://huggingface.co/huggingface/autoformer-tourism-monthly",
+      "checked_at": "2026-12-06",
+      "revision": "3801324c8213b225c5ee93ee53f7bfd8094ae7e2",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-huggingface-autoformer-tourism-monthly-2",
+      "url": "https://huggingface.co/huggingface/autoformer-tourism-monthly/tree/3801324c8213b225c5ee93ee53f7bfd8094ae7e2",
+      "checked_at": "2026-12-06",
+      "revision": "3801324c8213b225c5ee93ee53f7bfd8094ae7e2",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-huggingface-autoformer-tourism-monthly-3",
+      "url": "https://huggingface.co/huggingface/autoformer-tourism-monthly/blob/3801324c8213b225c5ee93ee53f7bfd8094ae7e2/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "3801324c8213b225c5ee93ee53f7bfd8094ae7e2",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-huggingface-autoformer-tourism-monthly",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Autoformer; Overview). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-huggingface-autoformer-tourism-monthly-1",
+      "SRC-AI-huggingface-autoformer-tourism-monthly-2",
+      "SRC-AI-huggingface-autoformer-tourism-monthly-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-huggingface-autoformer-tourism-monthly",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: bin; 1 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-huggingface-autoformer-tourism-monthly-1",
+      "SRC-AI-huggingface-autoformer-tourism-monthly-2",
+      "SRC-AI-huggingface-autoformer-tourism-monthly-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-huggingface-autoformer-tourism-monthly",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família Autoformer, ecossistema HF.",
+    "source_ids": [
+      "SRC-AI-huggingface-autoformer-tourism-monthly-1",
+      "SRC-AI-huggingface-autoformer-tourism-monthly-2",
+      "SRC-AI-huggingface-autoformer-tourism-monthly-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-huggingface-autoformer-tourism-monthly",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-huggingface-autoformer-tourism-monthly-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-huggingface-autoformer-tourism-monthly",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-huggingface-autoformer-tourism-monthly",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-huggingface-autoformer-tourism-monthly",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-huggingface"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "AI-mistral-mistral-7b-instruct-v0-3",
+  "name": "Mistral-7B-Instruct-v0.3",
+  "vendor": "mistral",
+  "slug": "mistral-7b-instruct-v0-3",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-mistral-mistral-7b-instruct-v0-3",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+    "artifact_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-mistral-mistral-7b-instruct-v0-3-1",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3",
+      "checked_at": "2026-12-06",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-mistral-mistral-7b-instruct-v0-3-2",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/tree/c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "checked_at": "2026-12-06",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-mistral-mistral-7b-instruct-v0-3-3",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3/blob/c170c708c41dac9275d15a8fff4eca08d52bab71/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-mistral-mistral-7b-instruct-v0-3",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Model Card for Mistral-7B-Instruct-v0.3; Installation; Download; Chat; Instruct following; Function calling; Generate with `transformers`). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-1",
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-2",
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-mistral-mistral-7b-instruct-v0-3",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: vllm. Formatos: model, safetensors; 5 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-1",
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-2",
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-mistral-mistral-7b-instruct-v0-3",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família Mistral, Codestral.",
+    "source_ids": [
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-1",
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-2",
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-mistral-mistral-7b-instruct-v0-3",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-mistral-mistral-7b-instruct-v0-3-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-mistral-mistral-7b-instruct-v0-3",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-mistral-mistral-7b-instruct-v0-3",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-mistral-mistral-7b-instruct-v0-3",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-mistralai"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

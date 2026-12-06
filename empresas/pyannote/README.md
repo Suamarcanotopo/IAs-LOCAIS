@@ -18,5 +18,8 @@ Família: **Pyannote**. Especialidade: Diarização. Registros reportados: 17. C
 - [pyannote/segmentation-3.0](https://huggingface.co/pyannote/segmentation-3.0) — ficha individual pendente
 - [pyannote/segmentation](https://huggingface.co/pyannote/segmentation) — ficha individual pendente
 
+## Fichas vinculadas
+- [Pyannote Diarization 3.1](../../catalogo/pyannote/speaker-diarization-3-1/README.md) — Tratamento de áudio
+
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)

@@ -1,0 +1,98 @@
+{
+  "id": "AI-deepseek-deepseek-v3-2",
+  "name": "DeepSeek-V3.2",
+  "vendor": "deepseek",
+  "slug": "deepseek-v3-2",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-deepseek-deepseek-v3-2",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+    "artifact_revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-deepseek-deepseek-v3-2-1",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+      "checked_at": "2026-12-06",
+      "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-deepseek-deepseek-v3-2-2",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/tree/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "checked_at": "2026-12-06",
+      "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-deepseek-deepseek-v3-2-3",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/blob/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-deepseek-deepseek-v3-2",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (DeepSeek-V3.2: Efficient Reasoning & Agentic AI; Introduction; Chat Template; encoding/encoding_dsv32.py; messages -> string; Output: \"<｜begin▁of▁sentence｜><｜User｜>hello<｜Assistant｜></think>Hello! I am DeepSeek.<｜end▁of▁s; string -> tokens). Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-v3-2-1",
+      "SRC-AI-deepseek-deepseek-v3-2-2",
+      "SRC-AI-deepseek-deepseek-v3-2-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-deepseek-deepseek-v3-2",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 163 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-v3-2-1",
+      "SRC-AI-deepseek-deepseek-v3-2-2",
+      "SRC-AI-deepseek-deepseek-v3-2-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-deepseek-deepseek-v3-2",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família DeepSeek.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-v3-2-1",
+      "SRC-AI-deepseek-deepseek-v3-2-2",
+      "SRC-AI-deepseek-deepseek-v3-2-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-deepseek-deepseek-v3-2",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: mit. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-v3-2-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-deepseek-deepseek-v3-2",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-deepseek-deepseek-v3-2",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-deepseek-deepseek-v3-2",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-deepseek-ai"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

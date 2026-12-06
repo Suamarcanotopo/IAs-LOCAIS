@@ -1,0 +1,87 @@
+{
+  "id": "AI-cohere-c4ai-command-r-v01",
+  "name": "c4ai-command-r-v01",
+  "vendor": "cohere",
+  "slug": "c4ai-command-r-v01",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-cohere-c4ai-command-r-v01",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/CohereLabs/c4ai-command-r-v01",
+    "artifact_revision": "760ddb6c203d87ebdbe3c9785b49570e1bf95585",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-cohere-c4ai-command-r-v01-1",
+      "url": "https://huggingface.co/CohereLabs/c4ai-command-r-v01",
+      "checked_at": "2026-12-06",
+      "revision": "760ddb6c203d87ebdbe3c9785b49570e1bf95585",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-cohere-c4ai-command-r-v01-2",
+      "url": "https://huggingface.co/CohereLabs/c4ai-command-r-v01/tree/760ddb6c203d87ebdbe3c9785b49570e1bf95585",
+      "checked_at": "2026-12-06",
+      "revision": "760ddb6c203d87ebdbe3c9785b49570e1bf95585",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-cohere-c4ai-command-r-v01",
+    "lock": "NAO_TESTADO",
+    "steps": "Card não recuperado; leitura obrigatória antes de baixar. Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-cohere-c4ai-command-r-v01-1",
+      "SRC-AI-cohere-c4ai-command-r-v01-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-cohere-c4ai-command-r-v01",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 15 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Acesso condicionado; revisar termos.",
+    "source_ids": [
+      "SRC-AI-cohere-c4ai-command-r-v01-1",
+      "SRC-AI-cohere-c4ai-command-r-v01-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-cohere-c4ai-command-r-v01",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família Command, Aya.",
+    "source_ids": [
+      "SRC-AI-cohere-c4ai-command-r-v01-1",
+      "SRC-AI-cohere-c4ai-command-r-v01-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-cohere-c4ai-command-r-v01",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: cc-by-nc-4.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-cohere-c4ai-command-r-v01-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-cohere-c4ai-command-r-v01",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-cohere-c4ai-command-r-v01",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-cohere-c4ai-command-r-v01",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-coherelabs"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

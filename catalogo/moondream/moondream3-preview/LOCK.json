@@ -1,0 +1,98 @@
+{
+  "id": "AI-moondream-moondream3-preview",
+  "name": "moondream3-preview",
+  "vendor": "moondream",
+  "slug": "moondream3-preview",
+  "category": "Texto e visão",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-moondream-moondream3-preview",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/moondream/moondream3-preview",
+    "artifact_revision": "5112966d1a723413b1c9a1e8bea272b72e647b35",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-moondream-moondream3-preview-1",
+      "url": "https://huggingface.co/moondream/moondream3-preview",
+      "checked_at": "2026-12-06",
+      "revision": "5112966d1a723413b1c9a1e8bea272b72e647b35",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-moondream-moondream3-preview-2",
+      "url": "https://huggingface.co/moondream/moondream3-preview/tree/5112966d1a723413b1c9a1e8bea272b72e647b35",
+      "checked_at": "2026-12-06",
+      "revision": "5112966d1a723413b1c9a1e8bea272b72e647b35",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-moondream-moondream3-preview-3",
+      "url": "https://huggingface.co/moondream/moondream3-preview/blob/5112966d1a723413b1c9a1e8bea272b72e647b35/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "5112966d1a723413b1c9a1e8bea272b72e647b35",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-moondream-moondream3-preview",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Architecture; Usage; Query; Simple VQA; Without reasoning for simple questions; Streaming with custom settings; Stream the answer). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-moondream-moondream3-preview-1",
+      "SRC-AI-moondream-moondream3-preview-2",
+      "SRC-AI-moondream-moondream3-preview-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-moondream-moondream3-preview",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: pt, safetensors; 9 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-moondream-moondream3-preview-1",
+      "SRC-AI-moondream-moondream3-preview-2",
+      "SRC-AI-moondream-moondream3-preview-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-moondream-moondream3-preview",
+    "lock": "DOCUMENTADO",
+    "description": "Interpretação multimodal; família Moondream.",
+    "source_ids": [
+      "SRC-AI-moondream-moondream3-preview-1",
+      "SRC-AI-moondream-moondream3-preview-2",
+      "SRC-AI-moondream-moondream3-preview-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-moondream-moondream3-preview",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: other. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-moondream-moondream3-preview-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-moondream-moondream3-preview",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-moondream-moondream3-preview",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-moondream-moondream3-preview",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-moondream"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

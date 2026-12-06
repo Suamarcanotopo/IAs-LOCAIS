@@ -1,0 +1,98 @@
+{
+  "id": "AI-stepfun-ai-step-3-5-flash",
+  "name": "Step-3.5-Flash",
+  "vendor": "stepfun-ai",
+  "slug": "step-3-5-flash",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-stepfun-ai-step-3-5-flash",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/stepfun-ai/Step-3.5-Flash",
+    "artifact_revision": "ab446a3de5e171ea341227e24bb1f090e1b771f7",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-stepfun-ai-step-3-5-flash-1",
+      "url": "https://huggingface.co/stepfun-ai/Step-3.5-Flash",
+      "checked_at": "2026-12-06",
+      "revision": "ab446a3de5e171ea341227e24bb1f090e1b771f7",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-stepfun-ai-step-3-5-flash-2",
+      "url": "https://huggingface.co/stepfun-ai/Step-3.5-Flash/tree/ab446a3de5e171ea341227e24bb1f090e1b771f7",
+      "checked_at": "2026-12-06",
+      "revision": "ab446a3de5e171ea341227e24bb1f090e1b771f7",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-stepfun-ai-step-3-5-flash-3",
+      "url": "https://huggingface.co/stepfun-ai/Step-3.5-Flash/blob/ab446a3de5e171ea341227e24bb1f090e1b771f7/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "ab446a3de5e171ea341227e24bb1f090e1b771f7",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-stepfun-ai-step-3-5-flash",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Step 3.5 Flash; 1. Introduction; 2. Key Capabilities; 3. Performance; Detailed Benchmarks; Recommended Inference Parameters; 4. Architecture Details). Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto.",
+    "source_ids": [
+      "SRC-AI-stepfun-ai-step-3-5-flash-1",
+      "SRC-AI-stepfun-ai-step-3-5-flash-2",
+      "SRC-AI-stepfun-ai-step-3-5-flash-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-stepfun-ai-step-3-5-flash",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: transformers. Formatos: safetensors; 44 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-stepfun-ai-step-3-5-flash-1",
+      "SRC-AI-stepfun-ai-step-3-5-flash-2",
+      "SRC-AI-stepfun-ai-step-3-5-flash-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-stepfun-ai-step-3-5-flash",
+    "lock": "DOCUMENTADO",
+    "description": "Geração de texto e instruções; família Step.",
+    "source_ids": [
+      "SRC-AI-stepfun-ai-step-3-5-flash-1",
+      "SRC-AI-stepfun-ai-step-3-5-flash-2",
+      "SRC-AI-stepfun-ai-step-3-5-flash-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-stepfun-ai-step-3-5-flash",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apache-2.0. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-stepfun-ai-step-3-5-flash-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-stepfun-ai-step-3-5-flash",
+    "lock": "NOT_RUN",
+    "planned": "Usar prompts benignos PT-BR; medir tokens/s, RAM/VRAM, aderência e contexto."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-stepfun-ai-step-3-5-flash",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-stepfun-ai-step-3-5-flash",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-stepfun-ai"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

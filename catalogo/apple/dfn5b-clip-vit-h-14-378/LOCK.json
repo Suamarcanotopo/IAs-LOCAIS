@@ -1,0 +1,98 @@
+{
+  "id": "AI-apple-dfn5b-clip-vit-h-14-378",
+  "name": "DFN5B-CLIP-ViT-H-14-378",
+  "vendor": "apple",
+  "slug": "dfn5b-clip-vit-h-14-378",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-apple-dfn5b-clip-vit-h-14-378",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/apple/DFN5B-CLIP-ViT-H-14-378",
+    "artifact_revision": "01b771ed0d1395ca5ffdd279897d665ebe00dfd2",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-apple-dfn5b-clip-vit-h-14-378-1",
+      "url": "https://huggingface.co/apple/DFN5B-CLIP-ViT-H-14-378",
+      "checked_at": "2026-12-06",
+      "revision": "01b771ed0d1395ca5ffdd279897d665ebe00dfd2",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-apple-dfn5b-clip-vit-h-14-378-2",
+      "url": "https://huggingface.co/apple/DFN5B-CLIP-ViT-H-14-378/tree/01b771ed0d1395ca5ffdd279897d665ebe00dfd2",
+      "checked_at": "2026-12-06",
+      "revision": "01b771ed0d1395ca5ffdd279897d665ebe00dfd2",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-apple-dfn5b-clip-vit-h-14-378-3",
+      "url": "https://huggingface.co/apple/DFN5B-CLIP-ViT-H-14-378/blob/01b771ed0d1395ca5ffdd279897d665ebe00dfd2/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "01b771ed0d1395ca5ffdd279897d665ebe00dfd2",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-apple-dfn5b-clip-vit-h-14-378",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Model Details; Model Metrics; Model Usage; With OpenCLIP; Citation). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-1",
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-2",
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-apple-dfn5b-clip-vit-h-14-378",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: open_clip. Formatos: bin; 2 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-1",
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-2",
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-apple-dfn5b-clip-vit-h-14-378",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família DepthPro, CLIP.",
+    "source_ids": [
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-1",
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-2",
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-apple-dfn5b-clip-vit-h-14-378",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: apple-amlr. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-apple-dfn5b-clip-vit-h-14-378-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-apple-dfn5b-clip-vit-h-14-378",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-apple-dfn5b-clip-vit-h-14-378",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-apple-dfn5b-clip-vit-h-14-378",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-apple"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

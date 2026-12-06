@@ -112,3 +112,6 @@
 | [Video-R1](https://huggingface.co/Video-R1) | COMUNIDADE | Projeto de pesquisa comunitário. |
 | [OneThink](https://huggingface.co/OneThink) | COMUNIDADE | Organização comunitária. |
 | [OBLITERATUS](https://huggingface.co/OBLITERATUS) | COMUNIDADE | Derivados; não fonte empresarial oficial. |
+
+## R5.2 — fichas individuais
+[Catálogo (147 fichas)](catalogo/INDEX.json) · [Mapa de publicadores e IDs vinculados](empresas/INDEX.json). A coluna Origem é gerada no README; modelos de fonte não confirmada e derivados não recebem rótulo oficial. Os 83 IDs históricos foram preservados.

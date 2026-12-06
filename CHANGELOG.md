@@ -34,3 +34,7 @@
 ## R5.1 — 2026-12-06
 - 78 perfis corporativos/declarados consultados: 47 com selo HF, 2 corroborados por fonte primária, 29 pendentes; 13 perfis separados por não serem fontes corporativas confirmadas. 11.507 registros somados no Hub, não modelos únicos nem instalações; 355 links representativos.
 - README e INDEX explicitam origem; links de modelo rotulados Fonte do publicador, não oficialidade presumida.
+
+## R5.2 — 2026-12-06
+- 64 novas fichas (total 147), incluindo Viggle-Animate e variante BF16 Muse Spark Open, quando não duplicada.
+- Origem de publicadores exibida no índice de modelos, famílias e especialidades nos READMEs de empresas e novos modelos.

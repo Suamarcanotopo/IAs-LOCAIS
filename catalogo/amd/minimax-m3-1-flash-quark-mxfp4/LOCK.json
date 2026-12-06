@@ -1,0 +1,98 @@
+{
+  "id": "AI-amd-minimax-m3-1-flash-quark-mxfp4",
+  "name": "MiniMax-M3.1-Flash-Quark-MXFP4",
+  "vendor": "amd",
+  "slug": "minimax-m3-1-flash-quark-mxfp4",
+  "category": "Pesquisa e modelos especializados",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-amd-minimax-m3-1-flash-quark-mxfp4",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/amd/MiniMax-M3.1-Flash-Quark-MXFP4",
+    "artifact_revision": "8543e8e665210c6866f1f8e6ef93a3b9ebe5718c",
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-1",
+      "url": "https://huggingface.co/amd/MiniMax-M3.1-Flash-Quark-MXFP4",
+      "checked_at": "2026-12-06",
+      "revision": "8543e8e665210c6866f1f8e6ef93a3b9ebe5718c",
+      "lock_status": "METADADOS_HUB_CONFERIDOS",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-2",
+      "url": "https://huggingface.co/amd/MiniMax-M3.1-Flash-Quark-MXFP4/tree/8543e8e665210c6866f1f8e6ef93a3b9ebe5718c",
+      "checked_at": "2026-12-06",
+      "revision": "8543e8e665210c6866f1f8e6ef93a3b9ebe5718c",
+      "lock_status": "REVISAO_HUB_FIXADA_SEM_HASH_PESOS",
+      "kind": "snapshot"
+    },
+    {
+      "id": "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-3",
+      "url": "https://huggingface.co/amd/MiniMax-M3.1-Flash-Quark-MXFP4/blob/8543e8e665210c6866f1f8e6ef93a3b9ebe5718c/README.md",
+      "checked_at": "2026-12-06",
+      "revision": "8543e8e665210c6866f1f8e6ef93a3b9ebe5718c",
+      "lock_status": "CARD_RECUPERADO_SECOES_EXTRAIDAS",
+      "kind": "model_card"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-amd-minimax-m3-1-flash-quark-mxfp4",
+    "lock": "NAO_TESTADO",
+    "steps": "Consultar as instruções do card fixado (Model Overview; Model serving; vLLM; SGLang; Model Quantization; Evaluation; Accuracy). Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação.",
+    "source_ids": [
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-1",
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-2",
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-amd-minimax-m3-1-flash-quark-mxfp4",
+    "lock": "NAO_MEDIDO",
+    "description": "Biblioteca declarada: não identificada. Formatos: safetensors; 49 arquivo(s) com extensão de peso (não número de modelos). RAM/VRAM e compatibilidade AMD não medidas. Sem gate informado; download não testado.",
+    "source_ids": [
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-1",
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-2",
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-amd-minimax-m3-1-flash-quark-mxfp4",
+    "lock": "DOCUMENTADO",
+    "description": "Modelo especializado; finalidade específica no card; família Quark, MXFP4.",
+    "source_ids": [
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-1",
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-2",
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-amd-minimax-m3-1-flash-quark-mxfp4",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença declarada no Hub: other. Conferir texto, direitos de bases/derivados e uso comercial.",
+    "source_ids": [
+      "SRC-AI-amd-minimax-m3-1-flash-quark-mxfp4-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-amd-minimax-m3-1-flash-quark-mxfp4",
+    "lock": "NOT_RUN",
+    "planned": "Executar entrada sintética da tarefa; comparar saída com gabarito, memória e tempo; rejeitar formato inválido, falta de saída ou degradação."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-amd-minimax-m3-1-flash-quark-mxfp4",
+    "lock": "REV_1",
+    "limitation": "Metadados e seções do card não comprovam instalação ou licença; origem classificada no índice empresarial."
+  },
+  "wiring": {
+    "id": "WIRE-AI-amd-minimax-m3-1-flash-quark-mxfp4",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "organization_id": "ORG-HF-amd"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}
