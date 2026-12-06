@@ -22,6 +22,126 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 [Como escolher e instalar com segurança](guias/PRIMEIROS-PASSOS.md) · [Últimas adições e metodologia](CHANGELOG.md)
 
+
+## Curadoria de empresas e organizações no Hugging Face
+
+78 perfis corporativos/declarados consultados: 47 com selo HF, 2 corroborados por fonte primária, 29 pendentes; 13 perfis separados por não serem fontes corporativas confirmadas. 11.507 registros somados no Hub, não modelos únicos nem instalações; 355 links representativos.
+
+Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais.
+
+### Empresas e divisões com selo verificado no Hugging Face
+
+| Empresa | Perfil | Família | Especialidade | Registros Hub |
+|---|---|---|---|---:|
+| Meta | [meta-models](empresas/meta-models/README.md) | Muse | Raciocínio multimodal | 6 |
+| Google | [google](empresas/google/README.md) | Gemma, ViT, TimesFM | LLMs, visão e previsão | 1139 |
+| xAI | [xai-org](empresas/xai-org/README.md) | Grok | Raciocínio e texto | 2 |
+| Anthropic | [Anthropic](empresas/anthropic/README.md) | Claude | Agentes e LLMs; pesos Claude não publicados | 0 |
+| OpenAI | [openai](empresas/openai/README.md) | GPT-OSS, Whisper, CLIP | Texto, áudio, visão | 39 |
+| DeepSeek | [deepseek-ai](empresas/deepseek-ai/README.md) | DeepSeek | Raciocínio e código | 106 |
+| Microsoft | [microsoft](empresas/microsoft/README.md) | Phi, Florence, VibeVoice | Texto, visão, voz | 566 |
+| Mistral AI | [mistralai](empresas/mistralai/README.md) | Mistral, Codestral | Texto e código | 84 |
+| Tencent | [tencent](empresas/tencent/README.md) | Hunyuan, Hy-MT | Texto, vídeo, 3D e tradução | 256 |
+| Baidu | [baidu](empresas/baidu/README.md) | ERNIE, Unlimited | Texto, visão, OCR | 43 |
+| Amazon | [amazon](empresas/amazon/README.md) | Chronos | Previsão e IA | 53 |
+| Apple | [apple](empresas/apple/README.md) | DepthPro, CLIP | Visão e dispositivos | 153 |
+| Cohere | [CohereLabs](empresas/coherelabs/README.md) | Command, Aya | LLMs e recuperação | 55 |
+| Perplexity | [perplexity-ai](empresas/perplexity-ai/README.md) | pplx | Pesquisa e embeddings | 31 |
+| Arcee AI | [arcee-ai](empresas/arcee-ai/README.md) | SuperNova | LLMs e quantização | 204 |
+| Sakana AI | [SakanaAI](empresas/sakanaai/README.md) | TinySwallow | Pesquisa e agentes | 49 |
+| Huawei | [huawei-noah](empresas/huawei-noah/README.md) | TinyBERT | NLP e pesquisa | 38 |
+| Upstage | [upstage](empresas/upstage/README.md) | Solar | LLMs e documentos | 27 |
+| Poolside | [poolside](empresas/poolside/README.md) | Laguna | Código e agentes | 33 |
+| Salesforce | [Salesforce](empresas/salesforce/README.md) | BLIP | Visão e texto | 190 |
+| JetBrains | [JetBrains](empresas/jetbrains/README.md) | Mellum | Código | 46 |
+| Black Forest Labs | [black-forest-labs](empresas/black-forest-labs/README.md) | FLUX | Imagem e edição | 44 |
+| Stability AI | [stabilityai](empresas/stabilityai/README.md) | Stable Diffusion, Stable Audio | Imagem e áudio | 120 |
+| Lightricks | [Lightricks](empresas/lightricks/README.md) | LTX | Vídeo e áudio | 72 |
+| Runway | [runwayml](empresas/runwayml/README.md) | Praxis | Audiovisual e robótica | 10 |
+| Adobe | [adobe](empresas/adobe/README.md) | Firefly, pesquisa | Imagem e vídeo; sem pesos no perfil | 0 |
+| Resemble AI | [ResembleAI](empresas/resembleai/README.md) | Chatterbox | Voz | 21 |
+| Nari Labs | [nari-labs](empresas/nari-labs/README.md) | Dia, NariQ | Voz e LLM | 5 |
+| Pyannote | [pyannote](empresas/pyannote/README.md) | Pyannote | Diarização | 17 |
+| ElevenLabs | [elevenlabs](empresas/elevenlabs/README.md) | ElevenLabs | Voz; sem pesos no perfil | 0 |
+| NVIDIA | [nvidia](empresas/nvidia/README.md) | Nemotron, NVFP4 | Inferência e aceleração | 1085 |
+| AMD | [amd](empresas/amd/README.md) | Quark, MXFP4 | Inferência AMD | 983 |
+| Intel | [Intel](empresas/intel/README.md) | AutoRound | Inferência e quantização | 265 |
+| Qualcomm | [qualcomm](empresas/qualcomm/README.md) | AI Hub | IA em dispositivos | 298 |
+| Cerebras | [cerebras](empresas/cerebras/README.md) | REAP | Inferência e compressão | 39 |
+| Jina AI | [jinaai](empresas/jinaai/README.md) | Jina Embeddings | Busca e embeddings | 124 |
+| Nomic AI | [nomic-ai](empresas/nomic-ai/README.md) | Nomic Embed | Embeddings | 73 |
+| Meta | [meta-llama](empresas/meta-llama/README.md) | Llama | LLM | 70 |
+| Meta | [facebook](empresas/facebook/README.md) | SAM, Contriever, MusicGen | Visão, áudio e pesquisa | 2358 |
+| Baidu | [PaddlePaddle](empresas/paddlepaddle/README.md) | PaddleOCR | OCR e visão | 169 |
+| Intel | [OpenVINO](empresas/openvino/README.md) | OpenVINO | Inferência otimizada | 487 |
+| Suno | [suno](empresas/suno/README.md) | Bark | Áudio e voz | 2 |
+| Arena | [lmarena-ai](empresas/lmarena-ai/README.md) | p2l | Avaliação de modelos | 20 |
+| Ideogram | [ideogram-ai](empresas/ideogram-ai/README.md) | Ideogram | Imagem e tipografia | 3 |
+| Netflix | [netflix](empresas/netflix/README.md) | VOID | Pesquisa de vídeo | 1 |
+| Cloudflare | [Cloudflare](empresas/cloudflare/README.md) | Clef | Infraestrutura e modelos | 5 |
+| Hugging Face | [huggingface](empresas/huggingface/README.md) | Autoformer, ecossistema HF | Ferramentas, pesquisa e modelos | 19 |
+
+### Vínculo corroborado por fonte primária, sem selo HF
+
+| Empresa | Perfil | Família | Especialidade | Registros Hub |
+|---|---|---|---|---:|
+| Moonshot AI | [moonshotai](empresas/moonshotai/README.md) | Kimi | Agentes e multimodal | 20 |
+| Viggle AI | [Viggle](empresas/viggle/README.md) | Viggle-Animate, Remake | Animação e substituição de personagens | 5 |
+
+### Vínculo declarado — não considerar oficial confirmado
+
+| Empresa | Perfil | Família | Especialidade | Registros Hub |
+|---|---|---|---|---:|
+| Alibaba | [Qwen](empresas/qwen/README.md) | Qwen | Texto, código, visão | 471 |
+| Z.ai | [zai-org](empresas/zai-org/README.md) | GLM, CogVideo | LLM e vídeo | 154 |
+| MiniMax | [MiniMaxAI](empresas/minimaxai/README.md) | MiniMax, H3 | Texto e vídeo | 24 |
+| IBM | [ibm-granite](empresas/ibm-granite/README.md) | Granite | LLM, documentos, embeddings | 259 |
+| ByteDance | [ByteDance](empresas/bytedance/README.md) | LatentSync | Multimodal, lip sync | 57 |
+| Thinking Machines Lab | [thinkingmachines](empresas/thinkingmachines/README.md) | Inkling | Raciocínio multimodal | 10 |
+| StepFun | [stepfun-ai](empresas/stepfun-ai/README.md) | Step | LLM multimodal | 54 |
+| Xiaomi | [XiaomiMiMo](empresas/xiaomimimo/README.md) | MiMo | LLMs e raciocínio | 30 |
+| LG AI Research | [LGAI-EXAONE](empresas/lgai-exaone/README.md) | EXAONE | LLMs | 50 |
+| Sarvam AI | [sarvamai](empresas/sarvamai/README.md) | Sarvam | Tradução e multilinguismo | 17 |
+| Zyphra | [Zyphra](empresas/zyphra/README.md) | Zamba, Zonos | LLM e voz | 41 |
+| Sand AI | [sand-ai](empresas/sand-ai/README.md) | MAGI | Vídeo | 2 |
+| BRIA AI | [briaai](empresas/briaai/README.md) | RMBG | Imagem e segmentação | 31 |
+| HiDream AI | [HiDream-ai](empresas/hidream-ai/README.md) | HiDream | Imagem | 14 |
+| Kuaishou | [KlingTeam](empresas/klingteam/README.md) | Kling, LivePortrait | Vídeo e animação | 27 |
+| Sesame AI | [sesame](empresas/sesame/README.md) | CSM | Voz conversacional | 1 |
+| Alibaba | [Wan-AI](empresas/wan-ai/README.md) | Wan | Vídeo | 27 |
+| Alibaba | [Tongyi-MAI](empresas/tongyi-mai/README.md) | Z-Image | Imagem | 5 |
+| Amazon | [Amazon-FMR](empresas/amazon-fmr/README.md) | Ergo | LLM | 4 |
+| ByteDance | [ByteDance-Seed](empresas/bytedance-seed/README.md) | UI-TARS, Seed | Agentes multimodais | 63 |
+| Kuaishou | [Kwai-Kolors](empresas/kwai-kolors/README.md) | Kolors | Imagem | 10 |
+| IBM | [ibm-research](empresas/ibm-research/README.md) | MoLFormer | Pesquisa científica | 376 |
+| SAP | [SAP](empresas/sap/README.md) | RPT | IA tabular empresarial | 8 |
+| Google | [deepmind](empresas/deepmind/README.md) | Perceiver | Pesquisa multimodal | 6 |
+| ByteDance | [bytedance-research](empresas/bytedance-research/README.md) | LVFace | Visão e pesquisa | 32 |
+| Moondream | [moondream](empresas/moondream/README.md) | Moondream | Visão computacional | 14 |
+| OrcaRouter | [orcarouter](empresas/orcarouter/README.md) | Qwen derivados | Variantes; vínculo pendente | 57 |
+| Nous Research | [NousResearch](empresas/nousresearch/README.md) | Hermes | LLM e agentes | 127 |
+| Comfy Org | [Comfy-Org](empresas/comfy-org/README.md) | ComfyUI | Workflows e conversões | 101 |
+
+### Fora da lista oficial
+
+| Perfil | Classificação | Motivo |
+|---|---|---|
+| [Anthropic-ai-Claude](https://huggingface.co/Anthropic-ai-Claude) | CONTA_PESSOAL_NAO_OFICIAL | Não é o perfil corporativo Anthropic. |
+| [KaituoFeng](https://huggingface.co/KaituoFeng) | CONTA_PESSOAL | Não é organização empresarial. |
+| [pliny-the-prompter](https://huggingface.co/pliny-the-prompter) | CONTA_PESSOAL | Publicador individual. |
+| [FastVideo](https://huggingface.co/FastVideo) | COMUNIDADE | Projeto comunitário. |
+| [docling-project](https://huggingface.co/docling-project) | COMUNIDADE | Projeto colaborativo; IBM tem perfil próprio. |
+| [chatgpt](https://huggingface.co/chatgpt) | NAO_CONFIRMADO | Nome semelhante ao produto; OpenAI é o perfil corporativo. |
+| [openai-community](https://huggingface.co/openai-community) | COMUNIDADE | Não é o perfil openai. |
+| [Agents-MCP-Hackathon](https://huggingface.co/Agents-MCP-Hackathon) | COMUNIDADE | Evento/comunidade. |
+| [context-course](https://huggingface.co/context-course) | EDUCACIONAL | Curso. |
+| [agents-course](https://huggingface.co/agents-course) | EDUCACIONAL | Curso. |
+| [Video-R1](https://huggingface.co/Video-R1) | COMUNIDADE | Projeto de pesquisa comunitário. |
+| [OneThink](https://huggingface.co/OneThink) | COMUNIDADE | Organização comunitária. |
+| [OBLITERATUS](https://huggingface.co/OBLITERATUS) | COMUNIDADE | Derivados; não fonte empresarial oficial. |
+
+[Diretório por empresa](empresas/README.md) · [Índice de organizações](empresas/INDEX.json)
+
 <!-- INDEX:BEGIN -->
 **Estado:** 83 fichas documentais; nenhuma instalação homologada nesta revisão.
 
@@ -31,169 +151,169 @@ Biblioteca de modelos locais, ferramentas e referências oficiais em português.
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [SAM 3D Body DINOv3](catalogo/meta/sam-3d-body-dinov3/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/facebook/sam-3d-body-dinov3) |
-| [Hunyuan3D 2.1](catalogo/tencent/hunyuan3d-2-1/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/tencent/Hunyuan3D-2.1) |
+| [SAM 3D Body DINOv3](catalogo/meta/sam-3d-body-dinov3/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/facebook/sam-3d-body-dinov3) |
+| [Hunyuan3D 2.1](catalogo/tencent/hunyuan3d-2-1/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/tencent/Hunyuan3D-2.1) |
 
 ### Design vetorial
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Unlimited-SVG](catalogo/baidu/unlimited-svg/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/baidu/Unlimited-SVG) |
+| [Unlimited-SVG](catalogo/baidu/unlimited-svg/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/baidu/Unlimited-SVG) |
 
 ### Edição de imagens
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Qwen Image Edit](catalogo/alibaba/qwen-image-edit/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen-Image-Edit) |
-| [FLUX.3 Image Klein Comfy](catalogo/black-forest-labs/flux-3-image-klein-comfy/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) |
+| [Qwen Image Edit](catalogo/alibaba/qwen-image-edit/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen-Image-Edit) |
+| [FLUX.3 Image Klein Comfy](catalogo/black-forest-labs/flux-3-image-klein-comfy/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) |
 
 ### Embeddings e RAG
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Qwen3 Embedding 0.6B](catalogo/alibaba/qwen3-embedding-0-6b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) |
-| [BGE-M3](catalogo/baai/bge-m3/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/BAAI/bge-m3) |
-| [BGE Reranker v2 M3](catalogo/baai/bge-reranker-v2-m3/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/BAAI/bge-reranker-v2-m3) |
-| [Mistral Multimodal Embed 1B](catalogo/mistral/multimodal-embed-1b/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) |
-| [Nomic Embed Text v1.5](catalogo/nomic-ai/nomic-embed-text-v1-5/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) |
+| [Qwen3 Embedding 0.6B](catalogo/alibaba/qwen3-embedding-0-6b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B) |
+| [BGE-M3](catalogo/baai/bge-m3/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/BAAI/bge-m3) |
+| [BGE Reranker v2 M3](catalogo/baai/bge-reranker-v2-m3/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/BAAI/bge-reranker-v2-m3) |
+| [Mistral Multimodal Embed 1B](catalogo/mistral/multimodal-embed-1b/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) |
+| [Nomic Embed Text v1.5](catalogo/nomic-ai/nomic-embed-text-v1-5/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) |
 
 ### Ferramentas
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/Comfy-Org/ComfyUI) |
-| [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ggml-org/llama.cpp) |
-| [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/ollama/ollama) |
-| [ComfyUI-Zluda (fork comunitário)](catalogo/patientx/comfyui-zluda/README.md) | AMD / Windows — experimental | [Fonte oficial](https://github.com/patientx/ComfyUI-Zluda) |
-| [MagiAttention](catalogo/sand-ai/magiattention/README.md) | Infraestrutura NVIDIA / cluster — candidato | [Fonte oficial](https://github.com/SandAI-org/MagiAttention) |
-| [MagiCompiler](catalogo/sand-ai/magicompiler/README.md) | Infraestrutura NVIDIA — candidato | [Fonte oficial](https://github.com/SandAI-org/MagiCompiler) |
-| [ZLUDA](catalogo/vosen/zluda/README.md) | AMD / CUDA experimental | [Fonte oficial](https://github.com/vosen/ZLUDA) |
+| [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/Comfy-Org/ComfyUI) |
+| [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/ggml-org/llama.cpp) |
+| [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/ollama/ollama) |
+| [ComfyUI-Zluda (fork comunitário)](catalogo/patientx/comfyui-zluda/README.md) | AMD / Windows — experimental | [Fonte do publicador](https://github.com/patientx/ComfyUI-Zluda) |
+| [MagiAttention](catalogo/sand-ai/magiattention/README.md) | Infraestrutura NVIDIA / cluster — candidato | [Fonte do publicador](https://github.com/SandAI-org/MagiAttention) |
+| [MagiCompiler](catalogo/sand-ai/magicompiler/README.md) | Infraestrutura NVIDIA — candidato | [Fonte do publicador](https://github.com/SandAI-org/MagiCompiler) |
+| [ZLUDA](catalogo/vosen/zluda/README.md) | AMD / CUDA experimental | [Fonte do publicador](https://github.com/vosen/ZLUDA) |
 
 ### Imagem
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Z-Image Turbo](catalogo/alibaba/z-image-turbo/README.md) | PC avançado / AMD — candidato | [Fonte oficial](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) |
-| [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
-| [Ming Image 0.2 Design](catalogo/inclusionai/ming-image-0-2-design/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
-| [Nemotron Labs Image 30B A3B](catalogo/nvidia/nemotron-labs-image-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) |
-| [Stable Diffusion XL Base 1.0](catalogo/stabilityai/sdxl-base-1-0/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
-| [Stable Diffusion 1.5](catalogo/stabilityai/stable-diffusion-1-5/README.md) | PC pessoal / AMD — candidato | [Fonte oficial](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) |
-| [Stable Diffusion 3.5 Medium](catalogo/stabilityai/stable-diffusion-3-5-medium/README.md) | PC avançado / AMD — candidato | [Fonte oficial](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium) |
+| [Z-Image Turbo](catalogo/alibaba/z-image-turbo/README.md) | PC avançado / AMD — candidato | [Fonte do publicador](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) |
+| [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
+| [Ming Image 0.2 Design](catalogo/inclusionai/ming-image-0-2-design/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
+| [Nemotron Labs Image 30B A3B](catalogo/nvidia/nemotron-labs-image-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) |
+| [Stable Diffusion XL Base 1.0](catalogo/stabilityai/sdxl-base-1-0/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
+| [Stable Diffusion 1.5](catalogo/stabilityai/stable-diffusion-1-5/README.md) | PC pessoal / AMD — candidato | [Fonte do publicador](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) |
+| [Stable Diffusion 3.5 Medium](catalogo/stabilityai/stable-diffusion-3-5-medium/README.md) | PC avançado / AMD — candidato | [Fonte do publicador](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium) |
 
 ### Música e efeitos sonoros
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [ACE-Step V1 3.5B](catalogo/ace-music/ace-step-v1-3-5b/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/ACE-Music/ACE-Step-v1-3.5B) |
-| [MusicGen Small](catalogo/meta/musicgen-small/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/facebook/musicgen-small) |
-| [Stable Audio Open 1.0](catalogo/stabilityai/stable-audio-open-1-0/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/stabilityai/stable-audio-open-1.0) |
+| [ACE-Step V1 3.5B](catalogo/ace-music/ace-step-v1-3-5b/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/ACE-Music/ACE-Step-v1-3.5B) |
+| [MusicGen Small](catalogo/meta/musicgen-small/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/facebook/musicgen-small) |
+| [Stable Audio Open 1.0](catalogo/stabilityai/stable-audio-open-1-0/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/stabilityai/stable-audio-open-1.0) |
 
 ### OCR e documentos
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Granite Docling v2 2B](catalogo/ibm/granite-docling-v2-2b/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/ibm-granite/granite-docling-v2-2b) |
-| [OCRia Nano 1](catalogo/llamaindex/ocria-nano-1/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/llamaindex/OCRia-nano-1) |
-| [PaddleOCR](catalogo/paddlepaddle/paddleocr/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md) |
+| [Granite Docling v2 2B](catalogo/ibm/granite-docling-v2-2b/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/ibm-granite/granite-docling-v2-2b) |
+| [OCRia Nano 1](catalogo/llamaindex/ocria-nano-1/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/llamaindex/OCRia-nano-1) |
+| [PaddleOCR](catalogo/paddlepaddle/paddleocr/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/PaddlePaddle/PaddleOCR/blob/main/docs/index.en.md) |
 
 ### Profundidade e visão
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [DepthPro 2](catalogo/apple/depthpro2/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/apple/DepthPro2) |
-| [OmniParser V2](catalogo/microsoft/omniparser-v2/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/microsoft/OmniParser-v2.0) |
+| [DepthPro 2](catalogo/apple/depthpro2/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/apple/DepthPro2) |
+| [OmniParser V2](catalogo/microsoft/omniparser-v2/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/microsoft/OmniParser-v2.0) |
 
 ### Restauração de imagens
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Kandinsky ImageSR 2.0](catalogo/kandinskylab/kandinsky-imagesr-2-0/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) |
+| [Kandinsky ImageSR 2.0](catalogo/kandinskylab/kandinsky-imagesr-2-0/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) |
 
 ### Segmentação
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [BRIA RMBG 2.0](catalogo/bria/rmbg-2-0/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/briaai/RMBG-2.0) |
-| [SAM 3](catalogo/meta/sam3/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/facebook/sam3) |
+| [BRIA RMBG 2.0](catalogo/bria/rmbg-2-0/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/briaai/RMBG-2.0) |
+| [SAM 3](catalogo/meta/sam3/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/facebook/sam3) |
 
 ### Texto e código
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Qwen3 8B](catalogo/alibaba/qwen3-8b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3-8B) |
-| [Qwen3 Coder 30B A3B](catalogo/alibaba/qwen3-coder-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) |
-| [Amazon Ergo](catalogo/amazon/ergo/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/Amazon-FMR/Ergo) |
+| [Qwen3 8B](catalogo/alibaba/qwen3-8b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-8B) |
+| [Qwen3 Coder 30B A3B](catalogo/alibaba/qwen3-coder-30b-a3b/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) |
+| [Amazon Ergo](catalogo/amazon/ergo/README.md) | Servidor / cluster | [Fonte do publicador](https://huggingface.co/Amazon-FMR/Ergo) |
 | [Claude](catalogo/anthropic/claude/README.md) | Referência — sem pesos confirmados | [Referência](https://platform.claude.com/docs/en/intro) |
-| [DeepSeek R1 Distill Qwen 7B](catalogo/deepseek/r1-distill-qwen-7b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) |
-| [SmolLM3 3B](catalogo/huggingface/smollm3-3b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) |
-| [LFM2 1.2B](catalogo/liquidai/lfm2-1-2b/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/LiquidAI/LFM2-1.2B) |
-| [Llama 3.2 3B Instruct](catalogo/meta/llama-3-2-3b-instruct/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) |
-| [Phi-4](catalogo/microsoft/phi-4/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/microsoft/phi-4) |
-| [Phi-4 Mini Instruct](catalogo/microsoft/phi-4-mini-instruct/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/microsoft/Phi-4-mini-instruct) |
-| [Ministral 3 3B Instruct](catalogo/mistral/ministral-3-3b-instruct/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512) |
-| [GPT-OSS 120B](catalogo/openai/gpt-oss-120b/README.md) | Servidor / estação avançada — candidato | [Fonte oficial](https://huggingface.co/openai/gpt-oss-120b) |
-| [GPT-OSS 20B](catalogo/openai/gpt-oss-20b/README.md) | PC avançado | [Fonte oficial](https://huggingface.co/openai/gpt-oss-20b) |
-| [Ternary Bonsai 2.5 27B GGUF](catalogo/prism-ml/ternary-bonsai-2-5-27b-gguf/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) |
+| [DeepSeek R1 Distill Qwen 7B](catalogo/deepseek/r1-distill-qwen-7b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) |
+| [SmolLM3 3B](catalogo/huggingface/smollm3-3b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) |
+| [LFM2 1.2B](catalogo/liquidai/lfm2-1-2b/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/LiquidAI/LFM2-1.2B) |
+| [Llama 3.2 3B Instruct](catalogo/meta/llama-3-2-3b-instruct/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) |
+| [Phi-4](catalogo/microsoft/phi-4/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/microsoft/phi-4) |
+| [Phi-4 Mini Instruct](catalogo/microsoft/phi-4-mini-instruct/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/microsoft/Phi-4-mini-instruct) |
+| [Ministral 3 3B Instruct](catalogo/mistral/ministral-3-3b-instruct/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512) |
+| [GPT-OSS 120B](catalogo/openai/gpt-oss-120b/README.md) | Servidor / estação avançada — candidato | [Fonte do publicador](https://huggingface.co/openai/gpt-oss-120b) |
+| [GPT-OSS 20B](catalogo/openai/gpt-oss-20b/README.md) | PC avançado | [Fonte do publicador](https://huggingface.co/openai/gpt-oss-20b) |
+| [Ternary Bonsai 2.5 27B GGUF](catalogo/prism-ml/ternary-bonsai-2-5-27b-gguf/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) |
 
 ### Texto e visão
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Qwen3.8 27B](catalogo/alibaba/qwen3-8-27b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3.8-27B) |
-| [Qwen4 35B A3B](catalogo/alibaba/qwen4-35b-a3b/README.md) | Servidor / PC avançado — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| [Qwen4 35B A3B GGUF](catalogo/ggml-org/qwen4-35b-a3b-gguf/README.md) | PC avançado / híbrido — candidato | [Fonte oficial](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF) |
-| [Gemma 3 4B IT](catalogo/google/gemma-3-4b-it/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/google/gemma-3-4b-it) |
-| [Gemma 4 E4B IT](catalogo/google/gemma-4-e4b-it/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/google/gemma-4-E4B-it) |
-| [Muse Spark Open 816B](catalogo/meta/muse-spark-open/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4) |
-| [Kimi K3](catalogo/moonshotai/kimi-k3/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/moonshotai/Kimi-K3) |
-| [Kimi K3.1 Pro](catalogo/moonshotai/kimi-k3-1-pro/README.md) | Servidor / cluster | [Fonte oficial](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
-| [Qwen4 35B A3B Uncensored GGUF](catalogo/openuncensored/qwen4-35b-a3b-uncensored-gguf/README.md) | PC avançado / híbrido — candidato | [Fonte oficial](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) |
-| [Inkling-2 Mini](catalogo/thinkingmachines/inkling-2-mini/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
+| [Qwen3.8 27B](catalogo/alibaba/qwen3-8-27b/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3.8-27B) |
+| [Qwen4 35B A3B](catalogo/alibaba/qwen4-35b-a3b/README.md) | Servidor / PC avançado — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| [Qwen4 35B A3B GGUF](catalogo/ggml-org/qwen4-35b-a3b-gguf/README.md) | PC avançado / híbrido — candidato | [Fonte do publicador](https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF) |
+| [Gemma 3 4B IT](catalogo/google/gemma-3-4b-it/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/google/gemma-3-4b-it) |
+| [Gemma 4 E4B IT](catalogo/google/gemma-4-e4b-it/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/google/gemma-4-E4B-it) |
+| [Muse Spark Open 816B](catalogo/meta/muse-spark-open/README.md) | Servidor / cluster | [Fonte do publicador](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B-NVFP4) |
+| [Kimi K3](catalogo/moonshotai/kimi-k3/README.md) | Servidor / cluster | [Fonte do publicador](https://huggingface.co/moonshotai/Kimi-K3) |
+| [Kimi K3.1 Pro](catalogo/moonshotai/kimi-k3-1-pro/README.md) | Servidor / cluster | [Fonte do publicador](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
+| [Qwen4 35B A3B Uncensored GGUF](catalogo/openuncensored/qwen4-35b-a3b-uncensored-gguf/README.md) | PC avançado / híbrido — candidato | [Fonte do publicador](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF) |
+| [Inkling-2 Mini](catalogo/thinkingmachines/inkling-2-mini/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 
 ### Transcrição
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Paraformer ZH](catalogo/funasr/paraformer-zh/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/funasr/paraformer-zh) |
-| [Whisper](catalogo/openai/whisper/README.md) | PC pessoal — candidato | [Fonte oficial](https://github.com/openai/whisper) |
-| [Whisper Large V3 Turbo](catalogo/openai/whisper-large-v3-turbo/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/openai/whisper-large-v3-turbo) |
-| [Faster Whisper Large V3](catalogo/systran/faster-whisper-large-v3/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/Systran/faster-whisper-large-v3) |
+| [Paraformer ZH](catalogo/funasr/paraformer-zh/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/funasr/paraformer-zh) |
+| [Whisper](catalogo/openai/whisper/README.md) | PC pessoal — candidato | [Fonte do publicador](https://github.com/openai/whisper) |
+| [Whisper Large V3 Turbo](catalogo/openai/whisper-large-v3-turbo/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/openai/whisper-large-v3-turbo) |
+| [Faster Whisper Large V3](catalogo/systran/faster-whisper-large-v3/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/Systran/faster-whisper-large-v3) |
 
 ### Tratamento de áudio
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Inworld Voice Isolator](catalogo/inworld/voice-isolator/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/inworld/voice-isolator) |
-| [Pyannote Diarization 3.1](catalogo/pyannote/speaker-diarization-3-1/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/pyannote/speaker-diarization-3.1) |
+| [Inworld Voice Isolator](catalogo/inworld/voice-isolator/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/inworld/voice-isolator) |
+| [Pyannote Diarization 3.1](catalogo/pyannote/speaker-diarization-3-1/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/pyannote/speaker-diarization-3.1) |
 
 ### Voz
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [Qwen3-TTS](catalogo/alibaba/qwen3-tts/README.md) | PC avançado — candidato | [Fonte oficial](https://github.com/QwenLM/Qwen3-TTS) |
-| [Qwen3 TTS 0.6B Base](catalogo/alibaba/qwen3-tts-0-6b-base/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base) |
-| [Libra TTS](catalogo/ekam/libra-tts/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/Ekam/Libra-TTS) |
-| [Kokoro 82M](catalogo/hexgrad/kokoro-82m/README.md) | PC pessoal — candidato | [Fonte oficial](https://huggingface.co/hexgrad/Kokoro-82M) |
-| [Haru 4B](catalogo/higurashi-ai/haru-4b/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/higurashi-ai/Haru-4B) |
-| [VibeVoice Realtime 0.5B](catalogo/microsoft/vibevoice-realtime-0-5b/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B) |
-| [Dia 1.6B](catalogo/nari-labs/dia-1-6b/README.md) | PC avançado — candidato | [Fonte oficial](https://huggingface.co/nari-labs/Dia-1.6B) |
-| [Chatterbox](catalogo/resembleai/chatterbox/README.md) | PC pessoal / avançado — candidato | [Fonte oficial](https://huggingface.co/ResembleAI/chatterbox) |
+| [Qwen3-TTS](catalogo/alibaba/qwen3-tts/README.md) | PC avançado — candidato | [Fonte do publicador](https://github.com/QwenLM/Qwen3-TTS) |
+| [Qwen3 TTS 0.6B Base](catalogo/alibaba/qwen3-tts-0-6b-base/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base) |
+| [Libra TTS](catalogo/ekam/libra-tts/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/Ekam/Libra-TTS) |
+| [Kokoro 82M](catalogo/hexgrad/kokoro-82m/README.md) | PC pessoal — candidato | [Fonte do publicador](https://huggingface.co/hexgrad/Kokoro-82M) |
+| [Haru 4B](catalogo/higurashi-ai/haru-4b/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/higurashi-ai/Haru-4B) |
+| [VibeVoice Realtime 0.5B](catalogo/microsoft/vibevoice-realtime-0-5b/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B) |
+| [Dia 1.6B](catalogo/nari-labs/dia-1-6b/README.md) | PC avançado — candidato | [Fonte do publicador](https://huggingface.co/nari-labs/Dia-1.6B) |
+| [Chatterbox](catalogo/resembleai/chatterbox/README.md) | PC pessoal / avançado — candidato | [Fonte do publicador](https://huggingface.co/ResembleAI/chatterbox) |
 
 ### Vídeo
 
 | IA ou ferramenta | Perfil | Guia e fonte |
 |---|---|---|
-| [LTX-2.5](catalogo/lightricks/ltx-2-5/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/Lightricks/LTX-2.5) |
-| [LTX-Video](catalogo/lightricks/ltx-video/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Lightricks/ComfyUI-LTXVideo) |
-| [daVinci-MagiHuman 15B](catalogo/sand-ai/davinci-magihuman/README.md) | Servidor / estação avançada — candidato | [Fonte oficial](https://huggingface.co/GAIR/daVinci-MagiHuman) |
+| [LTX-2.5](catalogo/lightricks/ltx-2-5/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/Lightricks/LTX-2.5) |
+| [LTX-Video](catalogo/lightricks/ltx-video/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://github.com/Lightricks/ComfyUI-LTXVideo) |
+| [daVinci-MagiHuman 15B](catalogo/sand-ai/davinci-magihuman/README.md) | Servidor / estação avançada — candidato | [Fonte do publicador](https://huggingface.co/GAIR/daVinci-MagiHuman) |
 | [GAGA-1 (referência externa)](catalogo/sand-ai/gaga-1/README.md) | Referência — sem pesos confirmados | [Referência](https://sand.ai/about-us/) |
-| [MAGI-1 / 1.1 — família de checkpoints](catalogo/sand-ai/magi-1/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/sand-ai/MAGI-1) |
+| [MAGI-1 / 1.1 — família de checkpoints](catalogo/sand-ai/magi-1/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/sand-ai/MAGI-1) |
 | [MAGI-2 480B (referência externa)](catalogo/sand-ai/magi-2-480b/README.md) | Referência — sem pesos confirmados | [Referência](https://sand.ai/blog/magi-2) |
-| [MAGI-2 Preview 114B](catalogo/sand-ai/magi-2-preview/README.md) | Servidor / cluster — candidato | [Fonte oficial](https://huggingface.co/sand-ai/MAGI-2-preview) |
-| [HunyuanVideo 1.5](catalogo/tencent/hunyuanvideo-1-5/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/tencent/HunyuanVideo-1.5) |
-| [Wan 2.2](catalogo/wan/wan-2-2/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://github.com/Wan-Video/Wan2.2) |
-| [CogVideoX 5B](catalogo/zai/cogvideox-5b/README.md) | PC avançado / servidor — candidato | [Fonte oficial](https://huggingface.co/zai-org/CogVideoX-5b) |
+| [MAGI-2 Preview 114B](catalogo/sand-ai/magi-2-preview/README.md) | Servidor / cluster — candidato | [Fonte do publicador](https://huggingface.co/sand-ai/MAGI-2-preview) |
+| [HunyuanVideo 1.5](catalogo/tencent/hunyuanvideo-1-5/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/tencent/HunyuanVideo-1.5) |
+| [Wan 2.2](catalogo/wan/wan-2-2/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://github.com/Wan-Video/Wan2.2) |
+| [CogVideoX 5B](catalogo/zai/cogvideox-5b/README.md) | PC avançado / servidor — candidato | [Fonte do publicador](https://huggingface.co/zai-org/CogVideoX-5b) |
 
 <!-- INDEX:END -->
 

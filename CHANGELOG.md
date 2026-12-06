@@ -30,3 +30,7 @@
 ## R4.3 — 2026-12-06
 - 8 fichas novas: Qwen4 base, GGUF, derivado comunitário, ZLUDA, ComfyUI-Zluda, SD1.5, SD3.5 Medium e Z-Image Turbo; 83 fichas.
 - Guia AMD com fontes primárias e candidatos não testados, sem duplicar fichas existentes.
+
+## R5.1 — 2026-12-06
+- 78 perfis corporativos/declarados consultados: 47 com selo HF, 2 corroborados por fonte primária, 29 pendentes; 13 perfis separados por não serem fontes corporativas confirmadas. 11.507 registros somados no Hub, não modelos únicos nem instalações; 355 links representativos.
+- README e INDEX explicitam origem; links de modelo rotulados Fonte do publicador, não oficialidade presumida.

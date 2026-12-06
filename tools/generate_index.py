@@ -14,7 +14,7 @@ for c in cats:
     lines=[f"### {c}","","| IA ou ferramenta | Perfil | Guia e fonte |","|---|---|---|"]
     for i in items:
         if i["category"]!=c: continue
-        label="Referência" if i["status"]=="REFERENCIA_SEM_PESOS" else "Fonte oficial"
+        label="Referência" if i["status"]=="REFERENCIA_SEM_PESOS" else "Fonte do publicador"
         lines.append(f'| [{i["name"]}]({i["path"]}/README.md) | {i["tier"]} | [{label}]({i["url"]}) |')
     tables.append("\n".join(lines))
 block+="\n\n".join(tables)+"\n\n"

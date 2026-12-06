@@ -25,3 +25,6 @@ Commit c2404e7c86a2279009a03860f52b90debd6e32dd: [GitHub Actions #46950595720](h
 
 ## R4.3 — 2026-12-06 — Qwen4 e AMD
 Baseline 41dad72042c493fd6d0ed6e8b5aca2d14fc5b6c8. 8 fichas novas (3 Qwen/derivado, 2 ferramentas, 3 modelos visuais), total 83. Guia AMD com prioridade de backend nativo, fork experimental e comparação com modelo original. Nenhum modelo/driver instalado. Fontes consultadas, licença integral, revisão/hash e execução pendentes. Preservar 75 registros; sem alteração no ListOFprompts ou Render-creators. Gate JS positivo e contraprovas de duplicação e referência órfã; revisão independente NOT_RUN. Rollback por revert.
+
+## R5.1 — 2026-12-06 — diretório de publicadores
+Baseline 9e37207f8470eb0c2cbcad77c15d2e94bbbee70f. 78 perfis corporativos/declarados consultados: 47 com selo HF, 2 corroborados por fonte primária, 29 pendentes; 13 perfis separados por não serem fontes corporativas confirmadas. 11.507 registros somados no Hub, não modelos únicos nem instalações; 355 links representativos. 83 fichas e IDs anteriores preservados; expansão individual em lote seguinte. Somente evidência pública de perfis; sem publicar associação pessoal de seguimento. Nenhuma instalação, auditoria independente ou licença integral comprovada. CI pendente. Rollback por revert.

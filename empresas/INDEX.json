@@ -1,0 +1,2522 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-06",
+  "classification_policy": "Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais.",
+  "items": [
+    {
+      "id": "ORG-HF-meta-models",
+      "name": "Meta Inc.",
+      "company": "Meta",
+      "family": "Muse",
+      "specialty": "Raciocínio multimodal",
+      "profile": "meta-models",
+      "url": "https://huggingface.co/meta-models",
+      "models_url": "https://huggingface.co/meta-models/models",
+      "source": "https://huggingface.co/api/organizations/meta-models/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://ai.meta.com/"
+      ],
+      "model_count_reported": 6,
+      "sample_models": [
+        "meta-models/Muse-Spark-Open-816B-A42B-NVFP4",
+        "meta-models/Muse-Glimmer-30B-GGUF",
+        "meta-models/Muse-Glimmer-30B",
+        "meta-models/Muse-Spark-Open-816B-A42B",
+        "meta-models/Muse-Glimmer-30B-assistant"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/meta-models/README.md",
+      "catalogue_ids": [
+        "AI-meta-muse-spark-open"
+      ]
+    },
+    {
+      "id": "ORG-HF-google",
+      "name": "Google",
+      "company": "Google",
+      "family": "Gemma, ViT, TimesFM",
+      "specialty": "LLMs, visão e previsão",
+      "profile": "google",
+      "url": "https://huggingface.co/google",
+      "models_url": "https://huggingface.co/google/models",
+      "source": "https://huggingface.co/api/organizations/google/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://github.com/google-research/timesfm",
+        "https://github.com/google/maxtext",
+        "https://github.com/google/jax",
+        "https://github.com/keras-team/keras"
+      ],
+      "model_count_reported": 1139,
+      "sample_models": [
+        "google/vit-base-patch16-224",
+        "google/gemma-4-31B-it",
+        "google/gemma-4-26B-A4B-it",
+        "google/gemma-4-E4B-it",
+        "google/gemma-4-E2B-it"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/google/README.md",
+      "catalogue_ids": [
+        "AI-google-gemma-3-4b-it",
+        "AI-google-gemma-4-e4b-it"
+      ]
+    },
+    {
+      "id": "ORG-HF-xai-org",
+      "name": "xAI",
+      "company": "xAI",
+      "family": "Grok",
+      "specialty": "Raciocínio e texto",
+      "profile": "xai-org",
+      "url": "https://huggingface.co/xai-org",
+      "models_url": "https://huggingface.co/xai-org/models",
+      "source": "https://huggingface.co/api/organizations/xai-org/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://x.ai",
+        "https://github.com/xai-org"
+      ],
+      "model_count_reported": 2,
+      "sample_models": [
+        "xai-org/grok-2",
+        "xai-org/grok-1"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/xai-org/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-anthropic",
+      "name": "Anthropic",
+      "company": "Anthropic",
+      "family": "Claude",
+      "specialty": "Agentes e LLMs; pesos Claude não publicados",
+      "profile": "Anthropic",
+      "url": "https://huggingface.co/Anthropic",
+      "models_url": "https://huggingface.co/Anthropic/models",
+      "source": "https://huggingface.co/api/organizations/Anthropic/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://anthropic.com",
+        "https://github.com/anthropics"
+      ],
+      "model_count_reported": 0,
+      "sample_models": [],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/anthropic/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-openai",
+      "name": "OpenAI",
+      "company": "OpenAI",
+      "family": "GPT-OSS, Whisper, CLIP",
+      "specialty": "Texto, áudio, visão",
+      "profile": "openai",
+      "url": "https://huggingface.co/openai",
+      "models_url": "https://huggingface.co/openai/models",
+      "source": "https://huggingface.co/api/organizations/openai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://openai.com/",
+        "https://cookbook.openai.com/topic/gpt-oss",
+        "https://openai.com/index/introducing-gpt-oss",
+        "https://github.com/openai/gpt-oss"
+      ],
+      "model_count_reported": 39,
+      "sample_models": [
+        "openai/clip-vit-base-patch32",
+        "openai/clip-vit-large-patch14",
+        "openai/gpt-oss-20b",
+        "openai/whisper-base",
+        "openai/whisper-large-v3-turbo"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/openai/README.md",
+      "catalogue_ids": [
+        "AI-openai-gpt-oss-120b",
+        "AI-openai-gpt-oss-20b",
+        "AI-openai-whisper-large-v3-turbo"
+      ]
+    },
+    {
+      "id": "ORG-HF-qwen",
+      "name": "Qwen",
+      "company": "Alibaba",
+      "family": "Qwen",
+      "specialty": "Texto, código, visão",
+      "profile": "Qwen",
+      "url": "https://huggingface.co/Qwen",
+      "models_url": "https://huggingface.co/Qwen/models",
+      "source": "https://huggingface.co/api/organizations/Qwen/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://qwen.ai/",
+        "https://github.com/QwenLM",
+        "https://chat.qwen.ai/"
+      ],
+      "model_count_reported": 471,
+      "sample_models": [
+        "Qwen/Qwen3-4B-Instruct-2507",
+        "Qwen/Qwen3-14B",
+        "Qwen/Qwen3-0.6B",
+        "Qwen/Qwen3.8-27B-FP8",
+        "Qwen/Qwen3-8B"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/qwen/README.md",
+      "catalogue_ids": [
+        "AI-alibaba-qwen-image-edit",
+        "AI-alibaba-qwen3-8-27b",
+        "AI-alibaba-qwen3-8b",
+        "AI-alibaba-qwen3-coder-30b-a3b",
+        "AI-alibaba-qwen3-embedding-0-6b",
+        "AI-alibaba-qwen3-tts-0-6b-base",
+        "AI-alibaba-qwen4-35b-a3b"
+      ]
+    },
+    {
+      "id": "ORG-HF-deepseek-ai",
+      "name": "DeepSeek",
+      "company": "DeepSeek",
+      "family": "DeepSeek",
+      "specialty": "Raciocínio e código",
+      "profile": "deepseek-ai",
+      "url": "https://huggingface.co/deepseek-ai",
+      "models_url": "https://huggingface.co/deepseek-ai/models",
+      "source": "https://huggingface.co/api/organizations/deepseek-ai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.deepseek.com/",
+        "https://github.com/deepseek-ai"
+      ],
+      "model_count_reported": 106,
+      "sample_models": [
+        "deepseek-ai/DeepSeek-V3.2",
+        "deepseek-ai/DeepSeek-R1",
+        "deepseek-ai/DeepSeek-OCR",
+        "deepseek-ai/DeepSeek-V4-Flash-0731",
+        "deepseek-ai/DeepSeek-V3"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/deepseek-ai/README.md",
+      "catalogue_ids": [
+        "AI-deepseek-r1-distill-qwen-7b"
+      ]
+    },
+    {
+      "id": "ORG-HF-microsoft",
+      "name": "Microsoft",
+      "company": "Microsoft",
+      "family": "Phi, Florence, VibeVoice",
+      "specialty": "Texto, visão, voz",
+      "profile": "microsoft",
+      "url": "https://huggingface.co/microsoft",
+      "models_url": "https://huggingface.co/microsoft/models",
+      "source": "https://huggingface.co/api/organizations/microsoft/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.microsoft.com/en-us/research/",
+        "https://github.com/microsoft"
+      ],
+      "model_count_reported": 566,
+      "sample_models": [
+        "microsoft/Florence-2-base",
+        "microsoft/mdeberta-v3-base",
+        "microsoft/wavlm-large",
+        "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
+        "microsoft/TRELLIS.2-4B"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/microsoft/README.md",
+      "catalogue_ids": [
+        "AI-microsoft-omniparser-v2",
+        "AI-microsoft-phi-4",
+        "AI-microsoft-phi-4-mini-instruct",
+        "AI-microsoft-vibevoice-realtime-0-5b"
+      ]
+    },
+    {
+      "id": "ORG-HF-mistralai",
+      "name": "Mistral",
+      "company": "Mistral AI",
+      "family": "Mistral, Codestral",
+      "specialty": "Texto e código",
+      "profile": "mistralai",
+      "url": "https://huggingface.co/mistralai",
+      "models_url": "https://huggingface.co/mistralai/models",
+      "source": "https://huggingface.co/api/organizations/mistralai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://mistral.ai",
+        "https://github.com/mistralai",
+        "https://mistral.ai/products/forge/"
+      ],
+      "model_count_reported": 84,
+      "sample_models": [
+        "mistralai/Mistral-7B-Instruct-v0.3",
+        "mistralai/Voxtral-Mini-4B-Realtime-2602",
+        "mistralai/Mistral-7B-Instruct-v0.2",
+        "mistralai/Voxtral-Mini-3B-2507",
+        "mistralai/Mistral-7B-v0.3"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/mistralai/README.md",
+      "catalogue_ids": [
+        "AI-mistral-ministral-3-3b-instruct",
+        "AI-mistral-multimodal-embed-1b"
+      ]
+    },
+    {
+      "id": "ORG-HF-moonshotai",
+      "name": "Moonshot AI",
+      "company": "Moonshot AI",
+      "family": "Kimi",
+      "specialty": "Agentes e multimodal",
+      "profile": "moonshotai",
+      "url": "https://huggingface.co/moonshotai",
+      "models_url": "https://huggingface.co/moonshotai/models",
+      "source": "https://huggingface.co/api/organizations/moonshotai/overview",
+      "status": "CORROBORADO_FONTE_PRIMARIA",
+      "verified_hf": false,
+      "corporate_evidence": "https://github.com/MoonshotAI/Kimi-K2.5/blob/master/README.md",
+      "declared_links": [
+        "https://www.moonshot.ai",
+        "https://github.com/moonshotai"
+      ],
+      "model_count_reported": 20,
+      "sample_models": [
+        "moonshotai/Kimi-K3",
+        "moonshotai/Kimi-K2.7-Code",
+        "moonshotai/Kimi-K2.5",
+        "moonshotai/Kimi-K2-Instruct",
+        "moonshotai/Kimi-K3.1-Pro"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/moonshotai/README.md",
+      "catalogue_ids": [
+        "AI-moonshotai-kimi-k3",
+        "AI-moonshotai-kimi-k3-1-pro"
+      ]
+    },
+    {
+      "id": "ORG-HF-zai-org",
+      "name": "Z.ai",
+      "company": "Z.ai",
+      "family": "GLM, CogVideo",
+      "specialty": "LLM e vídeo",
+      "profile": "zai-org",
+      "url": "https://huggingface.co/zai-org",
+      "models_url": "https://huggingface.co/zai-org/models",
+      "source": "https://huggingface.co/api/organizations/zai-org/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://github.com/zai-org",
+        "https://github.com/zai-org/GLM-5",
+        "https://github.com/zai-org/GLM-4.5",
+        "https://github.com/zai-org/GLM-V"
+      ],
+      "model_count_reported": 154,
+      "sample_models": [
+        "zai-org/GLM-5.3-Flash",
+        "zai-org/GLM-OCR",
+        "zai-org/GLM-5.2",
+        "zai-org/GLM-4.7-Flash",
+        "zai-org/GLM-5.3"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/zai-org/README.md",
+      "catalogue_ids": [
+        "AI-zai-cogvideox-5b"
+      ]
+    },
+    {
+      "id": "ORG-HF-minimaxai",
+      "name": "MiniMax",
+      "company": "MiniMax",
+      "family": "MiniMax, H3",
+      "specialty": "Texto e vídeo",
+      "profile": "MiniMaxAI",
+      "url": "https://huggingface.co/MiniMaxAI",
+      "models_url": "https://huggingface.co/MiniMaxAI/models",
+      "source": "https://huggingface.co/api/organizations/MiniMaxAI/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.minimax.io",
+        "https://github.com/MiniMax-AI"
+      ],
+      "model_count_reported": 24,
+      "sample_models": [
+        "MiniMaxAI/MiniMax-H3",
+        "MiniMaxAI/MiniMax-H3-Image",
+        "MiniMaxAI/MiniMax-M3",
+        "MiniMaxAI/MiniMax-M2.5",
+        "MiniMaxAI/MiniMax-M2.7"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/minimaxai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-tencent",
+      "name": "Tencent",
+      "company": "Tencent",
+      "family": "Hunyuan, Hy-MT",
+      "specialty": "Texto, vídeo, 3D e tradução",
+      "profile": "tencent",
+      "url": "https://huggingface.co/tencent",
+      "models_url": "https://huggingface.co/tencent/models",
+      "source": "https://huggingface.co/api/organizations/tencent/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [],
+      "model_count_reported": 256,
+      "sample_models": [
+        "tencent/Hy-MT2-7B-GGUF",
+        "tencent/HunyuanOCR",
+        "tencent/Hy-MT2-1.8B-GGUF",
+        "tencent/Hunyuan3D-2",
+        "tencent/HY-MT1.5-1.8B-GGUF"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/tencent/README.md",
+      "catalogue_ids": [
+        "AI-tencent-hunyuan3d-2-1",
+        "AI-tencent-hunyuanvideo-1-5"
+      ]
+    },
+    {
+      "id": "ORG-HF-baidu",
+      "name": "BAIDU",
+      "company": "Baidu",
+      "family": "ERNIE, Unlimited",
+      "specialty": "Texto, visão, OCR",
+      "profile": "baidu",
+      "url": "https://huggingface.co/baidu",
+      "models_url": "https://huggingface.co/baidu/models",
+      "source": "https://huggingface.co/api/organizations/baidu/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.baidu.com/",
+        "https://github.com/baidu",
+        "https://ernie.baidu.com/blog/posts/ernie-image/",
+        "https://ernie.baidu.com/blog/posts/ernie4.5/"
+      ],
+      "model_count_reported": 43,
+      "sample_models": [
+        "baidu/Unlimited-OCR",
+        "baidu/Unlimited-OCR-2",
+        "baidu/ERNIE-4.5-21B-A3B-Thinking",
+        "baidu/Unlimited-SVG",
+        "baidu/ERNIE-4.5-21B-A3B-PT"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/baidu/README.md",
+      "catalogue_ids": [
+        "AI-baidu-unlimited-svg"
+      ]
+    },
+    {
+      "id": "ORG-HF-amazon",
+      "name": "Amazon",
+      "company": "Amazon",
+      "family": "Chronos",
+      "specialty": "Previsão e IA",
+      "profile": "amazon",
+      "url": "https://huggingface.co/amazon",
+      "models_url": "https://huggingface.co/amazon/models",
+      "source": "https://huggingface.co/api/organizations/amazon/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://aws.amazon.com/",
+        "https://github.com/aws",
+        "https://aws.amazon.com/machine-learning/containers/?trk=c3dc34cd-802d-4e58-a828-ab2419db0259&sc_channel=el",
+        "https://www.aboutamazon.com/amazon-ergo"
+      ],
+      "model_count_reported": 53,
+      "sample_models": [
+        "amazon/chronos-2",
+        "amazon/chronos-bolt-small",
+        "amazon/chronos-bolt-base",
+        "amazon/chronos-t5-base",
+        "amazon/chronos-t5-tiny"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/amazon/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-ibm-granite",
+      "name": "IBM Granite",
+      "company": "IBM",
+      "family": "Granite",
+      "specialty": "LLM, documentos, embeddings",
+      "profile": "ibm-granite",
+      "url": "https://huggingface.co/ibm-granite",
+      "models_url": "https://huggingface.co/ibm-granite/models",
+      "source": "https://huggingface.co/api/organizations/ibm-granite/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://github.com/IBM-Granite",
+        "https://www.ibm.com/granite/docs/models/granite",
+        "https://www.ibm.com/granite/playground",
+        "https://github.com/ibm-granite"
+      ],
+      "model_count_reported": 259,
+      "sample_models": [
+        "ibm-granite/granite-embedding-small-english-r2",
+        "ibm-granite/granite-timeseries-patchtst-fm-r2",
+        "ibm-granite/granite-timeseries-ttm-r3",
+        "ibm-granite/granite-docling-258M",
+        "ibm-granite/granite-4.1-30b-fp8"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/ibm-granite/README.md",
+      "catalogue_ids": [
+        "AI-ibm-granite-docling-v2-2b"
+      ]
+    },
+    {
+      "id": "ORG-HF-apple",
+      "name": "Apple",
+      "company": "Apple",
+      "family": "DepthPro, CLIP",
+      "specialty": "Visão e dispositivos",
+      "profile": "apple",
+      "url": "https://huggingface.co/apple",
+      "models_url": "https://huggingface.co/apple/models",
+      "source": "https://huggingface.co/api/organizations/apple/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.apple.com/",
+        "https://github.com/apple",
+        "https://developer.apple.com/machine-learning/core-ml/",
+        "https://developer.apple.com/machine-learning/models/"
+      ],
+      "model_count_reported": 153,
+      "sample_models": [
+        "apple/DFN5B-CLIP-ViT-H-14-378",
+        "apple/DFN2B-CLIP-ViT-L-14",
+        "apple/DFN2B-CLIP-ViT-L-14-39B",
+        "apple/MobileCLIP-S2-OpenCLIP",
+        "apple/coreml-depth-anything-v2-small"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/apple/README.md",
+      "catalogue_ids": [
+        "AI-apple-depthpro2"
+      ]
+    },
+    {
+      "id": "ORG-HF-bytedance",
+      "name": "ByteDance",
+      "company": "ByteDance",
+      "family": "LatentSync",
+      "specialty": "Multimodal, lip sync",
+      "profile": "ByteDance",
+      "url": "https://huggingface.co/ByteDance",
+      "models_url": "https://huggingface.co/ByteDance/models",
+      "source": "https://huggingface.co/api/organizations/ByteDance/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.bytedance.com/",
+        "https://github.com/ByteDance"
+      ],
+      "model_count_reported": 57,
+      "sample_models": [
+        "ByteDance/LatentSync-1.6",
+        "ByteDance/LatentSync-1.5",
+        "ByteDance/SDXL-Lightning",
+        "ByteDance/Hyper-SD",
+        "ByteDance/AnimateDiff-Lightning"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/bytedance/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-coherelabs",
+      "name": "Cohere Labs",
+      "company": "Cohere",
+      "family": "Command, Aya",
+      "specialty": "LLMs e recuperação",
+      "profile": "CohereLabs",
+      "url": "https://huggingface.co/CohereLabs",
+      "models_url": "https://huggingface.co/CohereLabs/models",
+      "source": "https://huggingface.co/api/organizations/CohereLabs/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://cohere.com/research",
+        "https://github.com/Cohere-Labs",
+        "https://trustcenter.cohere.com/"
+      ],
+      "model_count_reported": 55,
+      "sample_models": [
+        "CohereLabs/c4ai-command-r-v01",
+        "CohereLabs/cohere-transcribe-arabic-07-2026",
+        "CohereLabs/cohere-transcribe-03-2026",
+        "CohereLabs/tiny-aya-global",
+        "CohereLabs/North-Micro-Vision-Instruct"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/coherelabs/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-thinkingmachines",
+      "name": "Thinking Machines Lab",
+      "company": "Thinking Machines Lab",
+      "family": "Inkling",
+      "specialty": "Raciocínio multimodal",
+      "profile": "thinkingmachines",
+      "url": "https://huggingface.co/thinkingmachines",
+      "models_url": "https://huggingface.co/thinkingmachines/models",
+      "source": "https://huggingface.co/api/organizations/thinkingmachines/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://thinkingmachines.ai"
+      ],
+      "model_count_reported": 10,
+      "sample_models": [
+        "thinkingmachines/Inkling-2-Mini",
+        "thinkingmachines/Inkling-2-Small",
+        "thinkingmachines/Inkling",
+        "thinkingmachines/Inkling-Small",
+        "thinkingmachines/Inkling-Small-NVFP4"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/thinkingmachines/README.md",
+      "catalogue_ids": [
+        "AI-thinkingmachines-inkling-2-mini"
+      ]
+    },
+    {
+      "id": "ORG-HF-stepfun-ai",
+      "name": "StepFun",
+      "company": "StepFun",
+      "family": "Step",
+      "specialty": "LLM multimodal",
+      "profile": "stepfun-ai",
+      "url": "https://huggingface.co/stepfun-ai",
+      "models_url": "https://huggingface.co/stepfun-ai/models",
+      "source": "https://huggingface.co/api/organizations/stepfun-ai/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.stepfun.com/",
+        "https://github.com/stepfun-ai"
+      ],
+      "model_count_reported": 54,
+      "sample_models": [
+        "stepfun-ai/Step-3.5-Flash",
+        "stepfun-ai/GOT-OCR-2.0-hf",
+        "stepfun-ai/GOT-OCR2_0",
+        "stepfun-ai/step3",
+        "stepfun-ai/Step-3.7-Flash-GGUF"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/stepfun-ai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-perplexity-ai",
+      "name": "Perplexity",
+      "company": "Perplexity",
+      "family": "pplx",
+      "specialty": "Pesquisa e embeddings",
+      "profile": "perplexity-ai",
+      "url": "https://huggingface.co/perplexity-ai",
+      "models_url": "https://huggingface.co/perplexity-ai/models",
+      "source": "https://huggingface.co/api/organizations/perplexity-ai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.perplexity.ai/"
+      ],
+      "model_count_reported": 31,
+      "sample_models": [
+        "perplexity-ai/pplx-embed-v1-0.6b",
+        "perplexity-ai/PII-Tracer-GGUF",
+        "perplexity-ai/pplx-computer-qwen-3-8-27b-dflash2-gguf-20260826",
+        "perplexity-ai/PII-Tracer-MLX",
+        "perplexity-ai/PII-Tracer"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/perplexity-ai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-xiaomimimo",
+      "name": "Xiaomi MiMo",
+      "company": "Xiaomi",
+      "family": "MiMo",
+      "specialty": "LLMs e raciocínio",
+      "profile": "XiaomiMiMo",
+      "url": "https://huggingface.co/XiaomiMiMo",
+      "models_url": "https://huggingface.co/XiaomiMiMo/models",
+      "source": "https://huggingface.co/api/organizations/XiaomiMiMo/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://mimo.xiaomi.com/"
+      ],
+      "model_count_reported": 30,
+      "sample_models": [
+        "XiaomiMiMo/MiMo-V2.6-Flash-RL",
+        "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+        "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
+        "XiaomiMiMo/MiMo-V2.6-Pro-RL",
+        "XiaomiMiMo/MiMo-7B-RL"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/xiaomimimo/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-lgai-exaone",
+      "name": "LG AI Research",
+      "company": "LG AI Research",
+      "family": "EXAONE",
+      "specialty": "LLMs",
+      "profile": "LGAI-EXAONE",
+      "url": "https://huggingface.co/LGAI-EXAONE",
+      "models_url": "https://huggingface.co/LGAI-EXAONE/models",
+      "source": "https://huggingface.co/api/organizations/LGAI-EXAONE/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.lgresearch.ai/",
+        "https://github.com/LG-AI-EXAONE"
+      ],
+      "model_count_reported": 50,
+      "sample_models": [
+        "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
+        "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct",
+        "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct-AWQ",
+        "LGAI-EXAONE/EXAONE-3.5-32B-Instruct",
+        "LGAI-EXAONE/EXAONE-4.5-33B"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/lgai-exaone/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-sarvamai",
+      "name": "Sarvam AI",
+      "company": "Sarvam AI",
+      "family": "Sarvam",
+      "specialty": "Tradução e multilinguismo",
+      "profile": "sarvamai",
+      "url": "https://huggingface.co/sarvamai",
+      "models_url": "https://huggingface.co/sarvamai/models",
+      "source": "https://huggingface.co/api/organizations/sarvamai/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.sarvam.ai/"
+      ],
+      "model_count_reported": 17,
+      "sample_models": [
+        "sarvamai/sarvam-translate",
+        "sarvamai/sarvam-30b",
+        "sarvamai/sarvam-1",
+        "sarvamai/sarvam-m",
+        "sarvamai/sarvam-105b"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/sarvamai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-arcee-ai",
+      "name": "Arcee AI",
+      "company": "Arcee AI",
+      "family": "SuperNova",
+      "specialty": "LLMs e quantização",
+      "profile": "arcee-ai",
+      "url": "https://huggingface.co/arcee-ai",
+      "models_url": "https://huggingface.co/arcee-ai/models",
+      "source": "https://huggingface.co/api/organizations/arcee-ai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://arcee.ai",
+        "https://github.com/arcee-ai",
+        "https://github.com/arcee-ai/mergekit"
+      ],
+      "model_count_reported": 204,
+      "sample_models": [
+        "arcee-ai/SuperNova-Medius-GGUF",
+        "arcee-ai/Homunculus-GGUF",
+        "arcee-ai/Trinity-Mini",
+        "arcee-ai/Trinity-Mini-GGUF",
+        "arcee-ai/AFM-4.5B"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/arcee-ai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-zyphra",
+      "name": "Zyphra",
+      "company": "Zyphra",
+      "family": "Zamba, Zonos",
+      "specialty": "LLM e voz",
+      "profile": "Zyphra",
+      "url": "https://huggingface.co/Zyphra",
+      "models_url": "https://huggingface.co/Zyphra/models",
+      "source": "https://huggingface.co/api/organizations/Zyphra/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.zyphra.com/",
+        "https://github.com/Zyphra"
+      ],
+      "model_count_reported": 41,
+      "sample_models": [
+        "Zyphra/ZONOS3-Mini",
+        "Zyphra/ZAYA1-VL-8B",
+        "Zyphra/ZONOS2-GGUF",
+        "Zyphra/Zonos-v0.1-transformer",
+        "Zyphra/Zamba2-7B-Instruct"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/zyphra/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-sakanaai",
+      "name": "Sakana AI",
+      "company": "Sakana AI",
+      "family": "TinySwallow",
+      "specialty": "Pesquisa e agentes",
+      "profile": "SakanaAI",
+      "url": "https://huggingface.co/SakanaAI",
+      "models_url": "https://huggingface.co/SakanaAI/models",
+      "source": "https://huggingface.co/api/organizations/SakanaAI/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://sakana.ai/",
+        "https://github.com/SakanaAI"
+      ],
+      "model_count_reported": 49,
+      "sample_models": [
+        "SakanaAI/TinySwallow-1.5B-Instruct-GGUF",
+        "SakanaAI/TinySwallow-1.5B-Instruct",
+        "SakanaAI/TinySwallow-1.5B",
+        "SakanaAI/kame",
+        "SakanaAI/Metom"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/sakanaai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-huawei-noah",
+      "name": "HUAWEI Noah's Ark Lab",
+      "company": "Huawei",
+      "family": "TinyBERT",
+      "specialty": "NLP e pesquisa",
+      "profile": "huawei-noah",
+      "url": "https://huggingface.co/huawei-noah",
+      "models_url": "https://huggingface.co/huawei-noah/models",
+      "source": "https://huggingface.co/api/organizations/huawei-noah/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "http://www.noahlab.com.hk/",
+        "https://github.com/huawei-noah"
+      ],
+      "model_count_reported": 38,
+      "sample_models": [
+        "huawei-noah/TinyBERT_General_4L_312D",
+        "huawei-noah/TinyBERT_General_6L_768D",
+        "huawei-noah/TinyBERT_4L_zh",
+        "huawei-noah/TinyBERT_6L_zh",
+        "huawei-noah/DynaBERT_MNLI"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/huawei-noah/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-upstage",
+      "name": "upstage",
+      "company": "Upstage",
+      "family": "Solar",
+      "specialty": "LLMs e documentos",
+      "profile": "upstage",
+      "url": "https://huggingface.co/upstage",
+      "models_url": "https://huggingface.co/upstage/models",
+      "source": "https://huggingface.co/api/organizations/upstage/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://upstage.ai",
+        "https://github.com/upstageai",
+        "https://console.upstage.ai/",
+        "https://upstage.ai/careers"
+      ],
+      "model_count_reported": 27,
+      "sample_models": [
+        "upstage/Solar-Open-100B",
+        "upstage/Solar-Open2-250B",
+        "upstage/SOLAR-10.7B-Instruct-v1.0",
+        "upstage/SOLAR-0-70b-16bit",
+        "upstage/SOLAR-10.7B-v1.0"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/upstage/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-poolside",
+      "name": "Poolside",
+      "company": "Poolside",
+      "family": "Laguna",
+      "specialty": "Código e agentes",
+      "profile": "poolside",
+      "url": "https://huggingface.co/poolside",
+      "models_url": "https://huggingface.co/poolside/models",
+      "source": "https://huggingface.co/api/organizations/poolside/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://poolside.ai/",
+        "https://github.com/poolsideai",
+        "https://poolside.ai/models",
+        "https://poolside.ai/assets/laguna/laguna-m1-xs2-technical-report.pdf"
+      ],
+      "model_count_reported": 33,
+      "sample_models": [
+        "poolside/Laguna-XS.2",
+        "poolside/Laguna-XS-2.1",
+        "poolside/Laguna-S-2.1",
+        "poolside/Laguna-M.1",
+        "poolside/Laguna-S-2.1-NVFP4"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/poolside/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-salesforce",
+      "name": "Salesforce AI Research",
+      "company": "Salesforce",
+      "family": "BLIP",
+      "specialty": "Visão e texto",
+      "profile": "Salesforce",
+      "url": "https://huggingface.co/Salesforce",
+      "models_url": "https://huggingface.co/Salesforce/models",
+      "source": "https://huggingface.co/api/organizations/Salesforce/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.salesforceairesearch.com/",
+        "https://github.com/Salesforce"
+      ],
+      "model_count_reported": 190,
+      "sample_models": [
+        "Salesforce/blip-image-captioning-base",
+        "Salesforce/blip-vqa-base",
+        "Salesforce/blip-image-captioning-large",
+        "Salesforce/blip2-opt-2.7b",
+        "Salesforce/Llama-xLAM-2-8b-fc-r"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/salesforce/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-jetbrains",
+      "name": "JetBrains",
+      "company": "JetBrains",
+      "family": "Mellum",
+      "specialty": "Código",
+      "profile": "JetBrains",
+      "url": "https://huggingface.co/JetBrains",
+      "models_url": "https://huggingface.co/JetBrains/models",
+      "source": "https://huggingface.co/api/organizations/JetBrains/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.jetbrains.com/",
+        "https://github.com/JetBrains",
+        "https://www.jetbrains.com/research/",
+        "https://blog.jetbrains.com/blog/tag/ai-assistant/"
+      ],
+      "model_count_reported": 46,
+      "sample_models": [
+        "JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF",
+        "JetBrains/Mellum2.1-12B-A2.5B-Thinking",
+        "JetBrains/Mellum2.1-12B-A2.5B-Instruct-GGUF",
+        "JetBrains/Mellum2-12B-A2.5B-Instruct-GGUF-Q4_K_M",
+        "JetBrains/Qwen3.8-3.6-27B-blend-GGUF"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/jetbrains/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-black-forest-labs",
+      "name": "Black Forest Labs",
+      "company": "Black Forest Labs",
+      "family": "FLUX",
+      "specialty": "Imagem e edição",
+      "profile": "black-forest-labs",
+      "url": "https://huggingface.co/black-forest-labs",
+      "models_url": "https://huggingface.co/black-forest-labs/models",
+      "source": "https://huggingface.co/api/organizations/black-forest-labs/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://bfl.ai",
+        "https://github.com/black-forest-labs"
+      ],
+      "model_count_reported": 44,
+      "sample_models": [
+        "black-forest-labs/flux-3-image-klein-comfy",
+        "black-forest-labs/FLUX.2-klein-4b-fp8",
+        "black-forest-labs/FLUX.2-klein-base-4B",
+        "black-forest-labs/FLUX.2-klein-4B",
+        "black-forest-labs/FLUX.1-dev"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/black-forest-labs/README.md",
+      "catalogue_ids": [
+        "AI-black-forest-labs-flux-1-schnell",
+        "AI-black-forest-labs-flux-3-image-klein-comfy"
+      ]
+    },
+    {
+      "id": "ORG-HF-stabilityai",
+      "name": "Stability AI",
+      "company": "Stability AI",
+      "family": "Stable Diffusion, Stable Audio",
+      "specialty": "Imagem e áudio",
+      "profile": "stabilityai",
+      "url": "https://huggingface.co/stabilityai",
+      "models_url": "https://huggingface.co/stabilityai/models",
+      "source": "https://huggingface.co/api/organizations/stabilityai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://stability.ai/license",
+        "https://github.com/Stability-AI"
+      ],
+      "model_count_reported": 120,
+      "sample_models": [
+        "stabilityai/stable-diffusion-xl-base-1.0",
+        "stabilityai/stable-fast-3d",
+        "stabilityai/sdxl-turbo",
+        "stabilityai/TripoSR",
+        "stabilityai/sd-vae-ft-mse"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/stabilityai/README.md",
+      "catalogue_ids": [
+        "AI-stabilityai-sdxl-base-1-0",
+        "AI-stabilityai-stable-audio-open-1-0",
+        "AI-stabilityai-stable-diffusion-3-5-medium"
+      ]
+    },
+    {
+      "id": "ORG-HF-lightricks",
+      "name": "LTX.io",
+      "company": "Lightricks",
+      "family": "LTX",
+      "specialty": "Vídeo e áudio",
+      "profile": "Lightricks",
+      "url": "https://huggingface.co/Lightricks",
+      "models_url": "https://huggingface.co/Lightricks/models",
+      "source": "https://huggingface.co/api/organizations/Lightricks/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.ltx.io/",
+        "https://github.com/Lightricks"
+      ],
+      "model_count_reported": 72,
+      "sample_models": [
+        "Lightricks/LTX-2.5",
+        "Lightricks/LTX-Video",
+        "Lightricks/LTX-2.3",
+        "Lightricks/LTX-2.3-fp8",
+        "Lightricks/LTX-2"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/lightricks/README.md",
+      "catalogue_ids": [
+        "AI-lightricks-ltx-2-5"
+      ]
+    },
+    {
+      "id": "ORG-HF-sand-ai",
+      "name": "Sand AI",
+      "company": "Sand AI",
+      "family": "MAGI",
+      "specialty": "Vídeo",
+      "profile": "sand-ai",
+      "url": "https://huggingface.co/sand-ai",
+      "models_url": "https://huggingface.co/sand-ai/models",
+      "source": "https://huggingface.co/api/organizations/sand-ai/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "http://sand.ai",
+        "https://github.com/SandAI-org"
+      ],
+      "model_count_reported": 2,
+      "sample_models": [
+        "sand-ai/MAGI-1",
+        "sand-ai/MAGI-2-preview"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/sand-ai/README.md",
+      "catalogue_ids": [
+        "AI-sand-ai-magi-1",
+        "AI-sand-ai-magi-2-preview"
+      ]
+    },
+    {
+      "id": "ORG-HF-briaai",
+      "name": "BRIA AI",
+      "company": "BRIA AI",
+      "family": "RMBG",
+      "specialty": "Imagem e segmentação",
+      "profile": "briaai",
+      "url": "https://huggingface.co/briaai",
+      "models_url": "https://huggingface.co/briaai/models",
+      "source": "https://huggingface.co/api/organizations/briaai/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://bria.ai/",
+        "https://github.com/Bria-AI",
+        "https://catalog.bria.ai/image-editing/remove-background/sandbox",
+        "https://platform.bria.ai"
+      ],
+      "model_count_reported": 31,
+      "sample_models": [
+        "briaai/RMBG-2.0",
+        "briaai/RMBG-1.4",
+        "briaai/RMBG-3.0-Comfy",
+        "briaai/Fibo-Edit",
+        "briaai/FIBO-vlm"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/briaai/README.md",
+      "catalogue_ids": [
+        "AI-bria-rmbg-2-0"
+      ]
+    },
+    {
+      "id": "ORG-HF-hidream-ai",
+      "name": "HiDream.ai",
+      "company": "HiDream AI",
+      "family": "HiDream",
+      "specialty": "Imagem",
+      "profile": "HiDream-ai",
+      "url": "https://huggingface.co/HiDream-ai",
+      "models_url": "https://huggingface.co/HiDream-ai/models",
+      "source": "https://huggingface.co/api/organizations/HiDream-ai/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://vivago.ai/",
+        "https://github.com/HiDream-ai"
+      ],
+      "model_count_reported": 14,
+      "sample_models": [
+        "HiDream-ai/HiDream-O1-Image",
+        "HiDream-ai/HiDream-I1-Fast",
+        "HiDream-ai/HiDream-I1-Full",
+        "HiDream-ai/HiDream-O1-Image-Dev",
+        "HiDream-ai/HiDream-O1-Image-Dev-2604"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/hidream-ai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-klingteam",
+      "name": "KlingAI Research",
+      "company": "Kuaishou",
+      "family": "Kling, LivePortrait",
+      "specialty": "Vídeo e animação",
+      "profile": "KlingTeam",
+      "url": "https://huggingface.co/KlingTeam",
+      "models_url": "https://huggingface.co/KlingTeam/models",
+      "source": "https://huggingface.co/api/organizations/KlingTeam/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://github.com/KlingAIResearch"
+      ],
+      "model_count_reported": 27,
+      "sample_models": [
+        "KlingTeam/LivePortrait",
+        "KlingTeam/TimePLE",
+        "KlingTeam/HumanAesExpert-1B",
+        "KlingTeam/HumanAesExpert-8B",
+        "KlingTeam/VidEmo-7B"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/klingteam/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-runwayml",
+      "name": "Runway",
+      "company": "Runway",
+      "family": "Praxis",
+      "specialty": "Audiovisual e robótica",
+      "profile": "runwayml",
+      "url": "https://huggingface.co/runwayml",
+      "models_url": "https://huggingface.co/runwayml/models",
+      "source": "https://huggingface.co/api/organizations/runwayml/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://runwayml.com",
+        "https://github.com/runwayml"
+      ],
+      "model_count_reported": 10,
+      "sample_models": [
+        "runwayml/praxis-1-droid",
+        "runwayml/praxis-1-yam",
+        "runwayml/praxis-1-droid-lerobot",
+        "runwayml/praxis-1-base",
+        "runwayml/praxis-1-droid-nvfp4"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/runwayml/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-adobe",
+      "name": "Adobe",
+      "company": "Adobe",
+      "family": "Firefly, pesquisa",
+      "specialty": "Imagem e vídeo; sem pesos no perfil",
+      "profile": "adobe",
+      "url": "https://huggingface.co/adobe",
+      "models_url": "https://huggingface.co/adobe/models",
+      "source": "https://huggingface.co/api/organizations/adobe/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.adobe.com/",
+        "https://github.com/adobe"
+      ],
+      "model_count_reported": 0,
+      "sample_models": [],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/adobe/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-resembleai",
+      "name": "Resemble AI",
+      "company": "Resemble AI",
+      "family": "Chatterbox",
+      "specialty": "Voz",
+      "profile": "ResembleAI",
+      "url": "https://huggingface.co/ResembleAI",
+      "models_url": "https://huggingface.co/ResembleAI/models",
+      "source": "https://huggingface.co/api/organizations/ResembleAI/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://resemble.ai",
+        "https://github.com/resemble-ai"
+      ],
+      "model_count_reported": 21,
+      "sample_models": [
+        "ResembleAI/chatterbox",
+        "ResembleAI/chatterbox-turbo-ONNX",
+        "ResembleAI/Dramabox",
+        "ResembleAI/chatterbox-hf",
+        "ResembleAI/s3tokenizer-v2"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/resembleai/README.md",
+      "catalogue_ids": [
+        "AI-resembleai-chatterbox"
+      ]
+    },
+    {
+      "id": "ORG-HF-nari-labs",
+      "name": "Nari Labs",
+      "company": "Nari Labs",
+      "family": "Dia, NariQ",
+      "specialty": "Voz e LLM",
+      "profile": "nari-labs",
+      "url": "https://huggingface.co/nari-labs",
+      "models_url": "https://huggingface.co/nari-labs/models",
+      "source": "https://huggingface.co/api/organizations/nari-labs/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://narilabs.com",
+        "https://github.com/nari-labs",
+        "https://github.com/nari-labs/nari-llama.cpp",
+        "https://github.com/nari-labs/nari-qwen3-tts"
+      ],
+      "model_count_reported": 5,
+      "sample_models": [
+        "nari-labs/Qwen3.8-27B-NariQ-GGUF",
+        "nari-labs/Dia-1.6B-0626",
+        "nari-labs/Dia2-2B",
+        "nari-labs/Dia-1.6B",
+        "nari-labs/Dia2-1B"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/nari-labs/README.md",
+      "catalogue_ids": [
+        "AI-nari-labs-dia-1-6b"
+      ]
+    },
+    {
+      "id": "ORG-HF-pyannote",
+      "name": "pyannote",
+      "company": "Pyannote",
+      "family": "Pyannote",
+      "specialty": "Diarização",
+      "profile": "pyannote",
+      "url": "https://huggingface.co/pyannote",
+      "models_url": "https://huggingface.co/pyannote/models",
+      "source": "https://huggingface.co/api/organizations/pyannote/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.pyannote.ai",
+        "https://github.com/pyannote",
+        "https://github.com/pyannote/.github/raw/main/profile/banner.jpg",
+        "https://github.com/pyannote/pyannote-audio"
+      ],
+      "model_count_reported": 17,
+      "sample_models": [
+        "pyannote/speaker-diarization-3.1",
+        "pyannote/wespeaker-voxceleb-resnet34-LM",
+        "pyannote/speaker-diarization-community-1",
+        "pyannote/segmentation-3.0",
+        "pyannote/segmentation"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/pyannote/README.md",
+      "catalogue_ids": [
+        "AI-pyannote-speaker-diarization-3-1"
+      ]
+    },
+    {
+      "id": "ORG-HF-sesame",
+      "name": "Sesame",
+      "company": "Sesame AI",
+      "family": "CSM",
+      "specialty": "Voz conversacional",
+      "profile": "sesame",
+      "url": "https://huggingface.co/sesame",
+      "models_url": "https://huggingface.co/sesame/models",
+      "source": "https://huggingface.co/api/organizations/sesame/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://sesame.com",
+        "https://github.com/sesameAILabs"
+      ],
+      "model_count_reported": 1,
+      "sample_models": [
+        "sesame/csm-1b"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/sesame/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-elevenlabs",
+      "name": "ElevenLabs",
+      "company": "ElevenLabs",
+      "family": "ElevenLabs",
+      "specialty": "Voz; sem pesos no perfil",
+      "profile": "elevenlabs",
+      "url": "https://huggingface.co/elevenlabs",
+      "models_url": "https://huggingface.co/elevenlabs/models",
+      "source": "https://huggingface.co/api/organizations/elevenlabs/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://elevenlabs.io",
+        "https://github.com/elevenlabs"
+      ],
+      "model_count_reported": 0,
+      "sample_models": [],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/elevenlabs/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-nvidia",
+      "name": "NVIDIA",
+      "company": "NVIDIA",
+      "family": "Nemotron, NVFP4",
+      "specialty": "Inferência e aceleração",
+      "profile": "nvidia",
+      "url": "https://huggingface.co/nvidia",
+      "models_url": "https://huggingface.co/nvidia/models",
+      "source": "https://huggingface.co/api/organizations/nvidia/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.nvidia.com/",
+        "https://github.com/nvidia",
+        "https://github.com/NVIDIA/Cosmos-Framework",
+        "https://github.com/nvidia/Cosmos"
+      ],
+      "model_count_reported": 1085,
+      "sample_models": [
+        "nvidia/Qwen3.6-35B-A3B-NVFP4",
+        "nvidia/Cosmos3-Nano",
+        "nvidia/bigvgan_v2_22khz_80band_256x",
+        "nvidia/Gemma-4-26B-A4B-NVFP4",
+        "nvidia/bigvgan_v2_44khz_128band_512x"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/nvidia/README.md",
+      "catalogue_ids": [
+        "AI-nvidia-nemotron-labs-image-30b-a3b"
+      ]
+    },
+    {
+      "id": "ORG-HF-amd",
+      "name": "AMD",
+      "company": "AMD",
+      "family": "Quark, MXFP4",
+      "specialty": "Inferência AMD",
+      "profile": "amd",
+      "url": "https://huggingface.co/amd",
+      "models_url": "https://huggingface.co/amd/models",
+      "source": "https://huggingface.co/api/organizations/amd/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "http://www.amd.com/",
+        "https://github.com/amd",
+        "https://rocm.docs.amd.com/projects/install-on-linux/en/latest/reference/system-requirements.html",
+        "https://rocm.docs.amd.com/projects/install-on-linux/en/latest/"
+      ],
+      "model_count_reported": 983,
+      "sample_models": [
+        "amd/MiniMax-M3.1-Flash-Quark-MXFP4",
+        "amd/MiniMax-M3-MXFP4",
+        "amd/Qwen3.8-Flash-Next-Quark-MXFP4",
+        "amd/Mistral-Large-4-1T-A52B-Quark-MXFP4",
+        "amd/GLM-5.2-MXFP4"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/amd/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-intel",
+      "name": "Intel",
+      "company": "Intel",
+      "family": "AutoRound",
+      "specialty": "Inferência e quantização",
+      "profile": "Intel",
+      "url": "https://huggingface.co/Intel",
+      "models_url": "https://huggingface.co/Intel/models",
+      "source": "https://huggingface.co/api/organizations/Intel/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://swcatalog.intel.com",
+        "https://swcatalog.intel.com/solutions/enterprise-chat-qna",
+        "https://swcatalog.intel.com/solutions/enterprise-document-summarization",
+        "https://swcatalog.intel.com/solutions/enterprise-audio-qna"
+      ],
+      "model_count_reported": 265,
+      "sample_models": [
+        "Intel/Qwen3.8-Flash-Next-W4A16-AutoRound",
+        "Intel/Qwen3.5-122B-A10B-int4-AutoRound",
+        "Intel/dpt-hybrid-midas",
+        "Intel/Qwen3.5-9B-int4-AutoRound",
+        "Intel/gemma-4-31B-it-int4-AutoRound"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/intel/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-qualcomm",
+      "name": "Qualcomm",
+      "company": "Qualcomm",
+      "family": "AI Hub",
+      "specialty": "IA em dispositivos",
+      "profile": "qualcomm",
+      "url": "https://huggingface.co/qualcomm",
+      "models_url": "https://huggingface.co/qualcomm/models",
+      "source": "https://huggingface.co/api/organizations/qualcomm/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.qualcomm.com/artificial-intelligence",
+        "https://github.com/quic",
+        "https://aihub.qualcomm.com/",
+        "https://workbench.aihub.qualcomm.com/"
+      ],
+      "model_count_reported": 298,
+      "sample_models": [
+        "qualcomm/Whisper-Tiny-En",
+        "qualcomm/Whisper-Base-En",
+        "qualcomm/Whisper-Small-En",
+        "qualcomm/Segment-Anything-Model",
+        "qualcomm/MediaPipe-Hand-Detection"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/qualcomm/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-cerebras",
+      "name": "Cerebras",
+      "company": "Cerebras",
+      "family": "REAP",
+      "specialty": "Inferência e compressão",
+      "profile": "cerebras",
+      "url": "https://huggingface.co/cerebras",
+      "models_url": "https://huggingface.co/cerebras/models",
+      "source": "https://huggingface.co/api/organizations/cerebras/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.cerebras.ai",
+        "https://github.com/Cerebras"
+      ],
+      "model_count_reported": 39,
+      "sample_models": [
+        "cerebras/Qwen3-Coder-REAP-25B-A3B",
+        "cerebras/GLM-4.7-Flash-REAP-23B-A3B",
+        "cerebras/MiniMax-M2-REAP-139B-A10B",
+        "cerebras/GLM-4.7-REAP-218B-A32B",
+        "cerebras/GLM-4.5-Air-REAP-82B-A12B"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/cerebras/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-jinaai",
+      "name": "Jina AI",
+      "company": "Jina AI",
+      "family": "Jina Embeddings",
+      "specialty": "Busca e embeddings",
+      "profile": "jinaai",
+      "url": "https://huggingface.co/jinaai",
+      "models_url": "https://huggingface.co/jinaai/models",
+      "source": "https://huggingface.co/api/organizations/jinaai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://jina.ai/",
+        "https://github.com/jina-ai",
+        "https://raw.githubusercontent.com/jina-ai/.github/refs/heads/main/profile/1.png",
+        "https://github.com/jina-ai/cli"
+      ],
+      "model_count_reported": 124,
+      "sample_models": [
+        "jinaai/jina-embeddings-v3",
+        "jinaai/jina-embeddings-v2-small-en",
+        "jinaai/jina-bert-flash-implementation",
+        "jinaai/jina-reranker-v3",
+        "jinaai/jina-reranker-v2-base-multilingual"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/jinaai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-nomic-ai",
+      "name": "Nomic AI",
+      "company": "Nomic AI",
+      "family": "Nomic Embed",
+      "specialty": "Embeddings",
+      "profile": "nomic-ai",
+      "url": "https://huggingface.co/nomic-ai",
+      "models_url": "https://huggingface.co/nomic-ai/models",
+      "source": "https://huggingface.co/api/organizations/nomic-ai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://nomic.ai",
+        "https://github.com/nomic-ai",
+        "https://www.nomic.ai/blog",
+        "https://www.nomic.ai/research"
+      ],
+      "model_count_reported": 73,
+      "sample_models": [
+        "nomic-ai/nomic-embed-text-v1.5",
+        "nomic-ai/nomic-embed-text-v1",
+        "nomic-ai/nomic-embed-text-v2-moe",
+        "nomic-ai/nomic-embed-text-v1.5-GGUF",
+        "nomic-ai/nomic-embed-text-v2-moe-GGUF"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/nomic-ai/README.md",
+      "catalogue_ids": [
+        "AI-nomic-ai-nomic-embed-text-v1-5"
+      ]
+    },
+    {
+      "id": "ORG-HF-meta-llama",
+      "name": "Meta Llama",
+      "company": "Meta",
+      "family": "Llama",
+      "specialty": "LLM",
+      "profile": "meta-llama",
+      "url": "https://huggingface.co/meta-llama",
+      "models_url": "https://huggingface.co/meta-llama/models",
+      "source": "https://huggingface.co/api/organizations/meta-llama/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://ai.meta.com/llama/",
+        "https://github.com/meta-llama"
+      ],
+      "model_count_reported": 70,
+      "sample_models": [
+        "meta-llama/Llama-3.1-8B-Instruct",
+        "meta-llama/Llama-3.2-1B-Instruct",
+        "meta-llama/Llama-3.2-1B",
+        "meta-llama/Llama-3.2-3B-Instruct",
+        "meta-llama/Meta-Llama-3-8B-Instruct"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/meta-llama/README.md",
+      "catalogue_ids": [
+        "AI-meta-llama-3-2-3b-instruct"
+      ]
+    },
+    {
+      "id": "ORG-HF-facebook",
+      "name": "AI at Meta",
+      "company": "Meta",
+      "family": "SAM, Contriever, MusicGen",
+      "specialty": "Visão, áudio e pesquisa",
+      "profile": "facebook",
+      "url": "https://huggingface.co/facebook",
+      "models_url": "https://huggingface.co/facebook/models",
+      "source": "https://huggingface.co/api/organizations/facebook/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://ai.facebook.com/",
+        "https://github.com/facebookresearch"
+      ],
+      "model_count_reported": 2358,
+      "sample_models": [
+        "facebook/contriever",
+        "facebook/opt-125m",
+        "facebook/dinov2-base",
+        "facebook/bart-large-mnli",
+        "facebook/wav2vec2-base"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/facebook/README.md",
+      "catalogue_ids": [
+        "AI-meta-musicgen-small",
+        "AI-meta-sam-3d-body-dinov3",
+        "AI-meta-sam3"
+      ]
+    },
+    {
+      "id": "ORG-HF-wan-ai",
+      "name": "Wan-AI",
+      "company": "Alibaba",
+      "family": "Wan",
+      "specialty": "Vídeo",
+      "profile": "Wan-AI",
+      "url": "https://huggingface.co/Wan-AI",
+      "models_url": "https://huggingface.co/Wan-AI/models",
+      "source": "https://huggingface.co/api/organizations/Wan-AI/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://wan.video"
+      ],
+      "model_count_reported": 27,
+      "sample_models": [
+        "Wan-AI/Wan2.1-T2V-1.3B-Diffusers",
+        "Wan-AI/Wan2.2-TI2V-5B-Diffusers",
+        "Wan-AI/Wan2.2-T2V-A14B-Diffusers",
+        "Wan-AI/Wan2.2-Animate-14B",
+        "Wan-AI/Wan2.2-I2V-A14B-Diffusers"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/wan-ai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-tongyi-mai",
+      "name": "Tongyi-MAI",
+      "company": "Alibaba",
+      "family": "Z-Image",
+      "specialty": "Imagem",
+      "profile": "Tongyi-MAI",
+      "url": "https://huggingface.co/Tongyi-MAI",
+      "models_url": "https://huggingface.co/Tongyi-MAI/models",
+      "source": "https://huggingface.co/api/organizations/Tongyi-MAI/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://github.com/Tongyi-MAI"
+      ],
+      "model_count_reported": 5,
+      "sample_models": [
+        "Tongyi-MAI/Z-Image-Turbo",
+        "Tongyi-MAI/Z-Image",
+        "Tongyi-MAI/MAI-UI-8B",
+        "Tongyi-MAI/MAI-UI-2B",
+        "Tongyi-MAI/MAI-Gym-9B"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/tongyi-mai/README.md",
+      "catalogue_ids": [
+        "AI-alibaba-z-image-turbo"
+      ]
+    },
+    {
+      "id": "ORG-HF-amazon-fmr",
+      "name": "FMR at Amazon",
+      "company": "Amazon",
+      "family": "Ergo",
+      "specialty": "LLM",
+      "profile": "Amazon-FMR",
+      "url": "https://huggingface.co/Amazon-FMR",
+      "models_url": "https://huggingface.co/Amazon-FMR/models",
+      "source": "https://huggingface.co/api/organizations/Amazon-FMR/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.aboutamazon.com/",
+        "https://github.com/Amazon-FMR",
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://recipes.vllm.ai/Amazon-FMR/Ergo"
+      ],
+      "model_count_reported": 4,
+      "sample_models": [
+        "Amazon-FMR/Ergo",
+        "Amazon-FMR/Ergo-dspark",
+        "Amazon-FMR/Ergo-bf16",
+        "Amazon-FMR/Ergo-mxfp8"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/amazon-fmr/README.md",
+      "catalogue_ids": [
+        "AI-amazon-ergo"
+      ]
+    },
+    {
+      "id": "ORG-HF-bytedance-seed",
+      "name": "ByteDance Seed",
+      "company": "ByteDance",
+      "family": "UI-TARS, Seed",
+      "specialty": "Agentes multimodais",
+      "profile": "ByteDance-Seed",
+      "url": "https://huggingface.co/ByteDance-Seed",
+      "models_url": "https://huggingface.co/ByteDance-Seed/models",
+      "source": "https://huggingface.co/api/organizations/ByteDance-Seed/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://opensource.bytedance.com"
+      ],
+      "model_count_reported": 63,
+      "sample_models": [
+        "ByteDance-Seed/UI-TARS-1.5-7B",
+        "ByteDance-Seed/SeedVR2-3B",
+        "ByteDance-Seed/Seed-OSS-36B-Instruct",
+        "ByteDance-Seed/SeedVR2-7B",
+        "ByteDance-Seed/academic-ds-9B"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/bytedance-seed/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-paddlepaddle",
+      "name": "PaddlePaddle",
+      "company": "Baidu",
+      "family": "PaddleOCR",
+      "specialty": "OCR e visão",
+      "profile": "PaddlePaddle",
+      "url": "https://huggingface.co/PaddlePaddle",
+      "models_url": "https://huggingface.co/PaddlePaddle/models",
+      "source": "https://huggingface.co/api/organizations/PaddlePaddle/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.paddlepaddle.org.cn/en",
+        "https://github.com/PaddlePaddle",
+        "https://github.com/PaddlePaddle/PaddleOCR"
+      ],
+      "model_count_reported": 169,
+      "sample_models": [
+        "PaddlePaddle/PP-OCRv5_server_det",
+        "PaddlePaddle/UVDoc",
+        "PaddlePaddle/PP-DocLayoutV3_safetensors",
+        "PaddlePaddle/en_PP-OCRv5_mobile_rec",
+        "PaddlePaddle/PP-LCNet_x1_0_doc_ori"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/paddlepaddle/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-kwai-kolors",
+      "name": "Kolors Team, Kuaishou Technology",
+      "company": "Kuaishou",
+      "family": "Kolors",
+      "specialty": "Imagem",
+      "profile": "Kwai-Kolors",
+      "url": "https://huggingface.co/Kwai-Kolors",
+      "models_url": "https://huggingface.co/Kwai-Kolors/models",
+      "source": "https://huggingface.co/api/organizations/Kwai-Kolors/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://github.com/Kwai-Kolors"
+      ],
+      "model_count_reported": 10,
+      "sample_models": [
+        "Kwai-Kolors/Kolors-diffusers",
+        "Kwai-Kolors/Kolors-IP-Adapter-FaceID-Plus",
+        "Kwai-Kolors/Kolors-IP-Adapter-Plus",
+        "Kwai-Kolors/Kolors",
+        "Kwai-Kolors/Kolors-ControlNet-Canny"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/kwai-kolors/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-openvino",
+      "name": "OpenVINO Toolkit",
+      "company": "Intel",
+      "family": "OpenVINO",
+      "specialty": "Inferência otimizada",
+      "profile": "OpenVINO",
+      "url": "https://huggingface.co/OpenVINO",
+      "models_url": "https://huggingface.co/OpenVINO/models",
+      "source": "https://huggingface.co/api/organizations/OpenVINO/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://openvino.ai/",
+        "https://docs.openvino.ai/2024/_images/openvino-overview-diagram.jpg"
+      ],
+      "model_count_reported": 487,
+      "sample_models": [
+        "OpenVINO/gemma-4-E4B-it-int8-ov",
+        "OpenVINO/distil-whisper-large-v3-int8-ov",
+        "OpenVINO/whisper-large-v3-turbo-int8-ov",
+        "OpenVINO/gemma-4-26b-a4b-it-int4-ov",
+        "OpenVINO/whisper-large-v3-turbo-fp16-ov"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/openvino/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-ibm-research",
+      "name": "IBM Research",
+      "company": "IBM",
+      "family": "MoLFormer",
+      "specialty": "Pesquisa científica",
+      "profile": "ibm-research",
+      "url": "https://huggingface.co/ibm-research",
+      "models_url": "https://huggingface.co/ibm-research/models",
+      "source": "https://huggingface.co/api/organizations/ibm-research/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://research.ibm.com/",
+        "https://github.com/ibm"
+      ],
+      "model_count_reported": 376,
+      "sample_models": [
+        "ibm-research/MoLFormer-XL-both-10pct",
+        "ibm-research/flowstate",
+        "ibm-research/PowerMoE-3b",
+        "ibm-research/patchtst-fm-r1",
+        "ibm-research/testing-patchtst_etth1_forecast"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/ibm-research/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-viggle",
+      "name": "Viggle AI",
+      "company": "Viggle AI",
+      "family": "Viggle-Animate, Remake",
+      "specialty": "Animação e substituição de personagens",
+      "profile": "Viggle",
+      "url": "https://huggingface.co/Viggle",
+      "models_url": "https://huggingface.co/Viggle/models",
+      "source": "https://huggingface.co/api/organizations/Viggle/overview",
+      "status": "CORROBORADO_FONTE_PRIMARIA",
+      "verified_hf": false,
+      "corporate_evidence": "https://viggle.ai/research/viggle-animate-character-replacement-from-a-repainted-frame/",
+      "declared_links": [
+        "https://viggle.ai",
+        "https://viggle.ai/research/viggle-animate-character-replacement-from-a-repainted-frame?utm_source=huggingface&utm_medium=social&utm_campaign=org-card",
+        "https://viggle.ai/research/meridian-a-new-perspective-on-space-and-time?utm_source=huggingface&utm_medium=social&utm_campaign=org-card",
+        "https://viggle.ai/?utm_source=huggingface&utm_medium=social&utm_campaign=org-card"
+      ],
+      "model_count_reported": 5,
+      "sample_models": [
+        "Viggle/Viggle-Remake",
+        "Viggle/Qwen-Image-2.1-viggle-turbo",
+        "Viggle/Viggle-Image-Swap",
+        "Viggle/Viggle-Animate",
+        "Viggle/Meridian"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/viggle/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-suno",
+      "name": "Suno",
+      "company": "Suno",
+      "family": "Bark",
+      "specialty": "Áudio e voz",
+      "profile": "suno",
+      "url": "https://huggingface.co/suno",
+      "models_url": "https://huggingface.co/suno/models",
+      "source": "https://huggingface.co/api/organizations/suno/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.suno.com",
+        "https://github.com/suno-ai"
+      ],
+      "model_count_reported": 2,
+      "sample_models": [
+        "suno/bark-small",
+        "suno/bark"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/suno/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-sap",
+      "name": "SAP",
+      "company": "SAP",
+      "family": "RPT",
+      "specialty": "IA tabular empresarial",
+      "profile": "SAP",
+      "url": "https://huggingface.co/SAP",
+      "models_url": "https://huggingface.co/SAP/models",
+      "source": "https://huggingface.co/api/organizations/SAP/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.sap.com",
+        "https://github.com/SAP",
+        "https://github.com/sap/.github/blob/main/CODE_OF_CONDUCT.md",
+        "https://www.sap.com/products/artificial-intelligence.html"
+      ],
+      "model_count_reported": 8,
+      "sample_models": [
+        "SAP/sap-rpt-1-oss",
+        "SAP/password-model",
+        "SAP/FlexTab",
+        "SAP/miCSE",
+        "SAP/CASE"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/sap/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-lmarena-ai",
+      "name": "Arena",
+      "company": "Arena",
+      "family": "p2l",
+      "specialty": "Avaliação de modelos",
+      "profile": "lmarena-ai",
+      "url": "https://huggingface.co/lmarena-ai",
+      "models_url": "https://huggingface.co/lmarena-ai/models",
+      "source": "https://huggingface.co/api/organizations/lmarena-ai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://arena.ai",
+        "https://github.com/lmarena",
+        "https://arena.ai/leaderboard"
+      ],
+      "model_count_reported": 20,
+      "sample_models": [
+        "lmarena-ai/p2l-7b-grk-02222025",
+        "lmarena-ai/p2l-135m-rk-01132025",
+        "lmarena-ai/p2l-0.5b-grk-01112025",
+        "lmarena-ai/p2l-360m-grk-01112025",
+        "lmarena-ai/p2l-1.5b-bt-01132025"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/lmarena-ai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-deepmind",
+      "name": "Deepmind",
+      "company": "Google",
+      "family": "Perceiver",
+      "specialty": "Pesquisa multimodal",
+      "profile": "deepmind",
+      "url": "https://huggingface.co/deepmind",
+      "models_url": "https://huggingface.co/deepmind/models",
+      "source": "https://huggingface.co/api/organizations/deepmind/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://deepmind.com/",
+        "https://github.com/deepmind"
+      ],
+      "model_count_reported": 6,
+      "sample_models": [
+        "deepmind/language-perceiver",
+        "deepmind/vision-perceiver-fourier",
+        "deepmind/optical-flow-perceiver",
+        "deepmind/multimodal-perceiver",
+        "deepmind/vision-perceiver-conv"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/deepmind/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-ideogram-ai",
+      "name": "Ideogram",
+      "company": "Ideogram",
+      "family": "Ideogram",
+      "specialty": "Imagem e tipografia",
+      "profile": "ideogram-ai",
+      "url": "https://huggingface.co/ideogram-ai",
+      "models_url": "https://huggingface.co/ideogram-ai/models",
+      "source": "https://huggingface.co/api/organizations/ideogram-ai/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://ideogram.ai"
+      ],
+      "model_count_reported": 3,
+      "sample_models": [
+        "ideogram-ai/ideogram-4-fp8",
+        "ideogram-ai/ideogram-4-nf4-diffusers",
+        "ideogram-ai/ideogram-4-nf4"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/ideogram-ai/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-netflix",
+      "name": "Netflix",
+      "company": "Netflix",
+      "family": "VOID",
+      "specialty": "Pesquisa de vídeo",
+      "profile": "netflix",
+      "url": "https://huggingface.co/netflix",
+      "models_url": "https://huggingface.co/netflix/models",
+      "source": "https://huggingface.co/api/organizations/netflix/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [],
+      "model_count_reported": 1,
+      "sample_models": [
+        "netflix/void-model"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/netflix/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-cloudflare",
+      "name": "Cloudflare",
+      "company": "Cloudflare",
+      "family": "Clef",
+      "specialty": "Infraestrutura e modelos",
+      "profile": "Cloudflare",
+      "url": "https://huggingface.co/Cloudflare",
+      "models_url": "https://huggingface.co/Cloudflare/models",
+      "source": "https://huggingface.co/api/organizations/Cloudflare/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://cloudflare.com/",
+        "https://github.com/cloudflare",
+        "https://developers.cloudflare.com/workers-ai/models/"
+      ],
+      "model_count_reported": 5,
+      "sample_models": [
+        "Cloudflare/clef",
+        "Cloudflare/clef-flash",
+        "Cloudflare/clef-omni",
+        "Cloudflare/clairic-flash",
+        "Cloudflare/clairic"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/cloudflare/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-bytedance-research",
+      "name": "bytedance-research",
+      "company": "ByteDance",
+      "family": "LVFace",
+      "specialty": "Visão e pesquisa",
+      "profile": "bytedance-research",
+      "url": "https://huggingface.co/bytedance-research",
+      "models_url": "https://huggingface.co/bytedance-research/models",
+      "source": "https://huggingface.co/api/organizations/bytedance-research/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://opensource.bytedance.com/"
+      ],
+      "model_count_reported": 32,
+      "sample_models": [
+        "bytedance-research/LVFace",
+        "bytedance-research/ATI",
+        "bytedance-research/UMO",
+        "bytedance-research/ChatTS-8B",
+        "bytedance-research/Lance"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/bytedance-research/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-moondream",
+      "name": "moondream",
+      "company": "Moondream",
+      "family": "Moondream",
+      "specialty": "Visão computacional",
+      "profile": "moondream",
+      "url": "https://huggingface.co/moondream",
+      "models_url": "https://huggingface.co/moondream/models",
+      "source": "https://huggingface.co/api/organizations/moondream/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://moondream.ai/"
+      ],
+      "model_count_reported": 14,
+      "sample_models": [
+        "moondream/moondream3-preview",
+        "moondream/parakeet-ultra",
+        "moondream/parakeet-redux",
+        "moondream/moondream3.1-9B-A2B",
+        "moondream/moondream2-gguf"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/moondream/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-orcarouter",
+      "name": "OrcaRouter",
+      "company": "OrcaRouter",
+      "family": "Qwen derivados",
+      "specialty": "Variantes; vínculo pendente",
+      "profile": "orcarouter",
+      "url": "https://huggingface.co/orcarouter",
+      "models_url": "https://huggingface.co/orcarouter/models",
+      "source": "https://huggingface.co/api/organizations/orcarouter/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://www.orcarouter.ai/",
+        "https://github.com/Continuum-AI-Corp",
+        "https://github.com/Continuum-AI-Corp/OrcaRouter-Lite",
+        "https://github.com/Continuum-AI-Corp/OrcaReplay"
+      ],
+      "model_count_reported": 57,
+      "sample_models": [
+        "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
+        "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+        "orcarouter/DeepSeek-V4.1-Flash-1017-abliterated-GGUF",
+        "orcarouter/Qwen3.8-27B-Uncensored-GGUF",
+        "orcarouter/Hy4-flash-abliterated-GGUF"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/orcarouter/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-nousresearch",
+      "name": "NousResearch",
+      "company": "Nous Research",
+      "family": "Hermes",
+      "specialty": "LLM e agentes",
+      "profile": "NousResearch",
+      "url": "https://huggingface.co/NousResearch",
+      "models_url": "https://huggingface.co/NousResearch/models",
+      "source": "https://huggingface.co/api/organizations/NousResearch/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://nousresearch.com/"
+      ],
+      "model_count_reported": 127,
+      "sample_models": [
+        "NousResearch/Hermes-3-Llama-3.1-8B",
+        "NousResearch/Meta-Llama-3.1-8B-Instruct",
+        "NousResearch/Meta-Llama-3-8B-Instruct",
+        "NousResearch/Llama-2-7b-hf",
+        "NousResearch/Hermes-2-Pro-Mistral-7B-GGUF"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/nousresearch/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-comfy-org",
+      "name": "Comfy Org",
+      "company": "Comfy Org",
+      "family": "ComfyUI",
+      "specialty": "Workflows e conversões",
+      "profile": "Comfy-Org",
+      "url": "https://huggingface.co/Comfy-Org",
+      "models_url": "https://huggingface.co/Comfy-Org/models",
+      "source": "https://huggingface.co/api/organizations/Comfy-Org/overview",
+      "status": "VINCULO_DECLARADO_PENDENTE",
+      "verified_hf": false,
+      "corporate_evidence": null,
+      "declared_links": [
+        "https://comfy.org",
+        "https://github.com/Comfy-Org"
+      ],
+      "model_count_reported": 101,
+      "sample_models": [
+        "Comfy-Org/MiniMax-H3",
+        "Comfy-Org/Z-Image-Turbo",
+        "Comfy-Org/Wan-2.2",
+        "Comfy-Org/Qwen-Image-2.1",
+        "Comfy-Org/MiniMax-H3-Image"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/comfy-org/README.md",
+      "catalogue_ids": []
+    },
+    {
+      "id": "ORG-HF-huggingface",
+      "name": "Hugging Face",
+      "company": "Hugging Face",
+      "family": "Autoformer, ecossistema HF",
+      "specialty": "Ferramentas, pesquisa e modelos",
+      "profile": "huggingface",
+      "url": "https://huggingface.co/huggingface",
+      "models_url": "https://huggingface.co/huggingface/models",
+      "source": "https://huggingface.co/api/organizations/huggingface/overview",
+      "status": "VERIFICADO_HF",
+      "verified_hf": true,
+      "corporate_evidence": null,
+      "declared_links": [],
+      "model_count_reported": 19,
+      "sample_models": [
+        "huggingface/autoformer-tourism-monthly",
+        "huggingface/CodeBERTa-small-v1",
+        "huggingface/informer-tourism-monthly",
+        "huggingface/time-series-transformer-tourism-monthly",
+        "huggingface/CodeBERTa-language-id"
+      ],
+      "checked_at": "2026-12-06",
+      "review": "PENDENTE_INDEPENDENTE",
+      "path": "empresas/huggingface/README.md",
+      "catalogue_ids": []
+    }
+  ],
+  "excluded": [
+    {
+      "id": "ORG-EXCL-anthropic-ai-claude",
+      "profile": "Anthropic-ai-Claude",
+      "status": "CONTA_PESSOAL_NAO_OFICIAL",
+      "reason": "Não é o perfil corporativo Anthropic.",
+      "url": "https://huggingface.co/Anthropic-ai-Claude",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-kaituofeng",
+      "profile": "KaituoFeng",
+      "status": "CONTA_PESSOAL",
+      "reason": "Não é organização empresarial.",
+      "url": "https://huggingface.co/KaituoFeng",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-pliny-the-prompter",
+      "profile": "pliny-the-prompter",
+      "status": "CONTA_PESSOAL",
+      "reason": "Publicador individual.",
+      "url": "https://huggingface.co/pliny-the-prompter",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-fastvideo",
+      "profile": "FastVideo",
+      "status": "COMUNIDADE",
+      "reason": "Projeto comunitário.",
+      "url": "https://huggingface.co/FastVideo",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-docling-project",
+      "profile": "docling-project",
+      "status": "COMUNIDADE",
+      "reason": "Projeto colaborativo; IBM tem perfil próprio.",
+      "url": "https://huggingface.co/docling-project",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-chatgpt",
+      "profile": "chatgpt",
+      "status": "NAO_CONFIRMADO",
+      "reason": "Nome semelhante ao produto; OpenAI é o perfil corporativo.",
+      "url": "https://huggingface.co/chatgpt",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-openai-community",
+      "profile": "openai-community",
+      "status": "COMUNIDADE",
+      "reason": "Não é o perfil openai.",
+      "url": "https://huggingface.co/openai-community",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-agents-mcp-hackathon",
+      "profile": "Agents-MCP-Hackathon",
+      "status": "COMUNIDADE",
+      "reason": "Evento/comunidade.",
+      "url": "https://huggingface.co/Agents-MCP-Hackathon",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-context-course",
+      "profile": "context-course",
+      "status": "EDUCACIONAL",
+      "reason": "Curso.",
+      "url": "https://huggingface.co/context-course",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-agents-course",
+      "profile": "agents-course",
+      "status": "EDUCACIONAL",
+      "reason": "Curso.",
+      "url": "https://huggingface.co/agents-course",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-video-r1",
+      "profile": "Video-R1",
+      "status": "COMUNIDADE",
+      "reason": "Projeto de pesquisa comunitário.",
+      "url": "https://huggingface.co/Video-R1",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-onethink",
+      "profile": "OneThink",
+      "status": "COMUNIDADE",
+      "reason": "Organização comunitária.",
+      "url": "https://huggingface.co/OneThink",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "ORG-EXCL-obliteratus",
+      "profile": "OBLITERATUS",
+      "status": "COMUNIDADE",
+      "reason": "Derivados; não fonte empresarial oficial.",
+      "url": "https://huggingface.co/OBLITERATUS",
+      "checked_at": "2026-12-06"
+    }
+  ]
+}
