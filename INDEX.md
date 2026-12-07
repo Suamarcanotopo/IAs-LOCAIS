@@ -99,7 +99,6 @@
 
 | Perfil | Classificação | Motivo |
 |---|---|---|
-| [Anthropic-ai-Claude](https://huggingface.co/Anthropic-ai-Claude) | CONTA_PESSOAL_NAO_OFICIAL | Não é o perfil corporativo Anthropic. |
 | [KaituoFeng](https://huggingface.co/KaituoFeng) | CONTA_PESSOAL | Não é organização empresarial. |
 | [pliny-the-prompter](https://huggingface.co/pliny-the-prompter) | CONTA_PESSOAL | Publicador individual. |
 | [FastVideo](https://huggingface.co/FastVideo) | COMUNIDADE | Projeto comunitário. |
