@@ -38,3 +38,7 @@
 ## R5.2 — 2026-12-06
 - 64 novas fichas (total 147), incluindo Viggle-Animate e variante BF16 Muse Spark Open, quando não duplicada.
 - Origem de publicadores exibida no índice de modelos, famílias e especialidades nos READMEs de empresas e novos modelos.
+
+## R5.3 — 2026-12-07
+- Civitai: documentação oficial, MCP, CLI, Gen Skill; 10 modelos locais correlatos e 3 ferramentas/referências, total 160 fichas.
+- Fonte da plataforma distinta de autoria; TLS API direto bloqueado, sem bypass; hashes e licença integral pendentes.

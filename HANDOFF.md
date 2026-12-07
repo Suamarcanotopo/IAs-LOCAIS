@@ -31,3 +31,6 @@ Baseline 9e37207f8470eb0c2cbcad77c15d2e94bbbee70f. 78 perfis corporativos/declar
 
 ## R5.2 — 2026-12-06
 Base d2d3ddbfc37161208e165274f29e079d62234b0e. 64 fichas adicionadas (147 total); 77 metadados consultados, 64 cards recuperados com títulos de seções, 13 não recuperados; 13 duplicatas/entradas já existentes não recriadas. Revisões do Hub fixadas nas novas fichas, sem checksum de pesos. 78 READMEs de publicadores vinculados ao catálogo. 355 links representativos, expansão individual incompleta. Não instalar nem promover. Teste JS de unicidade/referência, contraprova de duplicação e ID órfão; CI e revisão independente pendentes. Rollback por revert.
+
+## R5.3 — 2026-12-07
+Baseline 49bafe63033db969a6bd1eff66f5fc770686659e. 10 modelos e 3 ferramentas/referências adicionados; 160 fichas, 147 IDs anteriores preservados. API Civitai REX TLS BLOCKED; metadados HF 10/10 consultados; dois links cruzados de autores, não versões/bytes verificados. Guia Civitai; nenhuma execução/download/API paga, revisão de licença e pins pendentes; CI pendente. Skill externa não instalada. Rollback por revert.

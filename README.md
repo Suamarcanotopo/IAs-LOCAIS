@@ -142,8 +142,12 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 
 [Diretório por empresa](empresas/README.md) · [Índice de organizações](empresas/INDEX.json)
 
+## Fonte complementar — Civitai
+
+[Guia de modelos, LoRAs, ControlNet, MCP, Skills e segurança](guias/CIVITAI.md). Plataforma oficial; publicadores e licenças variam. 10 modelos/recursos locais candidatos e 3 ferramentas/referências adicionados nesta revisão. API direta bloqueada por TLS; fontes dos publicadores consultadas via Hugging Face. Nenhuma homologação.
+
 <!-- INDEX:BEGIN -->
-**Estado:** 147 fichas documentais; nenhuma instalação homologada nesta revisão.
+**Estado:** 160 fichas documentais; nenhuma instalação homologada nesta revisão.
 
 ## Encontre por finalidade
 
@@ -173,7 +177,11 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 | IA ou ferramenta | Perfil | Origem | Guia e fonte |
 |---|---|---|---|
 | [Qwen Image Edit](catalogo/alibaba/qwen-image-edit/README.md) | PC avançado / servidor — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen-Image-Edit) |
+| [FLUX.1 Canny dev LoRA](catalogo/black-forest-labs/flux-1-canny-dev-lora/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/black-forest-labs/FLUX.1-Canny-dev-lora) |
+| [FLUX.1 Depth dev LoRA](catalogo/black-forest-labs/flux-1-depth-dev-lora/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev-lora) |
 | [FLUX.3 Image Klein Comfy](catalogo/black-forest-labs/flux-3-image-klein-comfy/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy) |
+| [ControlNet Canny SDXL 1.0](catalogo/diffusers/controlnet-canny-sdxl-1-0/README.md) | Hardware a dimensionar — candidato | Projeto/publicador — conferir | [Fonte do publicador](https://huggingface.co/diffusers/controlnet-canny-sdxl-1.0) |
+| [IP-Adapter](catalogo/h94/ip-adapter/README.md) | Hardware a dimensionar — candidato | Projeto/publicador — conferir | [Fonte do publicador](https://huggingface.co/h94/IP-Adapter) |
 | [HiDream-O1-Image](catalogo/hidream-ai/hidream-o1-image/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/HiDream-ai/HiDream-O1-Image) |
 
 ### Embeddings e RAG
@@ -194,6 +202,9 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 
 | IA ou ferramenta | Perfil | Origem | Guia e fonte |
 |---|---|---|---|
+| [Civitai CLI](catalogo/civitai/cli/README.md) | CLI local / rede — candidato | Fonte primária — Civitai | [Fonte do publicador](https://github.com/civitai/cli) |
+| [Civitai Gen Skill (serviço remoto)](catalogo/civitai/gen-skill/README.md) | Skill local / inferência remota — referência | Fonte primária — Civitai | [Referência](https://github.com/civitai/civitai-gen-skill) |
+| [Civitai MCP Server](catalogo/civitai/mcp-server/README.md) | Servidor local ou remoto — candidato | Fonte primária — Civitai | [Fonte do publicador](https://github.com/civitai/civitai-mcp-server) |
 | [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | Vínculo pendente | [Fonte do publicador](https://github.com/Comfy-Org/ComfyUI) |
 | [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://github.com/ggml-org/llama.cpp) |
 | [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://github.com/ollama/ollama) |
@@ -209,9 +220,14 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 |---|---|---|---|
 | [Z-Image Turbo](catalogo/alibaba/z-image-turbo/README.md) | PC avançado / AMD — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) |
 | [FLUX.1 schnell](catalogo/black-forest-labs/flux-1-schnell/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/black-forest-labs/FLUX.1-schnell) |
+| [SDXL-Lightning](catalogo/bytedance/sdxl-lightning/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/ByteDance/SDXL-Lightning) |
 | [ideogram-4-fp8](catalogo/ideogram-ai/ideogram-4-fp8/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/ideogram-ai/ideogram-4-fp8) |
 | [Ming Image 0.2 Design](catalogo/inclusionai/ming-image-0-2-design/README.md) | PC avançado / servidor — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) |
+| [DreamShaper](catalogo/lykon/dreamshaper/README.md) | Hardware a dimensionar — candidato | Derivado — publicador identificado | [Fonte do publicador](https://huggingface.co/Lykon/DreamShaper) |
+| [DreamShaper XL 1.0](catalogo/lykon/dreamshaper-xl-1-0/README.md) | Hardware a dimensionar — candidato | Derivado — publicador identificado | [Fonte do publicador](https://huggingface.co/Lykon/dreamshaper-xl-1-0) |
 | [Nemotron Labs Image 30B A3B](catalogo/nvidia/nemotron-labs-image-30b-a3b/README.md) | PC avançado / servidor — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) |
+| [Juggernaut XL](catalogo/rundiffusion/juggernaut-xl/README.md) | Hardware a dimensionar — candidato | Derivado — publicador identificado | [Fonte do publicador](https://huggingface.co/RunDiffusion/Juggernaut-XL) |
+| [RealVisXL V5.0](catalogo/sg161222/realvisxl-v5-0/README.md) | Hardware a dimensionar — candidato | Derivado — publicador identificado | [Fonte do publicador](https://huggingface.co/SG161222/RealVisXL_V5.0) |
 | [Stable Diffusion XL Base 1.0](catalogo/stabilityai/sdxl-base-1-0/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) |
 | [Stable Diffusion 1.5](catalogo/stabilityai/stable-diffusion-1-5/README.md) | PC pessoal / AMD — candidato | Espelho comunitário | [Fonte do publicador](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) |
 | [Stable Diffusion 3.5 Medium](catalogo/stabilityai/stable-diffusion-3-5-medium/README.md) | PC avançado / AMD — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/stabilityai/stable-diffusion-3.5-medium) |
@@ -372,6 +388,7 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 
 | IA ou ferramenta | Perfil | Origem | Guia e fonte |
 |---|---|---|---|
+| [AnimateDiff-Lightning](catalogo/bytedance/animatediff-lightning/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/ByteDance/AnimateDiff-Lightning) |
 | [LivePortrait](catalogo/kuaishou/liveportrait/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/KlingTeam/LivePortrait) |
 | [LTX-2.5](catalogo/lightricks/ltx-2-5/README.md) | PC avançado / servidor — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/Lightricks/LTX-2.5) |
 | [LTX-Video](catalogo/lightricks/ltx-video/README.md) | PC avançado / servidor — candidato | Verificado HF | [Fonte do publicador](https://github.com/Lightricks/ComfyUI-LTXVideo) |

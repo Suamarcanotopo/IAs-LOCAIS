@@ -1,0 +1,98 @@
+{
+  "id": "AI-h94-ip-adapter",
+  "name": "IP-Adapter",
+  "vendor": "h94",
+  "slug": "ip-adapter",
+  "category": "Edição de imagens",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-h94-ip-adapter",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/h94/IP-Adapter",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-h94-ip-adapter-1",
+      "url": "https://huggingface.co/h94/IP-Adapter",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-h94-ip-adapter-2",
+      "url": "https://arxiv.org/abs/2308.06721",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-h94-ip-adapter-3",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-h94-ip-adapter",
+    "lock": "NAO_TESTADO",
+    "steps": "Referência de produto autorizado, comparar fidelidade de forma e cor",
+    "source_ids": [
+      "SRC-AI-h94-ip-adapter-1",
+      "SRC-AI-h94-ip-adapter-2",
+      "SRC-AI-h94-ip-adapter-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-h94-ip-adapter",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers, safetensors; adaptar encoder e variante SD1.x/SDXL",
+    "source_ids": [
+      "SRC-AI-h94-ip-adapter-1",
+      "SRC-AI-h94-ip-adapter-2",
+      "SRC-AI-h94-ip-adapter-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-h94-ip-adapter",
+    "lock": "DOCUMENTADO",
+    "description": "Condicionamento visual por referência",
+    "source_ids": [
+      "SRC-AI-h94-ip-adapter-1",
+      "SRC-AI-h94-ip-adapter-2",
+      "SRC-AI-h94-ip-adapter-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-h94-ip-adapter",
+    "lock": "REVISAR_VERSAO",
+    "description": "Apache-2.0 (tag HF; conferir encoder e base)",
+    "source_ids": [
+      "SRC-AI-h94-ip-adapter-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-h94-ip-adapter",
+    "lock": "NOT_RUN",
+    "planned": "Referência de produto autorizado, comparar fidelidade de forma e cor"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-h94-ip-adapter",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-h94-ip-adapter",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -608,7 +608,9 @@
       "review": "PENDENTE_INDEPENDENTE",
       "path": "empresas/bytedance/README.md",
       "catalogue_ids": [
-        "AI-bytedance-latentsync-1-6"
+        "AI-bytedance-latentsync-1-6",
+        "AI-bytedance-sdxl-lightning",
+        "AI-bytedance-animatediff-lightning"
       ]
     },
     {
@@ -1125,7 +1127,9 @@
       "path": "empresas/black-forest-labs/README.md",
       "catalogue_ids": [
         "AI-black-forest-labs-flux-1-schnell",
-        "AI-black-forest-labs-flux-3-image-klein-comfy"
+        "AI-black-forest-labs-flux-3-image-klein-comfy",
+        "AI-black-forest-labs-flux-1-depth-dev-lora",
+        "AI-black-forest-labs-flux-1-canny-dev-lora"
       ]
     },
     {

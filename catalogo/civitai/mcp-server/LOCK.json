@@ -1,0 +1,109 @@
+{
+  "id": "AI-civitai-mcp-server",
+  "name": "Civitai MCP Server",
+  "vendor": "civitai",
+  "slug": "mcp-server",
+  "category": "Ferramentas",
+  "tier": "Servidor local ou remoto — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-civitai-mcp-server",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/civitai/civitai-mcp-server",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-civitai-mcp-server-1",
+      "url": "https://github.com/civitai/civitai-mcp-server",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-civitai-mcp-server-2",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-civitai-mcp-server-3",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/model-versions.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-civitai-mcp-server-4",
+      "url": "https://mcp.civitai.com/llms.txt",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-civitai-mcp-server",
+    "lock": "NAO_TESTADO",
+    "steps": "Listar capacidades; allowlist somente search/get; bloquear publish, DM, ações sociais, uploads e pagamentos; não instalar automaticamente",
+    "source_ids": [
+      "SRC-AI-civitai-mcp-server-1",
+      "SRC-AI-civitai-mcp-server-2",
+      "SRC-AI-civitai-mcp-server-3",
+      "SRC-AI-civitai-mcp-server-4"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-civitai-mcp-server",
+    "lock": "NAO_MEDIDO",
+    "description": "Self-host ou remoto; conexão de rede; restringir a pesquisa read-only; nenhum token necessário para consulta pública documentada",
+    "source_ids": [
+      "SRC-AI-civitai-mcp-server-1",
+      "SRC-AI-civitai-mcp-server-2",
+      "SRC-AI-civitai-mcp-server-3",
+      "SRC-AI-civitai-mcp-server-4"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-civitai-mcp-server",
+    "lock": "DOCUMENTADO",
+    "description": "Descoberta e consulta de recursos via MCP; também contém ações de escrita",
+    "source_ids": [
+      "SRC-AI-civitai-mcp-server-1",
+      "SRC-AI-civitai-mcp-server-2",
+      "SRC-AI-civitai-mcp-server-3",
+      "SRC-AI-civitai-mcp-server-4"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-civitai-mcp-server",
+    "lock": "REVISAR_VERSAO",
+    "description": "Revisar licença do commit",
+    "source_ids": [
+      "SRC-AI-civitai-mcp-server-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-civitai-mcp-server",
+    "lock": "NOT_RUN",
+    "planned": "Listar capacidades; allowlist somente search/get; bloquear publish, DM, ações sociais, uploads e pagamentos; não instalar automaticamente"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-civitai-mcp-server",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-civitai-mcp-server",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

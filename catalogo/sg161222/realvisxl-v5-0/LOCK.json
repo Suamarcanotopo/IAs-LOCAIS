@@ -1,0 +1,98 @@
+{
+  "id": "AI-sg161222-realvisxl-v5-0",
+  "name": "RealVisXL V5.0",
+  "vendor": "sg161222",
+  "slug": "realvisxl-v5-0",
+  "category": "Imagem",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-sg161222-realvisxl-v5-0",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/SG161222/RealVisXL_V5.0",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-sg161222-realvisxl-v5-0-1",
+      "url": "https://huggingface.co/SG161222/RealVisXL_V5.0",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-sg161222-realvisxl-v5-0-2",
+      "url": "https://civitai.com/models/139562",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "REFERENCIA_CRUZADA_CARD_HF_API_TLS_BLOCKED",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-sg161222-realvisxl-v5-0-3",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-sg161222-realvisxl-v5-0",
+    "lock": "NAO_TESTADO",
+    "steps": "Comparar textura e geometria de produto sintético",
+    "source_ids": [
+      "SRC-AI-sg161222-realvisxl-v5-0-1",
+      "SRC-AI-sg161222-realvisxl-v5-0-2",
+      "SRC-AI-sg161222-realvisxl-v5-0-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-sg161222-realvisxl-v5-0",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers SDXL, safetensors; aproximadamente 2,57B reportados",
+    "source_ids": [
+      "SRC-AI-sg161222-realvisxl-v5-0-1",
+      "SRC-AI-sg161222-realvisxl-v5-0-2",
+      "SRC-AI-sg161222-realvisxl-v5-0-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-sg161222-realvisxl-v5-0",
+    "lock": "DOCUMENTADO",
+    "description": "Fotorrealismo e cenas de produto",
+    "source_ids": [
+      "SRC-AI-sg161222-realvisxl-v5-0-1",
+      "SRC-AI-sg161222-realvisxl-v5-0-2",
+      "SRC-AI-sg161222-realvisxl-v5-0-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-sg161222-realvisxl-v5-0",
+    "lock": "REVISAR_VERSAO",
+    "description": "OpenRAIL++ (tag HF)",
+    "source_ids": [
+      "SRC-AI-sg161222-realvisxl-v5-0-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-sg161222-realvisxl-v5-0",
+    "lock": "NOT_RUN",
+    "planned": "Comparar textura e geometria de produto sintético"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-sg161222-realvisxl-v5-0",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-sg161222-realvisxl-v5-0",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

@@ -11,7 +11,7 @@ for f in sorted((ROOT/"catalogo").glob("*/*/LOCK.json")):
 orgs=json.loads((ROOT/"empresas/INDEX.json").read_text(encoding="utf-8"))["items"]
 by_profile={o["profile"].lower():o for o in orgs}
 aliases={"anthropic":"Anthropic","openai":"openai","alibaba":"Qwen","wan":"Wan-AI","paddlepaddle":"PaddlePaddle","lightricks":"Lightricks","sand-ai":"sand-ai","comfy-org":"Comfy-Org"}
-special={"catalogo/openuncensored/qwen4-35b-a3b-uncensored-gguf":"Derivado comunitário","catalogo/patientx/comfyui-zluda":"Fork comunitário","catalogo/ggml-org/qwen4-35b-a3b-gguf":"Conversão de terceiro","catalogo/stabilityai/stable-diffusion-1-5":"Espelho comunitário"}
+special={"catalogo/openuncensored/qwen4-35b-a3b-uncensored-gguf":"Derivado comunitário","catalogo/patientx/comfyui-zluda":"Fork comunitário","catalogo/ggml-org/qwen4-35b-a3b-gguf":"Conversão de terceiro","catalogo/stabilityai/stable-diffusion-1-5":"Espelho comunitário","catalogo/rundiffusion/juggernaut-xl":"Derivado — publicador identificado","catalogo/lykon/dreamshaper":"Derivado — publicador identificado","catalogo/lykon/dreamshaper-xl-1-0":"Derivado — publicador identificado","catalogo/sg161222/realvisxl-v5-0":"Derivado — publicador identificado","catalogo/h94/ip-adapter":"Projeto/publicador — conferir","catalogo/diffusers/controlnet-canny-sdxl-1-0":"Projeto/publicador — conferir","catalogo/civitai/cli":"Fonte primária — Civitai","catalogo/civitai/mcp-server":"Fonte primária — Civitai","catalogo/civitai/gen-skill":"Fonte primária — Civitai"}
 def origin(i):
     if i["path"] in special: return special[i["path"]]
     u=i["url"]

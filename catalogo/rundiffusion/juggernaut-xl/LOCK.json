@@ -1,0 +1,87 @@
+{
+  "id": "AI-rundiffusion-juggernaut-xl",
+  "name": "Juggernaut XL",
+  "vendor": "rundiffusion",
+  "slug": "juggernaut-xl",
+  "category": "Imagem",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-rundiffusion-juggernaut-xl",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/RunDiffusion/Juggernaut-XL",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-rundiffusion-juggernaut-xl-1",
+      "url": "https://huggingface.co/RunDiffusion/Juggernaut-XL",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-rundiffusion-juggernaut-xl-2",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-rundiffusion-juggernaut-xl",
+    "lock": "NAO_TESTADO",
+    "steps": "A/B fotografia de objeto sintético versus SDXL base",
+    "source_ids": [
+      "SRC-AI-rundiffusion-juggernaut-xl-1",
+      "SRC-AI-rundiffusion-juggernaut-xl-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-rundiffusion-juggernaut-xl",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers SDXL; testar checkpoint adequado e offload",
+    "source_ids": [
+      "SRC-AI-rundiffusion-juggernaut-xl-1",
+      "SRC-AI-rundiffusion-juggernaut-xl-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-rundiffusion-juggernaut-xl",
+    "lock": "DOCUMENTADO",
+    "description": "Fotografia e render de produto",
+    "source_ids": [
+      "SRC-AI-rundiffusion-juggernaut-xl-1",
+      "SRC-AI-rundiffusion-juggernaut-xl-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-rundiffusion-juggernaut-xl",
+    "lock": "REVISAR_VERSAO",
+    "description": "CreativeML OpenRAIL-M (tag HF; revisar licença integral e base)",
+    "source_ids": [
+      "SRC-AI-rundiffusion-juggernaut-xl-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-rundiffusion-juggernaut-xl",
+    "lock": "NOT_RUN",
+    "planned": "A/B fotografia de objeto sintético versus SDXL base"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-rundiffusion-juggernaut-xl",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-rundiffusion-juggernaut-xl",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

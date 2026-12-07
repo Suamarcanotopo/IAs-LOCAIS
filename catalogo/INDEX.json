@@ -200,6 +200,24 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
+      "id": "AI-black-forest-labs-flux-1-canny-dev-lora",
+      "path": "catalogo/black-forest-labs/flux-1-canny-dev-lora",
+      "name": "FLUX.1 Canny dev LoRA",
+      "category": "Edição de imagens",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-Canny-dev-lora"
+    },
+    {
+      "id": "AI-black-forest-labs-flux-1-depth-dev-lora",
+      "path": "catalogo/black-forest-labs/flux-1-depth-dev-lora",
+      "name": "FLUX.1 Depth dev LoRA",
+      "category": "Edição de imagens",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev-lora"
+    },
+    {
       "id": "AI-black-forest-labs-flux-1-schnell",
       "path": "catalogo/black-forest-labs/flux-1-schnell",
       "name": "FLUX.1 schnell",
@@ -227,6 +245,15 @@
       "url": "https://huggingface.co/briaai/RMBG-2.0"
     },
     {
+      "id": "AI-bytedance-animatediff-lightning",
+      "path": "catalogo/bytedance/animatediff-lightning",
+      "name": "AnimateDiff-Lightning",
+      "category": "Vídeo",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ByteDance/AnimateDiff-Lightning"
+    },
+    {
       "id": "AI-bytedance-latentsync-1-6",
       "path": "catalogo/bytedance/latentsync-1-6",
       "name": "LatentSync-1.6",
@@ -245,6 +272,15 @@
       "url": "https://huggingface.co/bytedance-research/LVFace"
     },
     {
+      "id": "AI-bytedance-sdxl-lightning",
+      "path": "catalogo/bytedance/sdxl-lightning",
+      "name": "SDXL-Lightning",
+      "category": "Imagem",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ByteDance/SDXL-Lightning"
+    },
+    {
       "id": "AI-bytedance-ui-tars-1-5-7b",
       "path": "catalogo/bytedance/ui-tars-1-5-7b",
       "name": "UI-TARS-1.5-7B",
@@ -261,6 +297,33 @@
       "tier": "Hardware a dimensionar — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/cerebras/Qwen3-Coder-REAP-25B-A3B"
+    },
+    {
+      "id": "AI-civitai-cli",
+      "path": "catalogo/civitai/cli",
+      "name": "Civitai CLI",
+      "category": "Ferramentas",
+      "tier": "CLI local / rede — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/civitai/cli"
+    },
+    {
+      "id": "AI-civitai-gen-skill",
+      "path": "catalogo/civitai/gen-skill",
+      "name": "Civitai Gen Skill (serviço remoto)",
+      "category": "Ferramentas",
+      "tier": "Skill local / inferência remota — referência",
+      "status": "REFERENCIA_SEM_PESOS",
+      "url": "https://github.com/civitai/civitai-gen-skill"
+    },
+    {
+      "id": "AI-civitai-mcp-server",
+      "path": "catalogo/civitai/mcp-server",
+      "name": "Civitai MCP Server",
+      "category": "Ferramentas",
+      "tier": "Servidor local ou remoto — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/civitai/civitai-mcp-server"
     },
     {
       "id": "AI-cloudflare-clef",
@@ -315,6 +378,15 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B"
+    },
+    {
+      "id": "AI-diffusers-controlnet-canny-sdxl-1-0",
+      "path": "catalogo/diffusers/controlnet-canny-sdxl-1-0",
+      "name": "ControlNet Canny SDXL 1.0",
+      "category": "Edição de imagens",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/diffusers/controlnet-canny-sdxl-1.0"
     },
     {
       "id": "AI-ekam-libra-tts",
@@ -387,6 +459,15 @@
       "tier": "Hardware a dimensionar — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/google/vit-base-patch16-224"
+    },
+    {
+      "id": "AI-h94-ip-adapter",
+      "path": "catalogo/h94/ip-adapter",
+      "name": "IP-Adapter",
+      "category": "Edição de imagens",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/h94/IP-Adapter"
     },
     {
       "id": "AI-hexgrad-kokoro-82m",
@@ -612,6 +693,24 @@
       "tier": "Hardware a dimensionar — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/lmarena-ai/p2l-7b-grk-02222025"
+    },
+    {
+      "id": "AI-lykon-dreamshaper",
+      "path": "catalogo/lykon/dreamshaper",
+      "name": "DreamShaper",
+      "category": "Imagem",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Lykon/DreamShaper"
+    },
+    {
+      "id": "AI-lykon-dreamshaper-xl-1-0",
+      "path": "catalogo/lykon/dreamshaper-xl-1-0",
+      "name": "DreamShaper XL 1.0",
+      "category": "Imagem",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Lykon/dreamshaper-xl-1-0"
     },
     {
       "id": "AI-meta-contriever",
@@ -1010,6 +1109,15 @@
       "url": "https://huggingface.co/ResembleAI/chatterbox"
     },
     {
+      "id": "AI-rundiffusion-juggernaut-xl",
+      "path": "catalogo/rundiffusion/juggernaut-xl",
+      "name": "Juggernaut XL",
+      "category": "Imagem",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/RunDiffusion/Juggernaut-XL"
+    },
+    {
       "id": "AI-runwayml-praxis-1-droid",
       "path": "catalogo/runwayml/praxis-1-droid",
       "name": "praxis-1-droid",
@@ -1125,6 +1233,15 @@
       "tier": "Hardware a dimensionar — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/sesame/csm-1b"
+    },
+    {
+      "id": "AI-sg161222-realvisxl-v5-0",
+      "path": "catalogo/sg161222/realvisxl-v5-0",
+      "name": "RealVisXL V5.0",
+      "category": "Imagem",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/SG161222/RealVisXL_V5.0"
     },
     {
       "id": "AI-stabilityai-sdxl-base-1-0",

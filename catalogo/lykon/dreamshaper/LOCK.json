@@ -1,0 +1,98 @@
+{
+  "id": "AI-lykon-dreamshaper",
+  "name": "DreamShaper",
+  "vendor": "lykon",
+  "slug": "dreamshaper",
+  "category": "Imagem",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-lykon-dreamshaper",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Lykon/DreamShaper",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-lykon-dreamshaper-1",
+      "url": "https://huggingface.co/Lykon/DreamShaper",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-lykon-dreamshaper-2",
+      "url": "https://civitai.com/models/4384/dreamshaper",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "REFERENCIA_CRUZADA_CARD_HF_API_TLS_BLOCKED",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-lykon-dreamshaper-3",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-lykon-dreamshaper",
+    "lock": "NAO_TESTADO",
+    "steps": "Comparar estilo, briefing e memória com base correspondente",
+    "source_ids": [
+      "SRC-AI-lykon-dreamshaper-1",
+      "SRC-AI-lykon-dreamshaper-2",
+      "SRC-AI-lykon-dreamshaper-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-lykon-dreamshaper",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers; selecionar arquitetura/versão do card, sem misturar SD1.x e SDXL",
+    "source_ids": [
+      "SRC-AI-lykon-dreamshaper-1",
+      "SRC-AI-lykon-dreamshaper-2",
+      "SRC-AI-lykon-dreamshaper-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-lykon-dreamshaper",
+    "lock": "DOCUMENTADO",
+    "description": "Ilustração e arte conceitual",
+    "source_ids": [
+      "SRC-AI-lykon-dreamshaper-1",
+      "SRC-AI-lykon-dreamshaper-2",
+      "SRC-AI-lykon-dreamshaper-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-lykon-dreamshaper",
+    "lock": "REVISAR_VERSAO",
+    "description": "other (tag HF)",
+    "source_ids": [
+      "SRC-AI-lykon-dreamshaper-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-lykon-dreamshaper",
+    "lock": "NOT_RUN",
+    "planned": "Comparar estilo, briefing e memória com base correspondente"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-lykon-dreamshaper",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-lykon-dreamshaper",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

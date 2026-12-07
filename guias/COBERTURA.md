@@ -7,3 +7,6 @@ Música e efeitos sonoros passam a ter candidatos documentais; diarização tamb
 
 ## R5.2
 147 fichas individuais; 78 publicadores consultados, 355 links de descoberta. A soma de 11.507 registros do Hub não é número de modelos únicos nem de fichas homologadas. [Diretório](../empresas/README.md).
+
+## R5.3
+160 fichas; [Civitai](CIVITAI.md) como fonte visual complementar. 78 perfis HF preservados; nenhuma instalação homologada.

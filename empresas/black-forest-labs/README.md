@@ -22,3 +22,7 @@ Família: **FLUX**. Especialidade: Imagem e edição. Registros reportados: 44. 
 
 ## Orientação
 Identidade do publicador não equivale a licença aberta, pesos disponíveis ou instalação validada. Perfis pendentes não são oficiais confirmados. Divisões e marcas podem pertencer ao mesmo grupo; não é censo jurídico. Modelos comunitários históricos não são excluídos, mas não são fontes corporativas oficiais. Verifique model card, revisão, licença, runtime, dependências e hardware antes de executar. [Diretório](../README.md) · [Catálogo](../../README.md)
+
+## R5.3 — novos recursos
+- [FLUX.1 Depth dev LoRA](../../catalogo/black-forest-labs/flux-1-depth-dev-lora/README.md)
+- [FLUX.1 Canny dev LoRA](../../catalogo/black-forest-labs/flux-1-canny-dev-lora/README.md)

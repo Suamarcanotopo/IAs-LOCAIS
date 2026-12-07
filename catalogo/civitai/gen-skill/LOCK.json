@@ -1,0 +1,109 @@
+{
+  "id": "AI-civitai-gen-skill",
+  "name": "Civitai Gen Skill (serviço remoto)",
+  "vendor": "civitai",
+  "slug": "gen-skill",
+  "category": "Ferramentas",
+  "tier": "Skill local / inferência remota — referência",
+  "status": "REFERENCIA_SEM_PESOS",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-civitai-gen-skill",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/civitai/civitai-gen-skill",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-civitai-gen-skill-1",
+      "url": "https://github.com/civitai/civitai-gen-skill",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-civitai-gen-skill-2",
+      "url": "https://github.com/civitai/civitai-gen-skill/blob/main/civitai-gen/SKILL.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-civitai-gen-skill-3",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/orchestration/guide/workflows.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-civitai-gen-skill-4",
+      "url": "https://github.com/civitai/civitai-mcp-server",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-civitai-gen-skill",
+    "lock": "NAO_TESTADO",
+    "steps": "Estudar schema offline e mock de submit/poll/download; nenhuma chamada paga/publicação sem autorização",
+    "source_ids": [
+      "SRC-AI-civitai-gen-skill-1",
+      "SRC-AI-civitai-gen-skill-2",
+      "SRC-AI-civitai-gen-skill-3",
+      "SRC-AI-civitai-gen-skill-4"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-civitai-gen-skill",
+    "lock": "NAO_MEDIDO",
+    "description": "Node.js 18+, rede, chave API para geração; execução do CLI local não implica inferência local",
+    "source_ids": [
+      "SRC-AI-civitai-gen-skill-1",
+      "SRC-AI-civitai-gen-skill-2",
+      "SRC-AI-civitai-gen-skill-3",
+      "SRC-AI-civitai-gen-skill-4"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-civitai-gen-skill",
+    "lock": "DOCUMENTADO",
+    "description": "Receitas para geração de imagem, vídeo, áudio e transcrição via API",
+    "source_ids": [
+      "SRC-AI-civitai-gen-skill-1",
+      "SRC-AI-civitai-gen-skill-2",
+      "SRC-AI-civitai-gen-skill-3",
+      "SRC-AI-civitai-gen-skill-4"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-civitai-gen-skill",
+    "lock": "REVISAR_VERSAO",
+    "description": "MIT declarada no SKILL.md; direitos de motores separados",
+    "source_ids": [
+      "SRC-AI-civitai-gen-skill-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-civitai-gen-skill",
+    "lock": "NOT_RUN",
+    "planned": "Estudar schema offline e mock de submit/poll/download; nenhuma chamada paga/publicação sem autorização"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-civitai-gen-skill",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-civitai-gen-skill",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

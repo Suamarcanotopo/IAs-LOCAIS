@@ -1,0 +1,87 @@
+{
+  "id": "AI-black-forest-labs-flux-1-depth-dev-lora",
+  "name": "FLUX.1 Depth dev LoRA",
+  "vendor": "black-forest-labs",
+  "slug": "flux-1-depth-dev-lora",
+  "category": "Edição de imagens",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-black-forest-labs-flux-1-depth-dev-lora",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev-lora",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-black-forest-labs-flux-1-depth-dev-lora-1",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-Depth-dev-lora",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-black-forest-labs-flux-1-depth-dev-lora-2",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-black-forest-labs-flux-1-depth-dev-lora",
+    "lock": "NAO_TESTADO",
+    "steps": "Comparar geometria/perspectiva com mapa sintético; não aplicar a SDXL",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-1-depth-dev-lora-1",
+      "SRC-AI-black-forest-labs-flux-1-depth-dev-lora-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-black-forest-labs-flux-1-depth-dev-lora",
+    "lock": "NAO_MEDIDO",
+    "description": "FLUX.1 dev compatível, encoder, mapa de profundidade; conferir licença e requisitos",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-1-depth-dev-lora-1",
+      "SRC-AI-black-forest-labs-flux-1-depth-dev-lora-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-black-forest-labs-flux-1-depth-dev-lora",
+    "lock": "DOCUMENTADO",
+    "description": "Condicionamento por profundidade",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-1-depth-dev-lora-1",
+      "SRC-AI-black-forest-labs-flux-1-depth-dev-lora-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-black-forest-labs-flux-1-depth-dev-lora",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença própria, gated; não presumir uso comercial",
+    "source_ids": [
+      "SRC-AI-black-forest-labs-flux-1-depth-dev-lora-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-black-forest-labs-flux-1-depth-dev-lora",
+    "lock": "NOT_RUN",
+    "planned": "Comparar geometria/perspectiva com mapa sintético; não aplicar a SDXL"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-black-forest-labs-flux-1-depth-dev-lora",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-black-forest-labs-flux-1-depth-dev-lora",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

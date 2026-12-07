@@ -1,0 +1,87 @@
+{
+  "id": "AI-diffusers-controlnet-canny-sdxl-1-0",
+  "name": "ControlNet Canny SDXL 1.0",
+  "vendor": "diffusers",
+  "slug": "controlnet-canny-sdxl-1-0",
+  "category": "Edição de imagens",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-diffusers-controlnet-canny-sdxl-1-0",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/diffusers/controlnet-canny-sdxl-1.0",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-diffusers-controlnet-canny-sdxl-1-0-1",
+      "url": "https://huggingface.co/diffusers/controlnet-canny-sdxl-1.0",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-diffusers-controlnet-canny-sdxl-1-0-2",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-diffusers-controlnet-canny-sdxl-1-0",
+    "lock": "NAO_TESTADO",
+    "steps": "Rejeitar base incompatível; comparar contornos com referência",
+    "source_ids": [
+      "SRC-AI-diffusers-controlnet-canny-sdxl-1-0-1",
+      "SRC-AI-diffusers-controlnet-canny-sdxl-1-0-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-diffusers-controlnet-canny-sdxl-1-0",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers, safetensors; nome/card SDXL; tag de base SD1.5 conflitante, confirmar configuração antes de uso",
+    "source_ids": [
+      "SRC-AI-diffusers-controlnet-canny-sdxl-1-0-1",
+      "SRC-AI-diffusers-controlnet-canny-sdxl-1-0-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-diffusers-controlnet-canny-sdxl-1-0",
+    "lock": "DOCUMENTADO",
+    "description": "Condicionamento por contornos",
+    "source_ids": [
+      "SRC-AI-diffusers-controlnet-canny-sdxl-1-0-1",
+      "SRC-AI-diffusers-controlnet-canny-sdxl-1-0-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-diffusers-controlnet-canny-sdxl-1-0",
+    "lock": "REVISAR_VERSAO",
+    "description": "OpenRAIL++ (tag HF)",
+    "source_ids": [
+      "SRC-AI-diffusers-controlnet-canny-sdxl-1-0-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-diffusers-controlnet-canny-sdxl-1-0",
+    "lock": "NOT_RUN",
+    "planned": "Rejeitar base incompatível; comparar contornos com referência"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-diffusers-controlnet-canny-sdxl-1-0",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-diffusers-controlnet-canny-sdxl-1-0",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

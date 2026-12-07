@@ -1,0 +1,98 @@
+{
+  "id": "AI-bytedance-sdxl-lightning",
+  "name": "SDXL-Lightning",
+  "vendor": "bytedance",
+  "slug": "sdxl-lightning",
+  "category": "Imagem",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-bytedance-sdxl-lightning",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/ByteDance/SDXL-Lightning",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-bytedance-sdxl-lightning-1",
+      "url": "https://huggingface.co/ByteDance/SDXL-Lightning",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-bytedance-sdxl-lightning-2",
+      "url": "https://arxiv.org/abs/2402.13929",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-bytedance-sdxl-lightning-3",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-bytedance-sdxl-lightning",
+    "lock": "NAO_TESTADO",
+    "steps": "Comparar 2/4/8 passos com baseline e medir qualidade/tempo",
+    "source_ids": [
+      "SRC-AI-bytedance-sdxl-lightning-1",
+      "SRC-AI-bytedance-sdxl-lightning-2",
+      "SRC-AI-bytedance-sdxl-lightning-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-bytedance-sdxl-lightning",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers; escolher UNet/LoRA e sampler/steps conforme variante; não empilhar em checkpoint já destilado",
+    "source_ids": [
+      "SRC-AI-bytedance-sdxl-lightning-1",
+      "SRC-AI-bytedance-sdxl-lightning-2",
+      "SRC-AI-bytedance-sdxl-lightning-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-bytedance-sdxl-lightning",
+    "lock": "DOCUMENTADO",
+    "description": "Aceleração de geração SDXL por destilação",
+    "source_ids": [
+      "SRC-AI-bytedance-sdxl-lightning-1",
+      "SRC-AI-bytedance-sdxl-lightning-2",
+      "SRC-AI-bytedance-sdxl-lightning-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-bytedance-sdxl-lightning",
+    "lock": "REVISAR_VERSAO",
+    "description": "OpenRAIL++ (tag HF)",
+    "source_ids": [
+      "SRC-AI-bytedance-sdxl-lightning-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-bytedance-sdxl-lightning",
+    "lock": "NOT_RUN",
+    "planned": "Comparar 2/4/8 passos com baseline e medir qualidade/tempo"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-bytedance-sdxl-lightning",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-bytedance-sdxl-lightning",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

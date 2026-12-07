@@ -1,0 +1,87 @@
+{
+  "id": "AI-lykon-dreamshaper-xl-1-0",
+  "name": "DreamShaper XL 1.0",
+  "vendor": "lykon",
+  "slug": "dreamshaper-xl-1-0",
+  "category": "Imagem",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-lykon-dreamshaper-xl-1-0",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Lykon/dreamshaper-xl-1-0",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-lykon-dreamshaper-xl-1-0-1",
+      "url": "https://huggingface.co/Lykon/dreamshaper-xl-1-0",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-lykon-dreamshaper-xl-1-0-2",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-lykon-dreamshaper-xl-1-0",
+    "lock": "NAO_TESTADO",
+    "steps": "A/B com SDXL base, medir fidelidade e custo",
+    "source_ids": [
+      "SRC-AI-lykon-dreamshaper-xl-1-0-1",
+      "SRC-AI-lykon-dreamshaper-xl-1-0-2"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-lykon-dreamshaper-xl-1-0",
+    "lock": "NAO_MEDIDO",
+    "description": "Diffusers SDXL, safetensors; aproximadamente 2,57B reportados",
+    "source_ids": [
+      "SRC-AI-lykon-dreamshaper-xl-1-0-1",
+      "SRC-AI-lykon-dreamshaper-xl-1-0-2"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-lykon-dreamshaper-xl-1-0",
+    "lock": "DOCUMENTADO",
+    "description": "Arte conceitual SDXL",
+    "source_ids": [
+      "SRC-AI-lykon-dreamshaper-xl-1-0-1",
+      "SRC-AI-lykon-dreamshaper-xl-1-0-2"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-lykon-dreamshaper-xl-1-0",
+    "lock": "REVISAR_VERSAO",
+    "description": "OpenRAIL++ (tag HF)",
+    "source_ids": [
+      "SRC-AI-lykon-dreamshaper-xl-1-0-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-lykon-dreamshaper-xl-1-0",
+    "lock": "NOT_RUN",
+    "planned": "A/B com SDXL base, medir fidelidade e custo"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-lykon-dreamshaper-xl-1-0",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-lykon-dreamshaper-xl-1-0",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

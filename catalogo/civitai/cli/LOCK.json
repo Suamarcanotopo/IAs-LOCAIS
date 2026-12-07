@@ -1,0 +1,98 @@
+{
+  "id": "AI-civitai-cli",
+  "name": "Civitai CLI",
+  "vendor": "civitai",
+  "slug": "cli",
+  "category": "Ferramentas",
+  "tier": "CLI local / rede — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-civitai-cli",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/civitai/cli",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-civitai-cli-1",
+      "url": "https://github.com/civitai/cli",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "publicador"
+    },
+    {
+      "id": "SRC-AI-civitai-cli-2",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/models.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    },
+    {
+      "id": "SRC-AI-civitai-cli-3",
+      "url": "https://github.com/civitai/civitai-developer-docs/blob/main/site/reference/model-versions.md",
+      "checked_at": "2026-12-07",
+      "revision": null,
+      "lock_status": "DOCUMENTACAO_OU_METADADOS_PIN_PENDENTE",
+      "kind": "referencia_relacionada"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-civitai-cli",
+    "lock": "NAO_TESTADO",
+    "steps": "Em sandbox, apenas consulta pública; testar TLS, paginação, erro de auth e hash; sem credenciais em URL",
+    "source_ids": [
+      "SRC-AI-civitai-cli-1",
+      "SRC-AI-civitai-cli-2",
+      "SRC-AI-civitai-cli-3"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-civitai-cli",
+    "lock": "NAO_MEDIDO",
+    "description": "Executável local; dependências e versão a fixar; rede para consultas; não é motor de inferência",
+    "source_ids": [
+      "SRC-AI-civitai-cli-1",
+      "SRC-AI-civitai-cli-2",
+      "SRC-AI-civitai-cli-3"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-civitai-cli",
+    "lock": "DOCUMENTADO",
+    "description": "Consultar e baixar recursos por terminal, com autorização",
+    "source_ids": [
+      "SRC-AI-civitai-cli-1",
+      "SRC-AI-civitai-cli-2",
+      "SRC-AI-civitai-cli-3"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-civitai-cli",
+    "lock": "REVISAR_VERSAO",
+    "description": "Revisar licença do commit",
+    "source_ids": [
+      "SRC-AI-civitai-cli-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-civitai-cli",
+    "lock": "NOT_RUN",
+    "planned": "Em sandbox, apenas consulta pública; testar TLS, paginação, erro de auth e hash; sem credenciais em URL"
+  },
+  "knowledge": {
+    "id": "KNOW-AI-civitai-cli",
+    "lock": "REV_1",
+    "limitation": "Metadados/documentação, sem download, checksum de pesos, instalação ou revisão independente. API Civitai TLS BLOCKED no REX; links cruzados não confirmam bytes iguais."
+  },
+  "wiring": {
+    "id": "WIRE-AI-civitai-cli",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json",
+    "source_guide": "guias/CIVITAI.md"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}
