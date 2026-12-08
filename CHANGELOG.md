@@ -42,3 +42,6 @@
 ## R5.3 — 2026-12-07
 - Civitai: documentação oficial, MCP, CLI, Gen Skill; 10 modelos locais correlatos e 3 ferramentas/referências, total 160 fichas.
 - Fonte da plataforma distinta de autoria; TLS API direto bloqueado, sem bypass; hashes e licença integral pendentes.
+
+## 2026-12-08 — candidato de curadoria de código
+16 fichas novas (176 total); preservados IDs existentes, guia defensivo e extensão de aprendizado. Sem download, instalação ou promoção.

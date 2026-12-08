@@ -1,0 +1,75 @@
+{
+  "id": "AI-vllm-project-vllm",
+  "name": "vLLM",
+  "vendor": "vllm-project",
+  "slug": "vllm",
+  "category": "Ferramentas",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-vllm-project-vllm",
+    "lock": "CANDIDATO",
+    "upstream": "https://github.com/vllm-project/vllm",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-vllm-project-vllm-1",
+      "url": "https://github.com/vllm-project/vllm",
+      "checked_at": "2026-12-08",
+      "revision": null,
+      "lock_status": "REFERENCIA_PRIMARIA_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-vllm-project-vllm",
+    "lock": "NAO_TESTADO",
+    "steps": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento.",
+    "source_ids": [
+      "SRC-AI-vllm-project-vllm-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-vllm-project-vllm",
+    "lock": "NAO_MEDIDO",
+    "description": "Verificar GPU, backend, SO e modelo.",
+    "source_ids": [
+      "SRC-AI-vllm-project-vllm-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-vllm-project-vllm",
+    "lock": "DOCUMENTADO",
+    "description": "Motor de inferência e serving.",
+    "source_ids": [
+      "SRC-AI-vllm-project-vllm-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-vllm-project-vllm",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença/termos integrais e variante a confirmar; não homologado.",
+    "source_ids": [
+      "SRC-AI-vllm-project-vllm-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-vllm-project-vllm",
+    "lock": "NOT_RUN",
+    "planned": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-vllm-project-vllm",
+    "lock": "REV_1",
+    "limitation": "Uso defensivo candidato; sem benchmark, instalação, pin, checksum ou prova de adequação."
+  },
+  "wiring": {
+    "id": "WIRE-AI-vllm-project-vllm",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

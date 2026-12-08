@@ -1,0 +1,75 @@
+{
+  "id": "AI-deepseek-deepseek-coder-v2-lite-instruct",
+  "name": "DeepSeek Coder V2 Lite Instruct",
+  "vendor": "deepseek",
+  "slug": "deepseek-coder-v2-lite-instruct",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-deepseek-deepseek-coder-v2-lite-instruct",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-deepseek-deepseek-coder-v2-lite-instruct-1",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
+      "checked_at": "2026-12-08",
+      "revision": null,
+      "lock_status": "REFERENCIA_PRIMARIA_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-deepseek-deepseek-coder-v2-lite-instruct",
+    "lock": "NAO_TESTADO",
+    "steps": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-coder-v2-lite-instruct-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-deepseek-deepseek-coder-v2-lite-instruct",
+    "lock": "NAO_MEDIDO",
+    "description": "16B totais, 2,4B ativos conforme model card; medir memória e backend.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-coder-v2-lite-instruct-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-deepseek-deepseek-coder-v2-lite-instruct",
+    "lock": "DOCUMENTADO",
+    "description": "Análise e correção de código.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-coder-v2-lite-instruct-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-deepseek-deepseek-coder-v2-lite-instruct",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença/termos integrais e variante a confirmar; não homologado.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-coder-v2-lite-instruct-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-deepseek-deepseek-coder-v2-lite-instruct",
+    "lock": "NOT_RUN",
+    "planned": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-deepseek-deepseek-coder-v2-lite-instruct",
+    "lock": "REV_1",
+    "limitation": "Uso defensivo candidato; sem benchmark, instalação, pin, checksum ou prova de adequação."
+  },
+  "wiring": {
+    "id": "WIRE-AI-deepseek-deepseek-coder-v2-lite-instruct",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

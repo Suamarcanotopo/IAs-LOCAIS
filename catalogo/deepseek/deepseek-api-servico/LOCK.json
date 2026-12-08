@@ -1,0 +1,75 @@
+{
+  "id": "AI-deepseek-deepseek-api-servico",
+  "name": "DeepSeek API — serviço",
+  "vendor": "deepseek",
+  "slug": "deepseek-api-servico",
+  "category": "Texto e código",
+  "tier": "Referência — serviço remoto",
+  "status": "REFERENCIA_SEM_PESOS",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-deepseek-deepseek-api-servico",
+    "lock": "CANDIDATO",
+    "upstream": "https://api-docs.deepseek.com/",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-deepseek-deepseek-api-servico-1",
+      "url": "https://api-docs.deepseek.com/",
+      "checked_at": "2026-12-08",
+      "revision": null,
+      "lock_status": "REFERENCIA_PRIMARIA_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-deepseek-deepseek-api-servico",
+    "lock": "NAO_TESTADO",
+    "steps": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-api-servico-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-deepseek-deepseek-api-servico",
+    "lock": "NAO_MEDIDO",
+    "description": "Conta/API; custos e limites a confirmar.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-api-servico-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-deepseek-deepseek-api-servico",
+    "lock": "DOCUMENTADO",
+    "description": "Análise de código.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-api-servico-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-deepseek-deepseek-api-servico",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença/termos integrais e variante a confirmar; não homologado.",
+    "source_ids": [
+      "SRC-AI-deepseek-deepseek-api-servico-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-deepseek-deepseek-api-servico",
+    "lock": "NOT_RUN",
+    "planned": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-deepseek-deepseek-api-servico",
+    "lock": "REV_1",
+    "limitation": "Uso defensivo candidato; sem benchmark, instalação, pin, checksum ou prova de adequação."
+  },
+  "wiring": {
+    "id": "WIRE-AI-deepseek-deepseek-api-servico",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

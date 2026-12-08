@@ -34,3 +34,6 @@ Base d2d3ddbfc37161208e165274f29e079d62234b0e. 64 fichas adicionadas (147 total)
 
 ## R5.3 — 2026-12-07
 Baseline 49bafe63033db969a6bd1eff66f5fc770686659e. 10 modelos e 3 ferramentas/referências adicionados; 160 fichas, 147 IDs anteriores preservados. API Civitai REX TLS BLOCKED; metadados HF 10/10 consultados; dois links cruzados de autores, não versões/bytes verificados. Guia Civitai; nenhuma execução/download/API paga, revisão de licença e pins pendentes; CI pendente. Skill externa não instalada. Rollback por revert.
+
+## Curadoria de código — 08/12/2026 (Draft)
+Baseline d8a9cb398459fc9b5523542868e0f3901f1b0847. 160 fichas preservadas, 16 novas fichas, total 176; 7 modelos, 4 ferramentas, 5 serviços. Guia conecta fichas existentes e novas. Fontes de publicadores consultadas, Qwen serviço conteúdo indisponível; pin, licença integral, execução, CI e revisão independente NOT_RUN. PR #1 aberta com paths README/HANDOFF; reconciliar antes de merge. Nenhuma informação privada publicada. Rollback: fechar PR.

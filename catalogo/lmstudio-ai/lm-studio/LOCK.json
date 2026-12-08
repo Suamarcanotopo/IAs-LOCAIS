@@ -1,0 +1,75 @@
+{
+  "id": "AI-lmstudio-ai-lm-studio",
+  "name": "LM Studio",
+  "vendor": "lmstudio-ai",
+  "slug": "lm-studio",
+  "category": "Ferramentas",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-lmstudio-ai-lm-studio",
+    "lock": "CANDIDATO",
+    "upstream": "https://lmstudio.ai/docs/app",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-lmstudio-ai-lm-studio-1",
+      "url": "https://lmstudio.ai/docs/app",
+      "checked_at": "2026-12-08",
+      "revision": null,
+      "lock_status": "REFERENCIA_PRIMARIA_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-lmstudio-ai-lm-studio",
+    "lock": "NAO_TESTADO",
+    "steps": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento.",
+    "source_ids": [
+      "SRC-AI-lmstudio-ai-lm-studio-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-lmstudio-ai-lm-studio",
+    "lock": "NAO_MEDIDO",
+    "description": "Verificar sistema, driver, backend, modelo e termos.",
+    "source_ids": [
+      "SRC-AI-lmstudio-ai-lm-studio-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-lmstudio-ai-lm-studio",
+    "lock": "DOCUMENTADO",
+    "description": "Interface e servidor de inferência local.",
+    "source_ids": [
+      "SRC-AI-lmstudio-ai-lm-studio-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-lmstudio-ai-lm-studio",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença/termos integrais e variante a confirmar; não homologado.",
+    "source_ids": [
+      "SRC-AI-lmstudio-ai-lm-studio-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-lmstudio-ai-lm-studio",
+    "lock": "NOT_RUN",
+    "planned": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-lmstudio-ai-lm-studio",
+    "lock": "REV_1",
+    "limitation": "Uso defensivo candidato; sem benchmark, instalação, pin, checksum ou prova de adequação."
+  },
+  "wiring": {
+    "id": "WIRE-AI-lmstudio-ai-lm-studio",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}
