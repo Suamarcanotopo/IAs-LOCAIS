@@ -14,3 +14,6 @@ REV 1 · 02/12/2026. Adaptado das oito leis Laner; sem dados, referências priva
 | L08 | VERSIONAMENTO | Revisões, dependências, histórico permitido e rollback. |
 
 Upside First, No Downgrade: preservar capacidades e histórico lícito, sem ocultar falhas. Lock não congela evolução. LGPD by design: nada de dados pessoais, segredos ou vozes de terceiros sem autorização. Autoridade humana para promoção; ECP coordena desenho, GitHub Flow organiza PR, revisão independente desafia provas. Nenhuma skill externa executada nesta revisão. Fonte oficial não equivale a homologação. Nunca executar código remoto ou custom nodes na automação de pesquisa. Alteração de licença, hash ou upstream rebaixa elegibilidade até revisão.
+
+## Aprendizado reutilizável
+[Extensão proposta às leis L01/L02/L04/L08](governanca/APRENDIZADO-REUTILIZAVEL.md). Não é autoridade nova nem autorização de execução.

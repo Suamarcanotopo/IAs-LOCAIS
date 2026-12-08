@@ -146,8 +146,10 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 
 [Guia de modelos, LoRAs, ControlNet, MCP, Skills e segurança](guias/CIVITAI.md). Plataforma oficial; publicadores e licenças variam. 10 modelos/recursos locais candidatos e 3 ferramentas/referências adicionados nesta revisão. API direta bloqueada por TLS; fontes dos publicadores consultadas via Hugging Face. Nenhuma homologação.
 
+[**Guia de IA para análise defensiva de código**](guias/IA-SEGURANCA-CODIGO.md) · [Regra de aprendizado reutilizável](governanca/APRENDIZADO-REUTILIZAVEL.md)
+
 <!-- INDEX:BEGIN -->
-**Estado:** 160 fichas documentais; nenhuma instalação homologada nesta revisão.
+**Estado:** 176 fichas documentais; nenhuma instalação homologada nesta revisão.
 
 ## Encontre por finalidade
 
@@ -207,11 +209,15 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 | [Civitai MCP Server](catalogo/civitai/mcp-server/README.md) | Servidor local ou remoto — candidato | Fonte primária — Civitai | [Fonte do publicador](https://github.com/civitai/civitai-mcp-server) |
 | [ComfyUI](catalogo/comfy-org/comfyui/README.md) | PC pessoal — candidato | Vínculo pendente | [Fonte do publicador](https://github.com/Comfy-Org/ComfyUI) |
 | [llama.cpp](catalogo/ggml-org/llama-cpp/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://github.com/ggml-org/llama.cpp) |
+| [Hugging Face Transformers](catalogo/huggingface/transformers/README.md) | Hardware a dimensionar — candidato | Fora do diretório — conferir | [Fonte do publicador](https://github.com/huggingface/transformers) |
+| [LM Studio](catalogo/lmstudio-ai/lm-studio/README.md) | Hardware a dimensionar — candidato | Fora do diretório — conferir | [Fonte do publicador](https://lmstudio.ai/docs/app) |
 | [Ollama](catalogo/ollama/ollama/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://github.com/ollama/ollama) |
+| [Open WebUI](catalogo/open-webui/open-webui/README.md) | Hardware a dimensionar — candidato | Fora do diretório — conferir | [Fonte do publicador](https://docs.openwebui.com/) |
 | [ComfyUI-Zluda (fork comunitário)](catalogo/patientx/comfyui-zluda/README.md) | AMD / Windows — experimental | Fork comunitário | [Fonte do publicador](https://github.com/patientx/ComfyUI-Zluda) |
 | [Whisper-Tiny-En](catalogo/qualcomm/whisper-tiny-en/README.md) | Referência — pesos não constatados | Verificado HF | [Referência](https://huggingface.co/qualcomm/Whisper-Tiny-En) |
 | [MagiAttention](catalogo/sand-ai/magiattention/README.md) | Infraestrutura NVIDIA / cluster — candidato | Vínculo pendente | [Fonte do publicador](https://github.com/SandAI-org/MagiAttention) |
 | [MagiCompiler](catalogo/sand-ai/magicompiler/README.md) | Infraestrutura NVIDIA — candidato | Vínculo pendente | [Fonte do publicador](https://github.com/SandAI-org/MagiCompiler) |
+| [vLLM](catalogo/vllm-project/vllm/README.md) | Hardware a dimensionar — candidato | Fora do diretório — conferir | [Fonte do publicador](https://github.com/vllm-project/vllm) |
 | [ZLUDA](catalogo/vosen/zluda/README.md) | AMD / CUDA experimental | Fora do diretório — conferir | [Fonte do publicador](https://github.com/vosen/ZLUDA) |
 
 ### Imagem
@@ -295,27 +301,39 @@ Identidade do publicador não equivale a licença aberta, pesos disponíveis ou 
 
 | IA ou ferramenta | Perfil | Origem | Guia e fonte |
 |---|---|---|---|
+| [Qwen — serviço](catalogo/alibaba/qwen-servico/README.md) | Referência — serviço remoto | Vínculo pendente | [Referência](https://qwen.ai/) |
+| [Qwen2.5-Coder 14B Instruct](catalogo/alibaba/qwen2-5-coder-14b-instruct/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct) |
+| [Qwen2.5-Coder 32B Instruct](catalogo/alibaba/qwen2-5-coder-32b-instruct/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct) |
+| [Qwen2.5-Coder 3B Instruct](catalogo/alibaba/qwen2-5-coder-3b-instruct/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct) |
+| [Qwen2.5-Coder 7B Instruct](catalogo/alibaba/qwen2-5-coder-7b-instruct/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct) |
 | [Qwen3-4B-Instruct-2507](catalogo/alibaba/qwen3-4b-instruct-2507/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) |
 | [Qwen3 8B](catalogo/alibaba/qwen3-8b/README.md) | PC pessoal — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-8B) |
 | [Qwen3 Coder 30B A3B](catalogo/alibaba/qwen3-coder-30b-a3b/README.md) | PC avançado / servidor — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct) |
 | [Amazon Ergo](catalogo/amazon/ergo/README.md) | Servidor / cluster | Vínculo pendente | [Fonte do publicador](https://huggingface.co/Amazon-FMR/Ergo) |
 | [Claude](catalogo/anthropic/claude/README.md) | Referência — sem pesos confirmados | Verificado HF | [Referência](https://platform.claude.com/docs/en/intro) |
+| [StarCoder2 15B](catalogo/bigcode/starcoder2-15b/README.md) | Hardware a dimensionar — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/bigcode/starcoder2-15b) |
 | [Qwen3-Coder-REAP-25B-A3B](catalogo/cerebras/qwen3-coder-reap-25b-a3b/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/cerebras/Qwen3-Coder-REAP-25B-A3B) |
 | [c4ai-command-r-v01](catalogo/cohere/c4ai-command-r-v01/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/CohereLabs/c4ai-command-r-v01) |
+| [DeepSeek API — serviço](catalogo/deepseek/deepseek-api-servico/README.md) | Referência — serviço remoto | Fora do diretório — conferir | [Referência](https://api-docs.deepseek.com/) |
+| [DeepSeek Coder V2 Lite Instruct](catalogo/deepseek/deepseek-coder-v2-lite-instruct/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct) |
 | [DeepSeek-V3.2](catalogo/deepseek/deepseek-v3-2/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/deepseek-ai/DeepSeek-V3.2) |
 | [DeepSeek R1 Distill Qwen 7B](catalogo/deepseek/r1-distill-qwen-7b/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) |
+| [Gemini — serviço](catalogo/google/gemini-servico/README.md) | Referência — serviço remoto | Fora do diretório — conferir | [Referência](https://ai.google.dev/gemini-api/docs) |
 | [language-perceiver](catalogo/google/language-perceiver/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/deepmind/language-perceiver) |
 | [SmolLM3 3B](catalogo/huggingface/smollm3-3b/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/HuggingFaceTB/SmolLM3-3B) |
+| [Granite 8B Code Instruct 128K](catalogo/ibm/granite-8b-code-instruct-128k/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/ibm-granite/granite-8b-code-instruct-128k) |
 | [Mellum2.1-12B-A2.5B-Thinking-GGUF](catalogo/jetbrains/mellum2-1-12b-a2-5b-thinking-gguf/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Thinking-GGUF) |
 | [EXAONE-3.5-7.8B-Instruct](catalogo/lgai-exaone/exaone-3-5-7-8b-instruct/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct) |
 | [LFM2 1.2B](catalogo/liquidai/lfm2-1-2b/README.md) | PC pessoal — candidato | Fora do diretório — conferir | [Fonte do publicador](https://huggingface.co/LiquidAI/LFM2-1.2B) |
 | [Llama-3.1-8B-Instruct](catalogo/meta/llama-3-1-8b-instruct/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct) |
 | [Llama 3.2 3B Instruct](catalogo/meta/llama-3-2-3b-instruct/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) |
+| [GitHub Copilot — serviço](catalogo/microsoft/github-copilot-servico/README.md) | Referência — serviço remoto | Fora do diretório — conferir | [Referência](https://docs.github.com/en/copilot) |
 | [Phi-4](catalogo/microsoft/phi-4/README.md) | PC avançado — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/microsoft/phi-4) |
 | [Phi-4 Mini Instruct](catalogo/microsoft/phi-4-mini-instruct/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/microsoft/Phi-4-mini-instruct) |
 | [Ministral 3 3B Instruct](catalogo/mistral/ministral-3-3b-instruct/README.md) | PC pessoal — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512) |
 | [Hermes-3-Llama-3.1-8B](catalogo/nousresearch/hermes-3-llama-3-1-8b/README.md) | Hardware a dimensionar — candidato | Vínculo pendente | [Fonte do publicador](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B) |
 | [Qwen3.6-35B-A3B-NVFP4](catalogo/nvidia/qwen3-6-35b-a3b-nvfp4/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4) |
+| [GPT / Codex — serviço](catalogo/openai/gpt-codex-servico/README.md) | Referência — serviço remoto | Verificado HF | [Referência](https://platform.openai.com/docs/) |
 | [GPT-OSS 120B](catalogo/openai/gpt-oss-120b/README.md) | Servidor / estação avançada — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/openai/gpt-oss-120b) |
 | [GPT-OSS 20B](catalogo/openai/gpt-oss-20b/README.md) | PC avançado | Verificado HF | [Fonte do publicador](https://huggingface.co/openai/gpt-oss-20b) |
 | [Laguna-XS.2](catalogo/poolside/laguna-xs-2/README.md) | Hardware a dimensionar — candidato | Verificado HF | [Fonte do publicador](https://huggingface.co/poolside/Laguna-XS.2) |

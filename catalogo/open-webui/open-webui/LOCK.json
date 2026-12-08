@@ -1,0 +1,75 @@
+{
+  "id": "AI-open-webui-open-webui",
+  "name": "Open WebUI",
+  "vendor": "open-webui",
+  "slug": "open-webui",
+  "category": "Ferramentas",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-open-webui-open-webui",
+    "lock": "CANDIDATO",
+    "upstream": "https://docs.openwebui.com/",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-open-webui-open-webui-1",
+      "url": "https://docs.openwebui.com/",
+      "checked_at": "2026-12-08",
+      "revision": null,
+      "lock_status": "REFERENCIA_PRIMARIA_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-open-webui-open-webui",
+    "lock": "NAO_TESTADO",
+    "steps": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento.",
+    "source_ids": [
+      "SRC-AI-open-webui-open-webui-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-open-webui-open-webui",
+    "lock": "NAO_MEDIDO",
+    "description": "Verificar runtime, autenticação, isolamento e termos.",
+    "source_ids": [
+      "SRC-AI-open-webui-open-webui-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-open-webui-open-webui",
+    "lock": "DOCUMENTADO",
+    "description": "Interface para provedores locais e remotos.",
+    "source_ids": [
+      "SRC-AI-open-webui-open-webui-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-open-webui-open-webui",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença/termos integrais e variante a confirmar; não homologado.",
+    "source_ids": [
+      "SRC-AI-open-webui-open-webui-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-open-webui-open-webui",
+    "lock": "NOT_RUN",
+    "planned": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-open-webui-open-webui",
+    "lock": "REV_1",
+    "limitation": "Uso defensivo candidato; sem benchmark, instalação, pin, checksum ou prova de adequação."
+  },
+  "wiring": {
+    "id": "WIRE-AI-open-webui-open-webui",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

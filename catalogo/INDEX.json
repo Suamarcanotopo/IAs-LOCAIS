@@ -20,6 +20,51 @@
       "url": "https://huggingface.co/Qwen/Qwen-Image-Edit"
     },
     {
+      "id": "AI-alibaba-qwen-servico",
+      "path": "catalogo/alibaba/qwen-servico",
+      "name": "Qwen — serviço",
+      "category": "Texto e código",
+      "tier": "Referência — serviço remoto",
+      "status": "REFERENCIA_SEM_PESOS",
+      "url": "https://qwen.ai/"
+    },
+    {
+      "id": "AI-alibaba-qwen2-5-coder-14b-instruct",
+      "path": "catalogo/alibaba/qwen2-5-coder-14b-instruct",
+      "name": "Qwen2.5-Coder 14B Instruct",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct"
+    },
+    {
+      "id": "AI-alibaba-qwen2-5-coder-32b-instruct",
+      "path": "catalogo/alibaba/qwen2-5-coder-32b-instruct",
+      "name": "Qwen2.5-Coder 32B Instruct",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct"
+    },
+    {
+      "id": "AI-alibaba-qwen2-5-coder-3b-instruct",
+      "path": "catalogo/alibaba/qwen2-5-coder-3b-instruct",
+      "name": "Qwen2.5-Coder 3B Instruct",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct"
+    },
+    {
+      "id": "AI-alibaba-qwen2-5-coder-7b-instruct",
+      "path": "catalogo/alibaba/qwen2-5-coder-7b-instruct",
+      "name": "Qwen2.5-Coder 7B Instruct",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct"
+    },
+    {
       "id": "AI-alibaba-qwen3-4b-instruct-2507",
       "path": "catalogo/alibaba/qwen3-4b-instruct-2507",
       "name": "Qwen3-4B-Instruct-2507",
@@ -200,6 +245,15 @@
       "url": "https://huggingface.co/baidu/Unlimited-SVG"
     },
     {
+      "id": "AI-bigcode-starcoder2-15b",
+      "path": "catalogo/bigcode/starcoder2-15b",
+      "name": "StarCoder2 15B",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/bigcode/starcoder2-15b"
+    },
+    {
       "id": "AI-black-forest-labs-flux-1-canny-dev-lora",
       "path": "catalogo/black-forest-labs/flux-1-canny-dev-lora",
       "name": "FLUX.1 Canny dev LoRA",
@@ -362,6 +416,24 @@
       "url": "https://huggingface.co/Comfy-Org/MiniMax-H3"
     },
     {
+      "id": "AI-deepseek-deepseek-api-servico",
+      "path": "catalogo/deepseek/deepseek-api-servico",
+      "name": "DeepSeek API — serviço",
+      "category": "Texto e código",
+      "tier": "Referência — serviço remoto",
+      "status": "REFERENCIA_SEM_PESOS",
+      "url": "https://api-docs.deepseek.com/"
+    },
+    {
+      "id": "AI-deepseek-deepseek-coder-v2-lite-instruct",
+      "path": "catalogo/deepseek/deepseek-coder-v2-lite-instruct",
+      "name": "DeepSeek Coder V2 Lite Instruct",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct"
+    },
+    {
       "id": "AI-deepseek-deepseek-v3-2",
       "path": "catalogo/deepseek/deepseek-v3-2",
       "name": "DeepSeek-V3.2",
@@ -423,6 +495,15 @@
       "tier": "PC avançado / híbrido — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF"
+    },
+    {
+      "id": "AI-google-gemini-servico",
+      "path": "catalogo/google/gemini-servico",
+      "name": "Gemini — serviço",
+      "category": "Texto e código",
+      "tier": "Referência — serviço remoto",
+      "status": "REFERENCIA_SEM_PESOS",
+      "url": "https://ai.google.dev/gemini-api/docs"
     },
     {
       "id": "AI-google-gemma-3-4b-it",
@@ -522,6 +603,24 @@
       "tier": "PC pessoal — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/HuggingFaceTB/SmolLM3-3B"
+    },
+    {
+      "id": "AI-huggingface-transformers",
+      "path": "catalogo/huggingface/transformers",
+      "name": "Hugging Face Transformers",
+      "category": "Ferramentas",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/huggingface/transformers"
+    },
+    {
+      "id": "AI-ibm-granite-8b-code-instruct-128k",
+      "path": "catalogo/ibm/granite-8b-code-instruct-128k",
+      "name": "Granite 8B Code Instruct 128K",
+      "category": "Texto e código",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://huggingface.co/ibm-granite/granite-8b-code-instruct-128k"
     },
     {
       "id": "AI-ibm-granite-docling-v2-2b",
@@ -695,6 +794,15 @@
       "url": "https://huggingface.co/lmarena-ai/p2l-7b-grk-02222025"
     },
     {
+      "id": "AI-lmstudio-ai-lm-studio",
+      "path": "catalogo/lmstudio-ai/lm-studio",
+      "name": "LM Studio",
+      "category": "Ferramentas",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://lmstudio.ai/docs/app"
+    },
+    {
       "id": "AI-lykon-dreamshaper",
       "path": "catalogo/lykon/dreamshaper",
       "name": "DreamShaper",
@@ -792,6 +900,15 @@
       "tier": "Hardware a dimensionar — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/microsoft/Florence-2-base"
+    },
+    {
+      "id": "AI-microsoft-github-copilot-servico",
+      "path": "catalogo/microsoft/github-copilot-servico",
+      "name": "GitHub Copilot — serviço",
+      "category": "Texto e código",
+      "tier": "Referência — serviço remoto",
+      "status": "REFERENCIA_SEM_PESOS",
+      "url": "https://docs.github.com/en/copilot"
     },
     {
       "id": "AI-microsoft-omniparser-v2",
@@ -965,6 +1082,15 @@
       "url": "https://github.com/ollama/ollama"
     },
     {
+      "id": "AI-open-webui-open-webui",
+      "path": "catalogo/open-webui/open-webui",
+      "name": "Open WebUI",
+      "category": "Ferramentas",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://docs.openwebui.com/"
+    },
+    {
       "id": "AI-openai-clip-vit-base-patch32",
       "path": "catalogo/openai/clip-vit-base-patch32",
       "name": "clip-vit-base-patch32",
@@ -972,6 +1098,15 @@
       "tier": "Hardware a dimensionar — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/openai/clip-vit-base-patch32"
+    },
+    {
+      "id": "AI-openai-gpt-codex-servico",
+      "path": "catalogo/openai/gpt-codex-servico",
+      "name": "GPT / Codex — serviço",
+      "category": "Texto e código",
+      "tier": "Referência — serviço remoto",
+      "status": "REFERENCIA_SEM_PESOS",
+      "url": "https://platform.openai.com/docs/"
     },
     {
       "id": "AI-openai-gpt-oss-120b",
@@ -1368,6 +1503,15 @@
       "tier": "Hardware a dimensionar — candidato",
       "status": "DOCUMENTADO_NAO_TESTADO",
       "url": "https://huggingface.co/Viggle/Viggle-Remake"
+    },
+    {
+      "id": "AI-vllm-project-vllm",
+      "path": "catalogo/vllm-project/vllm",
+      "name": "vLLM",
+      "category": "Ferramentas",
+      "tier": "Hardware a dimensionar — candidato",
+      "status": "DOCUMENTADO_NAO_TESTADO",
+      "url": "https://github.com/vllm-project/vllm"
     },
     {
       "id": "AI-vosen-zluda",

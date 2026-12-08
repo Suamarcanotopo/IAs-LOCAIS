@@ -1,0 +1,75 @@
+{
+  "id": "AI-ibm-granite-8b-code-instruct-128k",
+  "name": "Granite 8B Code Instruct 128K",
+  "vendor": "ibm",
+  "slug": "granite-8b-code-instruct-128k",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-ibm-granite-8b-code-instruct-128k",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/ibm-granite/granite-8b-code-instruct-128k",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-ibm-granite-8b-code-instruct-128k-1",
+      "url": "https://huggingface.co/ibm-granite/granite-8b-code-instruct-128k",
+      "checked_at": "2026-12-08",
+      "revision": null,
+      "lock_status": "REFERENCIA_PRIMARIA_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-ibm-granite-8b-code-instruct-128k",
+    "lock": "NAO_TESTADO",
+    "steps": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-8b-code-instruct-128k-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-ibm-granite-8b-code-instruct-128k",
+    "lock": "NAO_MEDIDO",
+    "description": "8B nominal; contexto longo aumenta memória.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-8b-code-instruct-128k-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-ibm-granite-8b-code-instruct-128k",
+    "lock": "DOCUMENTADO",
+    "description": "Análise e correção de código.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-8b-code-instruct-128k-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-ibm-granite-8b-code-instruct-128k",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença/termos integrais e variante a confirmar; não homologado.",
+    "source_ids": [
+      "SRC-AI-ibm-granite-8b-code-instruct-128k-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-ibm-granite-8b-code-instruct-128k",
+    "lock": "NOT_RUN",
+    "planned": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-ibm-granite-8b-code-instruct-128k",
+    "lock": "REV_1",
+    "limitation": "Uso defensivo candidato; sem benchmark, instalação, pin, checksum ou prova de adequação."
+  },
+  "wiring": {
+    "id": "WIRE-AI-ibm-granite-8b-code-instruct-128k",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

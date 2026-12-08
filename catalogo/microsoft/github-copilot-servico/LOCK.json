@@ -1,0 +1,75 @@
+{
+  "id": "AI-microsoft-github-copilot-servico",
+  "name": "GitHub Copilot — serviço",
+  "vendor": "microsoft",
+  "slug": "github-copilot-servico",
+  "category": "Texto e código",
+  "tier": "Referência — serviço remoto",
+  "status": "REFERENCIA_SEM_PESOS",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-microsoft-github-copilot-servico",
+    "lock": "CANDIDATO",
+    "upstream": "https://docs.github.com/en/copilot",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-microsoft-github-copilot-servico-1",
+      "url": "https://docs.github.com/en/copilot",
+      "checked_at": "2026-12-08",
+      "revision": null,
+      "lock_status": "REFERENCIA_PRIMARIA_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-microsoft-github-copilot-servico",
+    "lock": "NAO_TESTADO",
+    "steps": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento.",
+    "source_ids": [
+      "SRC-AI-microsoft-github-copilot-servico-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-microsoft-github-copilot-servico",
+    "lock": "NAO_MEDIDO",
+    "description": "Conta e plano aplicável; custo a confirmar.",
+    "source_ids": [
+      "SRC-AI-microsoft-github-copilot-servico-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-microsoft-github-copilot-servico",
+    "lock": "DOCUMENTADO",
+    "description": "Assistência de desenvolvimento.",
+    "source_ids": [
+      "SRC-AI-microsoft-github-copilot-servico-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-microsoft-github-copilot-servico",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença/termos integrais e variante a confirmar; não homologado.",
+    "source_ids": [
+      "SRC-AI-microsoft-github-copilot-servico-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-microsoft-github-copilot-servico",
+    "lock": "NOT_RUN",
+    "planned": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-microsoft-github-copilot-servico",
+    "lock": "REV_1",
+    "limitation": "Uso defensivo candidato; sem benchmark, instalação, pin, checksum ou prova de adequação."
+  },
+  "wiring": {
+    "id": "WIRE-AI-microsoft-github-copilot-servico",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}

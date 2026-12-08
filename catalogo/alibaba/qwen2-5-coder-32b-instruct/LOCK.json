@@ -1,0 +1,75 @@
+{
+  "id": "AI-alibaba-qwen2-5-coder-32b-instruct",
+  "name": "Qwen2.5-Coder 32B Instruct",
+  "vendor": "alibaba",
+  "slug": "qwen2-5-coder-32b-instruct",
+  "category": "Texto e código",
+  "tier": "Hardware a dimensionar — candidato",
+  "status": "DOCUMENTADO_NAO_TESTADO",
+  "revision": 1,
+  "asset": {
+    "id": "ASSET-AI-alibaba-qwen2-5-coder-32b-instruct",
+    "lock": "CANDIDATO",
+    "upstream": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
+    "artifact_revision": null,
+    "sha256": null
+  },
+  "sources": [
+    {
+      "id": "SRC-AI-alibaba-qwen2-5-coder-32b-instruct-1",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
+      "checked_at": "2026-12-08",
+      "revision": null,
+      "lock_status": "REFERENCIA_PRIMARIA_CONSULTADA_PIN_PENDENTE",
+      "kind": "fonte_primaria"
+    }
+  ],
+  "tutorial": {
+    "id": "TUT-AI-alibaba-qwen2-5-coder-32b-instruct",
+    "lock": "NAO_TESTADO",
+    "steps": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen2-5-coder-32b-instruct-1"
+    ]
+  },
+  "requirements": {
+    "id": "REQ-AI-alibaba-qwen2-5-coder-32b-instruct",
+    "lock": "NAO_MEDIDO",
+    "description": "32B nominal; RAM/VRAM dependem de quantização, contexto e backend.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen2-5-coder-32b-instruct-1"
+    ]
+  },
+  "features": {
+    "id": "FEAT-AI-alibaba-qwen2-5-coder-32b-instruct",
+    "lock": "DOCUMENTADO",
+    "description": "Revisão de código, explicação de falhas e proposta de correção.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen2-5-coder-32b-instruct-1"
+    ]
+  },
+  "license": {
+    "id": "LIC-AI-alibaba-qwen2-5-coder-32b-instruct",
+    "lock": "REVISAR_VERSAO",
+    "description": "Licença/termos integrais e variante a confirmar; não homologado.",
+    "source_ids": [
+      "SRC-AI-alibaba-qwen2-5-coder-32b-instruct-1"
+    ]
+  },
+  "evals": {
+    "id": "EVAL-AI-alibaba-qwen2-5-coder-32b-instruct",
+    "lock": "NOT_RUN",
+    "planned": "Em ambiente isolado, sem dados reais, usar corpus sintético de revisão e correção; medir precisão, recall, falsos positivos, regressão, custo e tempo; sem acesso a ferramentas externas. Para runtime, validar execução local e isolamento."
+  },
+  "knowledge": {
+    "id": "KNOW-AI-alibaba-qwen2-5-coder-32b-instruct",
+    "lock": "REV_1",
+    "limitation": "Uso defensivo candidato; sem benchmark, instalação, pin, checksum ou prova de adequação."
+  },
+  "wiring": {
+    "id": "WIRE-AI-alibaba-qwen2-5-coder-32b-instruct",
+    "lock": "REV_1",
+    "index": "catalogo/INDEX.json"
+  },
+  "download_status": "NAO_HOMOLOGADO"
+}
